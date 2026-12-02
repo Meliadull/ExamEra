@@ -1,0 +1,83 @@
+{
+  "key": "ingliz-tili",
+  "from": 21,
+  "name": ["Ingliz tili", "Английский язык"],
+  "aliases": ["english", "английский"],
+  "topics": [
+    {
+      "t": ["Frazali fe'llar (Phrasal verbs)", "Фразовые глаголы (Phrasal verbs)"],
+      "q": [
+        ["«look for» qanday ma'noni bildiradi?", "Что означает «look for»?", [["qidirmoq", "искать"], ["qaramoq", "смотреть"], ["g'amxo'rlik qilmoq", "заботиться"], ["kechikmoq", "опаздывать"]], 0],
+        ["«give up» qanday ma'noni bildiradi?", "Что означает «give up»?", [["bermoq", "давать"], ["voz kechmoq, tashlamoq", "бросать, сдаваться"], ["ko'tarmoq", "поднимать"], ["yig'moq", "собирать"]], 1],
+        ["«look after» qanday ma'noni bildiradi?", "Что означает «look after»?", [["qidirmoq", "искать"], ["orqaga qaramoq", "оглядываться"], ["g'amxo'rlik qilmoq, qaramoq", "заботиться, присматривать"], ["kutmoq", "ждать"]], 2],
+        ["«turn off» (the light) qanday ma'noni bildiradi?", "Что означает «turn off» (the light)?", [["yoqmoq", "включать"], ["ochmoq", "открывать"], ["kattalashtirmoq", "увеличивать"], ["o'chirmoq", "выключать"]], 3],
+        ["Bo'sh joyni to'ldiring: Please ___ this form.", "Заполните пропуск: Please ___ this form.", ["fill in", "fill on", "fill at", "fill to"], 0],
+        ["«get up» qanday ma'noni bildiradi?", "Что означает «get up»?", [["yotmoq", "ложиться"], ["o'rnidan turmoq (uyg'onib)", "вставать (с постели)"], ["kirmoq", "входить"], ["olmoq", "получать"]], 1],
+        ["Bo'sh joyni to'ldiring: I ran ___ an old friend yesterday.", "Заполните пропуск: I ran ___ an old friend yesterday.", ["out", "over", "into", "off"], 2],
+        ["«put off» qanday ma'noni bildiradi?", "Что означает «put off»?", [["kiymoq", "надевать"], ["o'chirmoq (olovni)", "тушить (огонь)"], ["joylashtirmoq", "размещать"], ["kechiktirmoq, keyinga qoldirmoq", "откладывать, переносить"]], 3],
+        ["Bo'sh joyni to'ldiring: It's cold. ___ your coat.", "Заполните пропуск: It's cold. ___ your coat.", ["Put on", "Put off", "Put out", "Put up"], 0],
+        ["«find out» qanday ma'noni bildiradi?", "Что означает «find out»?", [["yo'qotmoq", "терять"], ["bilib olmoq, aniqlamoq", "узнавать, выяснять"], ["tashlab ketmoq", "покидать"], ["sindirmoq", "ломать"]], 1]
+      ]
+    },
+    {
+      "t": ["Lug'at: oila va kundalik hayot", "Лексика: семья и повседневная жизнь"],
+      "q": [
+        ["Onaning akasi yoki ukasi inglizcha qanday ataladi?", "Как по-английски называется брат матери?", ["uncle", "aunt", "cousin", "nephew"], 0],
+        ["Otaning opasi yoki singlisi inglizcha qanday ataladi?", "Как по-английски называется сестра отца?", ["uncle", "aunt", "niece", "grandma"], 1],
+        ["Amaki yoki tog'aning farzandi inglizcha qanday ataladi?", "Как по-английски называется ребёнок дяди?", ["nephew", "niece", "cousin", "brother-in-law"], 2],
+        ["Ertalabki ovqat inglizcha qanday ataladi?", "Как по-английски называется утренний приём пищи?", ["dinner", "lunch", "supper", "breakfast"], 3],
+        ["«early» so'zining antonimi qaysi?", "Какой антоним у слова «early»?", ["late", "soon", "fast", "first"], 0],
+        ["Ovqat tayyorlanadigan xona inglizcha qanday ataladi?", "Как по-английски называется комната, где готовят еду?", ["bedroom", "kitchen", "bathroom", "hall"], 1],
+        ["Dushanbadan keyingi kun inglizcha qanday ataladi?", "Как по-английски называется день после понедельника?", ["Sunday", "Wednesday", "Tuesday", "Thursday"], 2],
+        ["«Nabira (o'g'il)» inglizcha qanday ataladi?", "Как по-английски будет «внук»?", ["grandfather", "son", "uncle", "grandson"], 3],
+        ["Yilning o'n ikkinchi oyi inglizcha qanday ataladi?", "Как по-английски называется двенадцатый месяц года?", ["December", "November", "October", "January"], 0],
+        ["Bo'sh joyni to'ldiring: We sleep in the ___.", "Заполните пропуск: We sleep in the ___.", ["kitchen", "bedroom", "garden", "garage"], 1]
+      ]
+    },
+    {
+      "t": ["Lug'at: ta'lim va kasblar", "Лексика: образование и профессии"],
+      "q": [
+        ["Dars beruvchi kishi inglizcha qanday ataladi?", "Как по-английски называется человек, который преподаёт?", ["teacher", "pupil", "doctor", "driver"], 0],
+        ["Bo'sh joyni to'ldiring: A ___ works in a hospital and treats patients.", "Заполните пропуск: A ___ works in a hospital and treats patients.", ["pilot", "doctor", "farmer", "chef"], 1],
+        ["Kitoblarni vaqtincha olib o'qish mumkin bo'lgan joy inglizcha qanday ataladi?", "Как по-английски называется место, где берут книги на время?", ["bookshop", "school", "library", "museum"], 2],
+        ["«Uy vazifasi» inglizcha qanday ataladi?", "Как по-английски будет «домашнее задание»?", ["housework", "classwork", "handwork", "homework"], 3],
+        ["Mashina va qurilmalarni loyihalaydigan mutaxassis inglizcha qanday ataladi?", "Как по-английски называется специалист, проектирующий машины и устройства?", ["engineer", "sailor", "driver", "waiter"], 0],
+        ["Bo'sh joyni to'ldiring: If you study hard, you will ___ in the exam.", "Заполните пропуск: If you study hard, you will ___ in the exam.", ["fail", "succeed", "forget", "miss"], 1],
+        ["«salary» so'zi qanday ma'noni bildiradi?", "Что означает слово «salary»?", [["ta'til", "отпуск"], ["ish joyi", "рабочее место"], ["maosh, ish haqi", "зарплата"], ["ishdan bo'shatish", "увольнение"]], 2],
+        ["Universitetni tamomlagan kishi nima oladi?", "Что получает человек, окончивший университет?", ["salary", "ticket", "receipt", "diploma"], 3],
+        ["Sonlar va hisob-kitobni o'rganadigan fan inglizcha qanday ataladi?", "Как по-английски называется предмет о числах и вычислениях?", ["mathematics", "history", "geography", "music"], 0],
+        ["«unemployed» so'zi qanday ma'noni bildiradi?", "Что означает слово «unemployed»?", [["band, ishlayotgan", "занятой, работающий"], ["ishsiz", "безработный"], ["nafaqadagi", "пенсионер"], ["talaba", "студент"]], 1]
+      ]
+    },
+    {
+      "t": ["Lug'at: sayohat va tabiat", "Лексика: путешествия и природа"],
+      "q": [
+        ["Samolyotlar qo'nadigan joy inglizcha qanday ataladi?", "Как по-английски называется место, где приземляются самолёты?", ["station", "airport", "port", "garage"], 1],
+        ["Chet elga sayohat qilish uchun zarur hujjat inglizcha qanday ataladi?", "Как по-английски называется документ для поездок за границу?", ["ticket", "map", "passport", "menu"], 2],
+        ["«arrive» so'zining antonimi qaysi?", "Какой антоним у слова «arrive»?", ["come", "reach", "land", "leave"], 3],
+        ["Qishdan keyingi fasl inglizcha qanday ataladi?", "Как по-английски называется время года после зимы?", ["spring", "summer", "autumn", "winter"], 0],
+        ["Yomg'irsiz, issiq ob-havoni qaysi so'z ifodalaydi?", "Какое слово описывает жаркую погоду без дождей?", ["wet", "dry", "rainy", "snowy"], 1],
+        ["Katta tabiiy oqar suv inglizcha qanday ataladi?", "Как по-английски называется большой естественный водный поток?", ["lake", "sea", "river", "pond"], 2],
+        ["Borib-qaytish uchun chipta inglizcha qanday ataladi?", "Как по-английски называется билет туда и обратно?", ["single ticket", "one-way ticket", "free ticket", "return ticket"], 3],
+        ["Bo'sh joyni to'ldiring: I'd like to ___ a room for two nights.", "Заполните пропуск: I'd like to ___ a room for two nights.", ["book", "read", "write", "open"], 0],
+        ["Dunyodagi eng baland tog' cho'qqisi inglizcha qanday ataladi?", "Как по-английски называется самая высокая вершина мира?", ["Elbrus", "Everest", "the Alps", "the Sahara"], 1],
+        ["«Hayvonlar shohi» deb ataladigan hayvon inglizcha qanday ataladi?", "Как по-английски называется животное, которое называют «царём зверей»?", ["tiger", "elephant", "lion", "wolf"], 2]
+      ]
+    },
+    {
+      "t": ["So'z yasalishi (Word formation)", "Словообразование (Word formation)"],
+      "q": [
+        ["«teach» fe'lidan yasalgan «o'qituvchi» ma'nosidagi ot qaysi?", "Какое существительное со значением «учитель» образовано от «teach»?", ["teacher", "teachly", "teached", "teachful"], 0],
+        ["«happy» so'zining old qo'shimcha bilan yasalgan antonimi qaysi?", "Какой антоним слова «happy» образован с помощью приставки?", ["dishappy", "unhappy", "inhappy", "nonhappy"], 1],
+        ["«beauty» otidan yasalgan sifat qaysi?", "Какое прилагательное образовано от существительного «beauty»?", ["beautyful", "beautiness", "beautiful", "beautily"], 2],
+        ["«kind» sifatidan yasalgan ot qaysi?", "Какое существительное образовано от прилагательного «kind»?", ["kindment", "kindity", "kindful", "kindness"], 3],
+        ["«possible» so'zining antonimi qaysi?", "Какой антоним у слова «possible»?", ["impossible", "unpossible", "dispossible", "inpossible"], 0],
+        ["«develop» fe'lidan yasalgan ot qaysi?", "Какое существительное образовано от глагола «develop»?", ["developness", "development", "developion", "developity"], 1],
+        ["«danger» otidan yasalgan sifat qaysi?", "Какое прилагательное образовано от существительного «danger»?", ["dangerful", "dangery", "dangerous", "dangerly"], 2],
+        ["«careless» so'zidagi «-less» qo'shimchasi nimani bildiradi?", "Что обозначает суффикс «-less» в слове «careless»?", [["ko'plikni", "множество"], ["oldinlikni", "предшествование"], ["takrorni", "повтор"], ["yo'qlikni (-siz)", "отсутствие (без-)"]], 3],
+        ["«agree» so'zining antonimi qaysi?", "Какой антоним у слова «agree»?", ["disagree", "unagree", "inagree", "misagree"], 0],
+        ["«rewrite» so'zidagi «re-» old qo'shimchasi nimani bildiradi?", "Что обозначает приставка «re-» в слове «rewrite»?", [["inkorni", "отрицание"], ["qayta, yana", "снова, заново"], ["oldin", "до"], ["haddan ortiq", "сверх меры"]], 1]
+      ]
+    }
+  ]
+}
