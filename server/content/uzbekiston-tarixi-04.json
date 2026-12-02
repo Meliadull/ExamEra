@@ -1,0 +1,83 @@
+{
+  "key": "uzbekiston-tarixi",
+  "from": 16,
+  "name": ["O'zbekiston tarixi", "История Узбекистана"],
+  "aliases": ["история узбекистана", "uzbekistan tarixi"],
+  "topics": [
+    {
+      "t": ["Xiva xonligi", "Хивинское ханство"],
+      "q": [
+        ["Xorazm (Xiva) xonligi poytaxti qachon Urganchdan Xivaga ko'chirilgan?", "Когда столица Хорезмского (Хивинского) ханства была перенесена из Ургенча в Хиву?", [["XV asrda", "В XV в."], ["XIX asrda", "В XIX в."], ["XVII asr boshida", "В начале XVII в."], ["XIII asrda", "В XIII в."]], 2],
+        ["Xivaning qal'a devori bilan o'ralgan ichki shahri qanday ataladi?", "Как называется внутренний город Хивы, окружённый крепостной стеной?", [["Ark", "Арк"], ["Registon", "Регистан"], ["Labi hovuz", "Ляби-хауз"], ["Ichan qal'a", "Ичан-кала"]], 3],
+        ["«Shajarai turk» asarini yozgan Xiva xoni kim?", "Какой хивинский хан написал «Шаджара-и тюрк»?", [["Abulg'ozixon", "Абулгази-хан"], ["Muhammad Rahimxon II", "Мухаммад Рахим-хан II"], ["Ollohqulixon", "Аллакули-хан"], ["Arab Muhammadxon", "Араб Мухаммад-хан"]], 0],
+        ["«Feruz» taxallusi bilan ijod qilgan Xiva xoni kim?", "Какой хивинский хан писал стихи под псевдонимом «Феруз»?", [["Abulg'ozixon", "Абулгази-хан"], ["Muhammad Rahimxon II", "Мухаммад Рахим-хан II"], ["Ollohqulixon", "Аллакули-хан"], ["Asfandiyorxon", "Исфандияр-хан"]], 1],
+        ["Xiva xonligi qachon Rossiyaga qaram bo'lgan (Gandimiyon shartnomasi)?", "Когда Хивинское ханство попало в зависимость от России (Гандемианский договор)?", [["1868-yilda", "В 1868 г."], ["1876-yilda", "В 1876 г."], ["1873-yilda", "В 1873 г."], ["1920-yilda", "В 1920 г."]], 2],
+        ["Xivadagi qurilishi tugallanmay qolgan keng minora qaysi?", "Какой широкий минарет в Хиве остался недостроенным?", [["Minorai Kalon", "Минарет Калян"], ["Islomxo'ja minorasi", "Минарет Ислам-Ходжа"], ["Ko'kaldosh", "Кукельдаш"], ["Kalta minor", "Кальта-минор"]], 3],
+        ["Xiva xonligi tugatilgach qanday respublika tuzilgan?", "Какая республика была образована после ликвидации Хивинского ханства?", [["Xorazm Xalq Sovet Respublikasi", "Хорезмская Народная Советская Республика"], ["Buxoro XSR", "Бухарская НСР"], ["Turkiston ASSR", "Туркестанская АССР"], ["Qozog'iston SSR", "Казахская ССР"]], 0],
+        ["Xiva xonligi qachon tugatilgan?", "Когда было ликвидировано Хивинское ханство?", [["1873-yilda", "В 1873 г."], ["1920-yilda", "В 1920 г."], ["1924-yilda", "В 1924 г."], ["1917-yilda", "В 1917 г."]], 1],
+        ["Xiva xonligining so'nggi xoni kim?", "Кто был последним ханом Хивы?", [["Asfandiyorxon", "Исфандияр-хан"], ["Muhammad Rahimxon II", "Мухаммад Рахим-хан II"], ["Said Abdullaxon", "Сеид Абдулла-хан"], ["Abulg'ozixon", "Абулгази-хан"]], 2],
+        ["Xiva xonligi asosan qaysi daryoning quyi oqimida joylashgan?", "В низовьях какой реки располагалось Хивинское ханство?", [["Sirdaryo", "Сырдарьи"], ["Zarafshon", "Зеравшана"], ["Chirchiq", "Чирчика"], ["Amudaryo", "Амударьи"]], 3]
+      ]
+    },
+    {
+      "t": ["Qo'qon xonligi", "Кокандское ханство"],
+      "q": [
+        ["Qo'qon xonligi qachon tashkil topgan?", "Когда образовалось Кокандское ханство?", [["1709-yilda", "В 1709 г."], ["1601-yilda", "В 1601 г."], ["1756-yilda", "В 1756 г."], ["1876-yilda", "В 1876 г."]], 0],
+        ["Qo'qon xonligining asoschisi kim?", "Кто основал Кокандское ханство?", [["Olimxon", "Алим-хан"], ["Shohruhbiy", "Шахрух-бий"], ["Umarxon", "Умар-хан"], ["Xudoyorxon", "Худояр-хан"]], 1],
+        ["Qo'qonda birinchi bo'lib «xon» unvonini olgan hukmdor kim?", "Какой правитель Коканда первым принял титул «хан»?", [["Shohruhbiy", "Шахрух-бий"], ["Norbo'tabiy", "Нарбута-бий"], ["Olimxon", "Алим-хан"], ["Xudoyorxon", "Худояр-хан"]], 2],
+        ["Toshkentni Qo'qon xonligiga qo'shib olgan hukmdor kim?", "Какой правитель присоединил Ташкент к Кокандскому ханству?", [["Shohruhbiy", "Шахрух-бий"], ["Umarxon", "Умар-хан"], ["Xudoyorxon", "Худояр-хан"], ["Olimxon", "Алим-хан"]], 3],
+        ["Umarxonning rafiqasi bo'lgan mashhur shoira kim?", "Какая известная поэтесса была женой Умар-хана?", [["Nodira", "Надира"], ["Uvaysiy", "Увайси"], ["Zebunniso", "Зебуннисо"], ["Mahzuna", "Махзуна"]], 0],
+        ["Qo'qon xonligi qachon tugatilgan?", "Когда было ликвидировано Кокандское ханство?", [["1868-yilda", "В 1868 г."], ["1876-yilda", "В 1876 г."], ["1920-yilda", "В 1920 г."], ["1873-yilda", "В 1873 г."]], 1],
+        ["Qo'qondagi Xudoyorxon saroyi qachon qurilgan?", "Когда был построен дворец Худояр-хана в Коканде?", [["1709-yilda", "В 1709 г."], ["1798-yilda", "В 1798 г."], ["1871-yilda", "В 1871 г."], ["1918-yilda", "В 1918 г."]], 2],
+        ["Qo'qon xonligi tugatilgach uning hududida qanday viloyat tuzilgan?", "Какая область была образована на территории ликвидированного Кокандского ханства?", [["Sirdaryo viloyati", "Сырдарьинская область"], ["Samarqand viloyati", "Самаркандская область"], ["Zakaspiy viloyati", "Закаспийская область"], ["Farg'ona viloyati", "Ферганская область"]], 3],
+        ["1873–1876-yillarda Qo'qon xonligidagi xalq qo'zg'oloniga rahbarlik qilganlardan biri kim?", "Кто был одним из руководителей народного восстания в Кокандском ханстве в 1873–1876 гг.?", [["Po'latxon", "Пулат-хан"], ["Muqanna", "Муканна"], ["Mahmud Torobiy", "Махмуд Тараби"], ["Dukchi eshon", "Дукчи-ишан"]], 0],
+        ["1898-yilgi Andijon qo'zg'olonining rahbari kim?", "Кто возглавил Андижанское восстание 1898 г.?", [["Po'latxon", "Пулат-хан"], ["Dukchi eshon", "Дукчи-ишан"], ["Shohruhbiy", "Шахрух-бий"], ["Madalixon", "Мадали-хан"]], 1]
+      ]
+    },
+    {
+      "t": ["Rossiya istilosi va Turkiston general-gubernatorligi", "Завоевание Россией и Туркестанское генерал-губернаторство"],
+      "q": [
+        ["Rossiya qo'shinlari Toshkentni qachon egallagan?", "Когда российские войска взяли Ташкент?", [["1868-yilda", "В 1868 г."], ["1876-yilda", "В 1876 г."], ["1865-yilda", "В 1865 г."], ["1873-yilda", "В 1873 г."]], 2],
+        ["Toshkentni egallagan rus generali kim?", "Какой русский генерал взял Ташкент?", [["Kaufman", "Кауфман"], ["Skobelev", "Скобелев"], ["Perovskiy", "Перовский"], ["Chernyayev", "Черняев"]], 3],
+        ["Turkiston general-gubernatorligi qachon tuzilgan?", "Когда было образовано Туркестанское генерал-губернаторство?", [["1867-yilda", "В 1867 г."], ["1865-yilda", "В 1865 г."], ["1876-yilda", "В 1876 г."], ["1917-yilda", "В 1917 г."]], 0],
+        ["Turkistonning birinchi general-gubernatori kim?", "Кто был первым туркестанским генерал-губернатором?", [["M. G. Chernyayev", "М. Г. Черняев"], ["K. P. Kaufman", "К. П. Кауфман"], ["M. D. Skobelev", "М. Д. Скобелев"], ["A. N. Kuropatkin", "А. Н. Куропаткин"]], 1],
+        ["Turkiston general-gubernatorligining ma'muriy markazi qaysi shahar?", "Какой город был административным центром Туркестанского генерал-губернаторства?", [["Samarqand", "Самарканд"], ["Qo'qon", "Коканд"], ["Toshkent", "Ташкент"], ["Buxoro", "Бухара"]], 2],
+        ["Rossiya qo'shinlari Samarqandni qachon egallagan?", "Когда российские войска заняли Самарканд?", [["1865-yilda", "В 1865 г."], ["1873-yilda", "В 1873 г."], ["1876-yilda", "В 1876 г."], ["1868-yilda", "В 1868 г."]], 3],
+        ["Rossiyaning O'rta Osiyoni bosib olishdan asosiy iqtisodiy maqsadi nima edi?", "Какова была главная экономическая цель завоевания Средней Азии Россией?", [["Xom ashyo (paxta) va savdo bozorlari", "Сырьё (хлопок) и рынки сбыта"], ["Neft qazib olish", "Добыча нефти"], ["Oltin qazib olish", "Добыча золота"], ["Baliq ovlash", "Рыболовство"]], 0],
+        ["1916-yilgi qo'zg'olonning bevosita sababi nima edi?", "Что стало непосредственной причиной восстания 1916 г.?", [["Soliqlarning bekor qilinishi", "Отмена налогов"], ["Mahalliy aholini front orti ishlariga safarbar qilish haqidagi farmon", "Указ о мобилизации местного населения на тыловые работы"], ["Temir yo'l qurilishi", "Строительство железной дороги"], ["Saylovlar o'tkazilishi", "Проведение выборов"]], 1],
+        ["Orenburg–Toshkent temir yo'li qachon ishga tushirilgan?", "Когда была открыта железная дорога Оренбург–Ташкент?", [["1880-yilda", "В 1880 г."], ["1917-yilda", "В 1917 г."], ["1906-yilda", "В 1906 г."], ["1888-yilda", "В 1888 г."]], 2],
+        ["Andijon qo'zg'oloni qachon bo'lgan?", "Когда произошло Андижанское восстание?", [["1865-yilda", "В 1865 г."], ["1916-yilda", "В 1916 г."], ["1876-yilda", "В 1876 г."], ["1898-yilda", "В 1898 г."]], 3]
+      ]
+    },
+    {
+      "t": ["Jadidchilik harakati", "Джадидское движение"],
+      "q": [
+        ["Jadidchilik harakatining asosiy maqsadlaridan biri nima edi?", "Какова была одна из главных целей джадидского движения?", [["Yangi usul maktablari orqali ma'rifat tarqatish", "Просвещение через новометодные школы"], ["Xonliklarni tiklash", "Восстановление ханств"], ["Ko'chmanchilikka qaytish", "Возврат к кочевничеству"], ["Savdoni taqiqlash", "Запрет торговли"]], 0],
+        ["«Padarkush» dramasining muallifi kim?", "Кто автор драмы «Падаркуш» («Отцеубийца»)?", [["Abdulla Qodiriy", "Абдулла Кадыри"], ["Mahmudxo'ja Behbudiy", "Махмудходжа Бехбуди"], ["Cho'lpon", "Чулпан"], ["Abdurauf Fitrat", "Абдурауф Фитрат"]], 1],
+        ["«O'tgan kunlar» romanining muallifi kim?", "Кто автор романа «Минувшие дни» («Утган кунлар»)?", [["Cho'lpon", "Чулпан"], ["Abdurauf Fitrat", "Абдурауф Фитрат"], ["Abdulla Qodiriy", "Абдулла Кадыри"], ["Mahmudxo'ja Behbudiy", "Махмудходжа Бехбуди"]], 2],
+        ["«Adibi avval» alifbe kitobini yozgan jadid ma'rifatparvari kim?", "Какой джадид-просветитель написал букварь «Адиби аввал»?", [["Mahmudxo'ja Behbudiy", "Махмудходжа Бехбуди"], ["Abdurauf Fitrat", "Абдурауф Фитрат"], ["Cho'lpon", "Чулпан"], ["Munavvar qori Abdurashidxonov", "Мунаввар кары Абдурашидханов"]], 3],
+        ["«Kecha va kunduz» romanining muallifi kim?", "Кто автор романа «Ночь и день» («Кеча ва кундуз»)?", [["Cho'lpon", "Чулпан"], ["Abdulla Qodiriy", "Абдулла Кадыри"], ["Abdurauf Fitrat", "Абдурауф Фитрат"], ["Hamza Hakimzoda Niyoziy", "Хамза Хакимзаде Ниязи"]], 0],
+        ["«Jadid» so'zi qanday ma'noni bildiradi?", "Что означает слово «джадид»?", [["Eski", "Старый"], ["Yangi", "Новый"], ["Ilmli", "Учёный"], ["Ozod", "Свободный"]], 1],
+        ["Mahmudxo'ja Behbudiy nashr qilgan jurnal qaysi?", "Какой журнал издавал Махмудходжа Бехбуди?", [["«Mushtum»", "«Муштум»"], ["«Ishtirokiyun»", "«Иштиракиюн»"], ["«Oyina»", "«Ойина»"], ["«Qizil O'zbekiston»", "«Кизил Узбекистон»"]], 2],
+        ["Jadidlarning ko'pchiligi qaysi yillardagi qatag'onlar qurboni bo'lgan?", "В годы каких репрессий погибло большинство джадидов?", [["1865–1868-yillar", "1865–1868 гг."], ["1916-yil", "1916 г."], ["1941–1945-yillar", "1941–1945 гг."], ["1937–1938-yillar", "1937–1938 гг."]], 3],
+        ["Abdurauf Fitratning asari qaysi?", "Какое произведение принадлежит Абдурауфу Фитрату?", [["«Abulfayzxon»", "«Абулфайз-хан»"], ["«O'tgan kunlar»", "«Минувшие дни»"], ["«Padarkush»", "«Падаркуш»"], ["«Kecha va kunduz»", "«Ночь и день»"]], 0],
+        ["1917-yil noyabrda Qo'qonda e'lon qilingan davlat tuzilmasi qaysi?", "Какое государственное образование было провозглашено в Коканде в ноябре 1917 г.?", [["Alash O'rda", "Алаш-Орда"], ["Turkiston muxtoriyati", "Туркестанская автономия"], ["Buxoro XSR", "Бухарская НСР"], ["Turkiston ASSR", "Туркестанская АССР"]], 1]
+      ]
+    },
+    {
+      "t": ["Sovet hokimiyati yillari (1917–1941)", "Годы советской власти (1917–1941)"],
+      "q": [
+        ["Turkiston muxtoriyati bolsheviklar tomonidan qachon tugatilgan?", "Когда Туркестанская автономия была ликвидирована большевиками?", [["1917-yil noyabrda", "В ноябре 1917 г."], ["1924-yilda", "В 1924 г."], ["1918-yil fevralda", "В феврале 1918 г."], ["1920-yilda", "В 1920 г."]], 2],
+        ["Turkiston muxtoriyati hukumatining rahbarlaridan biri kim?", "Кто был одним из руководителей правительства Туркестанской автономии?", [["Fayzulla Xo'jayev", "Файзулла Ходжаев"], ["Akmal Ikromov", "Акмаль Икрамов"], ["Yo'ldosh Oxunboboyev", "Юлдаш Ахунбабаев"], ["Mustafo Cho'qay", "Мустафа Чокай"]], 3],
+        ["O'rta Osiyoda milliy-hududiy chegaralanish qachon o'tkazilgan?", "Когда было проведено национально-территориальное размежевание в Средней Азии?", [["1924-yilda", "В 1924 г."], ["1917-yilda", "В 1917 г."], ["1936-yilda", "В 1936 г."], ["1941-yilda", "В 1941 г."]], 0],
+        ["O'zbekiston SSRning ilk poytaxti qaysi shahar bo'lgan?", "Какой город был первой столицей Узбекской ССР?", [["Toshkent", "Ташкент"], ["Samarqand", "Самарканд"], ["Buxoro", "Бухара"], ["Qo'qon", "Коканд"]], 1],
+        ["O'zbekiston SSR poytaxti qachon Toshkentga ko'chirilgan?", "Когда столица Узбекской ССР была перенесена в Ташкент?", [["1924-yilda", "В 1924 г."], ["1936-yilda", "В 1936 г."], ["1930-yilda", "В 1930 г."], ["1966-yilda", "В 1966 г."]], 2],
+        ["O'zbekiston SSR Xalq Komissarlari Sovetining birinchi raisi kim?", "Кто был первым председателем Совнаркома Узбекской ССР?", [["Akmal Ikromov", "Акмаль Икрамов"], ["Usmon Yusupov", "Усман Юсупов"], ["Sharof Rashidov", "Шараф Рашидов"], ["Fayzulla Xo'jayev", "Файзулла Ходжаев"]], 3],
+        ["1927-yilda boshlangan, ayollarni paranjidan voz kechishga undagan kampaniya qanday atalgan?", "Как называлась начатая в 1927 г. кампания по снятию паранджи?", [["«Hujum»", "«Худжум»"], ["«Kollektivlashtirish»", "«Коллективизация»"], ["«Industrlashtirish»", "«Индустриализация»"], ["«Yangi iqtisodiy siyosat»", "«Новая экономическая политика»"]], 0],
+        ["Sovet hokimiyatiga qarshi qurolli harakat sovet tarixshunosligida qanday atalgan?", "Как в советской историографии называлось вооружённое движение против советской власти?", [["Jadidchilik", "Джадидизм"], ["Bosmachilik", "Басмачество"], ["Hujum", "Худжум"], ["Kollektivlashtirish", "Коллективизация"]], 1],
+        ["Qishloq xo'jaligini kollektivlashtirish natijasida qanday xo'jaliklar tuzilgan?", "Какие хозяйства создавались в результате коллективизации сельского хозяйства?", [["Fermer xo'jaliklari", "Фермерские хозяйства"], ["Xususiy mulklar", "Частные поместья"], ["Kolxozlar", "Колхозы"], ["Aksiyadorlik jamiyatlari", "Акционерные общества"]], 2],
+        ["Qoraqalpog'iston ASSR O'zbekiston SSR tarkibiga qachon kirgan?", "Когда Каракалпакская АССР вошла в состав Узбекской ССР?", [["1924-yilda", "В 1924 г."], ["1925-yilda", "В 1925 г."], ["1991-yilda", "В 1991 г."], ["1936-yilda", "В 1936 г."]], 3]
+      ]
+    }
+  ]
+}
