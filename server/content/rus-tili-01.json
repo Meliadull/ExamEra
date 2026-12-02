@@ -1,0 +1,83 @@
+{
+  "key": "rus-tili",
+  "from": 1,
+  "name": ["Rus tili", "Русский язык"],
+  "aliases": ["russian", "русский"],
+  "topics": [
+    {
+      "t": ["Fonetika: tovushlar va harflar", "Фонетика: звуки и буквы"],
+      "q": [
+        ["Rus alifbosida nechta harf bor?", "Сколько букв в русском алфавите?", ["33", "32", "31", "35"], 0],
+        ["Qaysi harf tovushni bildirmaydi?", "Какая буква не обозначает звука?", ["а", "ъ", "м", "о"], 1],
+        ["«ёж» so'zida nechta tovush bor?", "Сколько звуков в слове «ёж»?", ["1", "2", "3", "4"], 2],
+        ["Qaysi undosh doim qattiq talaffuz qilinadi?", "Какой согласный всегда твёрдый?", ["ч", "щ", "й", "ш"], 3],
+        ["Qaysi undosh doim yumshoq talaffuz qilinadi?", "Какой согласный всегда мягкий?", ["ч", "ж", "ц", "ш"], 0],
+        ["Rus tilida nechta unli harf bor?", "Сколько гласных букв в русском языке?", ["6", "10", "9", "12"], 1],
+        ["Qaysi so'zda tovushlar soni harflar sonidan ko'p?", "В каком слове звуков больше, чем букв?", ["стол", "конь", "яма", "лес"], 2],
+        ["Qaysi so'zda harflar soni tovushlar sonidan ko'p?", "В каком слове букв больше, чем звуков?", ["дом", "ель", "юла", "мышь"], 3],
+        ["Qaysi juftlik jarangli–jarangsiz juftlikni hosil qiladi?", "Какая пара образует пару по звонкости–глухости?", ["б — п", "м — н", "л — р", "й — х"], 0],
+        ["Qaysi undosh jarangsiz?", "Какой согласный глухой?", ["з", "с", "д", "г"], 1]
+      ]
+    },
+    {
+      "t": ["Urg'u va orfoepiya", "Ударение и орфоэпия"],
+      "q": [
+        ["Urg'u to'g'ri qo'yilgan so'zni tanlang (urg'uli unli bosh harf bilan berilgan).", "Выберите слово с правильным ударением (ударная гласная выделена заглавной буквой).", ["звОнит", "дОговор", "звонИт", "катАлог"], 2],
+        ["Urg'u to'g'ri qo'yilgan so'zni tanlang (urg'uli unli bosh harf bilan berilgan).", "Выберите слово с правильным ударением (ударная гласная выделена заглавной буквой).", ["квАртал", "тортЫ", "щАвель", "жалюзИ"], 3],
+        ["Urg'u to'g'ri qo'yilgan so'zni tanlang (urg'uli unli bosh harf bilan berilgan).", "Выберите слово с правильным ударением (ударная гласная выделена заглавной буквой).", ["красИвее", "звОнит", "дОговор", "тортЫ"], 0],
+        ["Urg'u to'g'ri qo'yilgan so'zni tanlang (urg'uli unli bosh harf bilan berilgan).", "Выберите слово с правильным ударением (ударная гласная выделена заглавной буквой).", ["свеклА", "каталОг", "звОнишь", "бАловать"], 1],
+        ["Rus tilidagi urg'u qanday xususiyatga ega?", "Каким является ударение в русском языке?", [["Doim birinchi bo'g'inda", "Всегда на первом слоге"], ["Doim oxirgi bo'g'inda", "Всегда на последнем слоге"], ["Erkin (turli bo'g'inda) va harakatchan", "Свободное (разноместное) и подвижное"], ["Doim oxiridan oldingi bo'g'inda", "Всегда на предпоследнем слоге"]], 2],
+        ["Urg'u to'g'ri qo'yilgan so'zni tanlang (urg'uli unli bosh harf bilan berilgan).", "Выберите слово с правильным ударением (ударная гласная выделена заглавной буквой).", ["бАловать", "дОговор", "квАртал", "обеспЕчение"], 3],
+        ["Urg'u to'g'ri qo'yilgan so'zni tanlang (urg'uli unli bosh harf bilan berilgan).", "Выберите слово с правильным ударением (ударная гласная выделена заглавной буквой).", ["докумЕнт", "звОнит", "дОговор", "квАртал"], 0],
+        ["Urg'u to'g'ri qo'yilgan so'zni tanlang (urg'uli unli bosh harf bilan berilgan).", "Выберите слово с правильным ударением (ударная гласная выделена заглавной буквой).", ["щАвель", "щавЕль", "катАлог", "тортЫ"], 1],
+        ["Urg'u to'g'ri qo'yilgan so'zni tanlang (urg'uli unli bosh harf bilan berilgan).", "Выберите слово с правильным ударением (ударная гласная выделена заглавной буквой).", ["созЫв", "жАлюзи", "свЁкла", "нАчался"], 2],
+        ["Orfoepiya nimani o'rganadi?", "Что изучает орфоэпия?", [["So'z tarkibini", "Состав слова"], ["Gap tuzilishini", "Строение предложения"], ["So'z ma'nosini", "Значение слова"], ["To'g'ri talaffuz me'yorlarini", "Нормы правильного произношения"]], 3]
+      ]
+    },
+    {
+      "t": ["Orfografiya: urg'usiz unlilar", "Орфография: безударные гласные"],
+      "q": [
+        ["Qaysi so'zda tushirib qoldirilgan urg'usiz unli «е»?", "В каком слове пропущена безударная гласная «е»?", ["л..сной", "д..ма", "тр..ва", "г..ра"], 0],
+        ["Qaysi so'zda tushirib qoldirilgan urg'usiz unli «о»?", "В каком слове пропущена безударная гласная «о»?", ["тр..ва", "в..да", "з..мля", "пл..сать"], 1],
+        ["Qaysi so'zda tushirib qoldirilgan urg'usiz unli «а»?", "В каком слове пропущена безударная гласная «а»?", ["в..да", "з..мля", "тр..ва", "л..сной"], 2],
+        ["Qaysi so'zda tushirib qoldirilgan urg'usiz unli «и»?", "В каком слове пропущена безударная гласная «и»?", ["в..да", "г..ра", "тр..ва", "л..стовой"], 3],
+        ["Tekshiriladigan urg'usiz unlini qanday tekshirish kerak?", "Как проверить проверяемую безударную гласную?", [["So'zni o'zgartirib, unlini urg'uli holatga keltirish", "Изменить слово так, чтобы гласная стала ударной"], ["So'zni albatta ko'plikka qo'yish", "Обязательно поставить слово во множественном числе"], ["Harflarni sanash", "Посчитать буквы"], ["So'zni bo'g'inlarga ajratish", "Разделить слово на слоги"]], 0],
+        ["Tushirib qoldirilgan harfni toping: заг..рать", "Вставьте пропущенную букву: заг..рать", ["а", "о", "е", "и"], 1],
+        ["Tushirib qoldirilgan harfni toping: р..стение", "Вставьте пропущенную букву: р..стение", ["о", "е", "а", "и"], 2],
+        ["Qaysi so'zda tushirib qoldirilgan harf «о»?", "В каком слове пропущена буква «о»?", ["к..сание", "изл..гать", "предл..гать", "пол..жить"], 3],
+        ["Tushirib qoldirilgan harfni toping: з..ря", "Вставьте пропущенную букву: з..ря", ["а", "о", "е", "я"], 0],
+        ["Qaysi so'zda tushirib qoldirilgan harf «и»?", "В каком слове пропущена буква «и»?", ["зап..реть", "соб..рать", "ум..реть", "бл..стеть"], 1]
+      ]
+    },
+    {
+      "t": ["Undoshlar imlosi", "Правописание согласных"],
+      "q": [
+        ["Tushirib qoldirilgan harfni toping: ду..", "Вставьте пропущенную букву: ду..", ["п", "д", "б", "т"], 2],
+        ["Tushirib qoldirilgan harfni toping: лё..кий", "Вставьте пропущенную букву: лё..кий", ["к", "х", "ш", "г"], 3],
+        ["Qaysi so'zda talaffuz qilinmaydigan «т» undoshi yoziladi?", "В каком слове пишется непроизносимая согласная «т»?", ["чес..ный", "опас..ный", "ужас..ный", "вкус..ный"], 0],
+        ["Qaysi so'z to'g'ri yozilgan?", "Какое слово написано правильно?", ["калектив", "коллектив", "колектив", "каллектив"], 1],
+        ["Qaysi so'zda ajratuvchi «ъ» yoziladi?", "В каком слове пишется разделительный «ъ»?", ["в..юга", "сем..я", "под..езд", "солов..и"], 2],
+        ["Tushirib qoldirilgan harfni toping: бе..шумный", "Вставьте пропущенную букву: бе..шумный", ["з", "ж", "ш", "с"], 3],
+        ["Tushirib qoldirilgan harfni toping: ра..бить", "Вставьте пропущенную букву: ра..бить", ["з", "с", "ж", "ш"], 0],
+        ["Qaysi so'zning oxirida «ь» yozilmaydi?", "В конце какого слова не пишется «ь»?", ["доч..", "мяч..", "ноч..", "рож.."], 1],
+        ["Qaysi so'z to'g'ri yozilgan?", "Какое слово написано правильно?", ["аппетид", "апетит", "аппетит", "апетид"], 2],
+        ["Qaysi so'zning oxirida «ь» yoziladi?", "В конце какого слова пишется «ь»?", ["плащ..", "врач..", "товарищ..", "помощ.."], 3]
+      ]
+    },
+    {
+      "t": ["So'z tarkibi (morfemika)", "Состав слова (морфемика)"],
+      "q": [
+        ["So'zning qaysi qismi umumiy leksik ma'noni ifodalaydi?", "Какая часть слова выражает общее лексическое значение?", ["корень", "приставка", "суффикс", "окончание"], 0],
+        ["So'zning o'zgaruvchi qismi (shakl yasovchi qo'shimcha) qaysi?", "Какая часть слова является изменяемой?", ["корень", "окончание", "приставка", "основа"], 1],
+        ["«подснежник» so'zidagi suffiks qaysi?", "Какой суффикс в слове «подснежник»?", ["под-", "-снеж-", "-ник", "-ж-"], 2],
+        ["«пригородный» so'zidagi old qo'shimcha (приставка) qaysi?", "Какая приставка в слове «пригородный»?", ["-город-", "-н-", "-ый", "при-"], 3],
+        ["Qaysi so'zda nol qo'shimcha (нулевое окончание) bor?", "В каком слове нулевое окончание?", ["стол", "окно", "книга", "дома"], 0],
+        ["«вода» so'zining o'zakdosh so'zini toping.", "Найдите однокоренное слово к слову «вода».", ["водитель", "водяной", "водить", "проводник"], 1],
+        ["So'z asosi (основа) nima?", "Что такое основа слова?", [["Faqat o'zak", "Только корень"], ["Old qo'shimcha va o'zak", "Приставка и корень"], ["So'zning qo'shimchasiz (окончаниесиз) qismi", "Часть слова без окончания"], ["Окончание va suffiks", "Окончание и суффикс"]], 2],
+        ["Qaysi so'zda old qo'shimcha (приставка) yo'q?", "В каком слове нет приставки?", ["подход", "выход", "заход", "ходьба"], 3],
+        ["«учительница» so'zidagi suffikslarni toping.", "Найдите суффиксы в слове «учительница».", ["-и-, -тель-, -ниц-", "уч-, -а", "только -тель-", "-ниц-, -а"], 0],
+        ["Qaysi so'z «лес» so'zi bilan o'zakdosh emas?", "Какое слово не является однокоренным к слову «лес»?", ["лесник", "лестница", "лесной", "перелесок"], 1]
+      ]
+    }
+  ]
+}
