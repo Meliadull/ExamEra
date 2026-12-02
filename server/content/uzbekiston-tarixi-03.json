@@ -1,0 +1,83 @@
+{
+  "key": "uzbekiston-tarixi",
+  "from": 11,
+  "name": ["O'zbekiston tarixi", "История Узбекистана"],
+  "aliases": ["история узбекистана", "uzbekistan tarixi"],
+  "topics": [
+    {
+      "t": ["Mo'g'ullar istilosi", "Монгольское завоевание"],
+      "q": [
+        ["Chingizxon qo'shinlari Movarounnahrga qachon bostirib kirgan?", "Когда войска Чингисхана вторглись в Мавераннахр?", [["1219-yilda", "В 1219 г."], ["1370-yilda", "В 1370 г."], ["1040-yilda", "В 1040 г."], ["1501-yilda", "В 1501 г."]], 0],
+        ["O'tror mudofaasiga kim rahbarlik qilgan?", "Кто руководил обороной Отрара?", [["Temur Malik", "Тимур-Мелик"], ["Inalchiq (G'oyirxon)", "Иналчик (Гаир-хан)"], ["Jaloliddin Manguberdi", "Джелал ад-Дин"], ["Mahmud Torobiy", "Махмуд Тараби"]], 1],
+        ["Xo'jand mudofaasiga kim boshchilik qilgan?", "Кто возглавил оборону Ходжента?", [["Inalchiq", "Иналчик"], ["Mahmud Torobiy", "Махмуд Тараби"], ["Temur Malik", "Тимур-Мелик"], ["Otsiz", "Атсыз"]], 2],
+        ["1238-yilda Buxoroda mo'g'ullarga qarshi ko'tarilgan qo'zg'olon rahbari kim?", "Кто возглавил восстание против монголов в Бухаре в 1238 г.?", [["Temur Malik", "Тимур-Мелик"], ["Muqanna", "Муканна"], ["Inalchiq", "Иналчик"], ["Mahmud Torobiy", "Махмуд Тараби"]], 3],
+        ["Chingizxon vafotidan so'ng Movarounnahr qaysi o'g'lining ulusiga kirgan?", "В улус какого сына Чингисхана вошёл Мавераннахр?", [["Chig'atoy", "Чагатая"], ["Jo'chi", "Джучи"], ["O'qtoy", "Угэдэя"], ["Tuluy", "Толуя"]], 0],
+        ["Chig'atoy ulusida pul va ma'muriy islohot o'tkazgan xon kim?", "Какой хан провёл денежную и административную реформу в Чагатайском улусе?", [["Botuxon", "Батый"], ["Kebekxon", "Кебек-хан"], ["Hulagu", "Хулагу"], ["Berka", "Берке"]], 1],
+        ["Mo'g'ullar imperiyasining asoschisi kim?", "Кто основал Монгольскую империю?", [["Botuxon", "Батый"], ["O'qtoy", "Угэдэй"], ["Chingizxon", "Чингисхан"], ["Hulagu", "Хулагу"]], 2],
+        ["Mo'g'ullar davlatining qonunlar to'plami qanday ataladi?", "Как назывался свод законов Монгольского государства?", [["Avesto", "Авеста"], ["Temur tuzuklari", "Уложение Тимура"], ["Qutadg'u bilig", "Кутадгу билиг"], ["Yasa", "Яса"]], 3],
+        ["Temuchin qaysi yili «Chingizxon» deb e'lon qilingan?", "В каком году Темучин был провозглашён Чингисханом?", [["1206-yilda", "В 1206 г."], ["1219-yilda", "В 1219 г."], ["1227-yilda", "В 1227 г."], ["1162-yilda", "В 1162 г."]], 0],
+        ["Mo'g'ullar Xorazm poytaxti Gurganjni qachon egallagan?", "Когда монголы захватили столицу Хорезма Гургандж?", [["1219-yilda", "В 1219 г."], ["1221-yilda", "В 1221 г."], ["1238-yilda", "В 1238 г."], ["1370-yilda", "В 1370 г."]], 1]
+      ]
+    },
+    {
+      "t": ["Amir Temur davlati", "Государство Амира Темура"],
+      "q": [
+        ["Amir Temur qaysi yili tug'ilgan?", "В каком году родился Амир Темур?", [["1405-yilda", "В 1405 г."], ["1370-yilda", "В 1370 г."], ["1336-yilda", "В 1336 г."], ["1483-yilda", "В 1483 г."]], 2],
+        ["Amir Temur qayerda tug'ilgan?", "Где родился Амир Темур?", [["Samarqandda", "В Самарканде"], ["Buxoroda", "В Бухаре"], ["Termizda", "В Термезе"], ["Kesh (Shahrisabz) yaqinidagi Xo'ja Ilg'or qishlog'ida", "В селении Ходжа-Ильгар близ Кеша (Шахрисабза)"]], 3],
+        ["Amir Temur qachon Balxdagi qurultoyda oliy hukmdor deb e'lon qilingan?", "Когда Амир Темур был провозглашён верховным правителем на курултае в Балхе?", [["1370-yilda", "В 1370 г."], ["1336-yilda", "В 1336 г."], ["1405-yilda", "В 1405 г."], ["1219-yilda", "В 1219 г."]], 0],
+        ["Amir Temur davlatining poytaxti qaysi shahar?", "Какой город был столицей государства Амира Темура?", [["Buxoro", "Бухара"], ["Samarqand", "Самарканд"], ["Hirot", "Герат"], ["Shahrisabz", "Шахрисабз"]], 1],
+        ["1402-yilgi Anqara jangida Amir Temur kimni yengdi?", "Кого разбил Амир Темур в Анкарской битве 1402 г.?", [["To'xtamishni", "Тохтамыша"], ["Hulaguni", "Хулагу"], ["Usmonli sulton Boyazid I ni", "Османского султана Баязида I"], ["Mahmud G'aznaviyni", "Махмуда Газневи"]], 2],
+        ["1395-yilda Amir Temur To'xtamishni qaysi daryo bo'yida tor-mor etdi?", "На берегу какой реки Амир Темур разгромил Тохтамыша в 1395 г.?", [["Amudaryo", "Амударья"], ["Sirdaryo", "Сырдарья"], ["Volga", "Волга"], ["Terek", "Терек"]], 3],
+        ["Amir Temur qaysi yili vafot etgan?", "В каком году умер Амир Темур?", [["1405-yilda", "В 1405 г."], ["1370-yilda", "В 1370 г."], ["1402-yilda", "В 1402 г."], ["1449-yilda", "В 1449 г."]], 0],
+        ["«Temur tuzuklari» asari nima haqida?", "О чём «Уложение Тимура»?", [["Tibbiyot haqida", "О медицине"], ["Davlat boshqaruvi va harbiy ish haqida", "О государственном управлении и военном деле"], ["Astronomiya haqida", "Об астрономии"], ["She'riyat haqida", "О поэзии"]], 1],
+        ["Amir Temur dafn etilgan maqbara qaysi?", "В каком мавзолее похоронен Амир Темур?", [["Shohizinda", "Шахи-Зинда"], ["Ismoil Somoniy maqbarasi", "Мавзолей Исмаила Самани"], ["Go'ri Amir", "Гур-Эмир"], ["Bibixonim", "Биби-Ханым"]], 2],
+        ["Amir Temur Shahrisabzda qurdirgan saroy qanday ataladi?", "Как называется дворец, построенный Амиром Темуром в Шахрисабзе?", [["Registon", "Регистан"], ["Bibixonim", "Биби-Ханым"], ["Ko'kaldosh", "Кукельдаш"], ["Oqsaroy", "Ак-Сарай"]], 3]
+      ]
+    },
+    {
+      "t": ["Temuriylar davri madaniyati", "Культура эпохи Тимуридов"],
+      "q": [
+        ["Samarqandda rasadxona qurdirgan temuriy hukmdor kim?", "Какой правитель-Тимурид построил обсерваторию в Самарканде?", [["Mirzo Ulug'bek", "Мирзо Улугбек"], ["Shohrux", "Шахрух"], ["Husayn Boyqaro", "Хусейн Байкара"], ["Bobur", "Бабур"]], 0],
+        ["Ulug'bekning yulduzlar jadvali qanday nomlanadi?", "Как называются звёздные таблицы Улугбека?", [["«Boburnoma»", "«Бабур-наме»"], ["«Ziji jadidi Ko'ragoniy»", "«Зидж-и джадид-и Гурагани»"], ["«Xamsa»", "«Хамса»"], ["«Zafarnoma»", "«Зафар-наме»"]], 1],
+        ["Alisher Navoiyning besh dostondan iborat asari qaysi?", "Какое произведение Алишера Навои состоит из пяти поэм?", [["«Boburnoma»", "«Бабур-наме»"], ["«Devoni hikmat»", "«Диван-и хикмат»"], ["«Xamsa»", "«Хамса»"], ["«Shohnoma»", "«Шахнаме»"]], 2],
+        ["Alisher Navoiy qaysi shaharda tug'ilgan?", "В каком городе родился Алишер Навои?", [["Samarqand", "Самарканд"], ["Buxoro", "Бухара"], ["Andijon", "Андижан"], ["Hirot", "Герат"]], 3],
+        ["Alisher Navoiyning yaqin do'sti bo'lgan temuriy hukmdor kim?", "Какой правитель-Тимурид был близким другом Алишера Навои?", [["Sulton Husayn Boyqaro", "Султан Хусейн Байкара"], ["Mirzo Ulug'bek", "Мирзо Улугбек"], ["Shohrux", "Шахрух"], ["Abdullaxon II", "Абдулла-хан II"]], 0],
+        ["Temuriylar davrida Hirotda ijod qilgan buyuk musavvir kim?", "Какой великий художник-миниатюрист творил в Герате при Тимуридах?", [["Rudakiy", "Рудаки"], ["Kamoliddin Behzod", "Камалиддин Бехзад"], ["Lutfiy", "Лутфи"], ["Abdurahmon Jomiy", "Абдурахман Джами"]], 1],
+        ["Ulug'bek madrasasi Samarqandning qaysi maydonida joylashgan?", "На какой площади Самарканда находится медресе Улугбека?", [["Labi hovuz", "Ляби-хауз"], ["Ichan qal'a", "Ичан-кала"], ["Registon", "Регистан"], ["Chorsu", "Чорсу"]], 2],
+        ["«Boburnoma» asarining muallifi kim?", "Кто автор «Бабур-наме»?", [["Alisher Navoiy", "Алишер Навои"], ["Mirzo Ulug'bek", "Мирзо Улугбек"], ["Husayn Boyqaro", "Хусейн Байкара"], ["Zahiriddin Muhammad Bobur", "Захириддин Мухаммад Бабур"]], 3],
+        ["Navoiyning turkiy va forsiy tillarni qiyoslagan asari qaysi?", "В каком произведении Навои сравнил тюркский и персидский языки?", [["«Muhokamat ul-lug'atayn»", "«Мухакамат ал-лугатайн»"], ["«Xamsa»", "«Хамса»"], ["«Mahbub ul-qulub»", "«Махбуб ал-кулуб»"], ["«Lison ut-tayr»", "«Лисан ат-тайр»"]], 0],
+        ["Bobur Hindistonda qaysi saltanatga asos solgan?", "Какую державу основал Бабур в Индии?", [["Usmonlilar saltanati", "Османскую"], ["Boburiylar (Buyuk mo'g'ullar) saltanati", "Державу Бабуридов (Великих Моголов)"], ["Safaviylar davlati", "Государство Сефевидов"], ["Shayboniylar davlati", "Государство Шейбанидов"]], 1]
+      ]
+    },
+    {
+      "t": ["Shayboniylar davlati", "Государство Шейбанидов"],
+      "q": [
+        ["Movarounnahrda Shayboniylar davlatiga kim asos solgan?", "Кто основал государство Шейбанидов в Мавераннахре?", [["Abdullaxon II", "Абдулла-хан II"], ["Ubaydullaxon", "Убайдулла-хан"], ["Muhammad Shayboniyxon", "Мухаммад Шейбани-хан"], ["Ko'chkunchixon", "Кучкунджи-хан"]], 2],
+        ["Shayboniyxon Samarqandni uzil-kesil qachon egalladi?", "Когда Шейбани-хан окончательно овладел Самаркандом?", [["1370-yilda", "В 1370 г."], ["1405-yilda", "В 1405 г."], ["1598-yilda", "В 1598 г."], ["1501-yilda", "В 1501 г."]], 3],
+        ["Shayboniylar davlatining eng qudratli hukmdori kim?", "Кто был самым могущественным правителем Шейбанидов?", [["Abdullaxon II", "Абдулла-хан II"], ["Abulxayrxon", "Абулхайр-хан"], ["Ubaydullaxon", "Убайдулла-хан"], ["Ko'chkunchixon", "Кучкунджи-хан"]], 0],
+        ["Abdullaxon II davrida davlat poytaxti qaysi shahar bo'lgan?", "Какой город был столицей при Абдулла-хане II?", [["Samarqand", "Самарканд"], ["Buxoro", "Бухара"], ["Xiva", "Хива"], ["Qo'qon", "Коканд"]], 1],
+        ["Shayboniyxon 1510-yilda qayerdagi jangda halok bo'lgan?", "Где погиб Шейбани-хан в 1510 г.?", [["Anqara yaqinida", "Под Анкарой"], ["Panipatda", "При Панипате"], ["Marv yaqinida", "Под Мервом"], ["Talasda", "При Таласе"]], 2],
+        ["Shayboniyxon qaysi davlat qo'shinlariga qarshi jangda halok bo'lgan?", "В битве с войском какого государства погиб Шейбани-хан?", [["Mo'g'ullar", "Монголов"], ["Rossiya", "России"], ["Usmonlilar", "Османов"], ["Safaviylar", "Сефевидов"]], 3],
+        ["Shayboniylar davrida Buxoroda qurilgan madrasa qaysi?", "Какое медресе построено в Бухаре при Шейбанидах?", [["Mir Arab madrasasi", "Медресе Мири-Араб"], ["Ulug'bek madrasasi (Samarqand)", "Медресе Улугбека (Самарканд)"], ["Bibixonim masjidi", "Мечеть Биби-Ханым"], ["Go'ri Amir maqbarasi", "Мавзолей Гур-Эмир"]], 0],
+        ["Bobur 1526-yilda qaysi jangda g'alaba qozonib, Hindistonda davlat tuzgan?", "В какой битве в 1526 г. победил Бабур, основав государство в Индии?", [["Anqara jangi", "Анкарская битва"], ["Panipat jangi", "Битва при Панипате"], ["Kulikovo jangi", "Куликовская битва"], ["Talas jangi", "Таласская битва"]], 1],
+        ["Buxoroda Shayboniylar sulolasi o'rniga Ashtarxoniylar qachon keldi?", "Когда в Бухаре Шейбанидов сменили Аштарханиды?", [["1501-yilda", "В 1501 г."], ["1370-yilda", "В 1370 г."], ["1601-yilda", "В 1601 г."], ["1868-yilda", "В 1868 г."]], 2],
+        ["Abdullaxon II davrida keng ko'lamda qanday ishlar amalga oshirilgan?", "Какие работы широко проводились при Абдулла-хане II?", [["Temir yo'l qurilgan", "Строились железные дороги"], ["Universitetlar ochilgan", "Открывались университеты"], ["Konstitutsiya qabul qilingan", "Была принята конституция"], ["Karvonsaroy, sardoba va ko'priklar qurilgan", "Строились караван-сараи, сардобы и мосты"]], 3]
+      ]
+    },
+    {
+      "t": ["Buxoro xonligi va amirligi", "Бухарское ханство и эмират"],
+      "q": [
+        ["Buxoroda Ashtarxoniylar (Joniylar) sulolasi qachon hokimiyatga kelgan?", "Когда в Бухаре к власти пришла династия Аштарханидов (Джанидов)?", [["1601-yilda", "В 1601 г."], ["1370-yilda", "В 1370 г."], ["1756-yilda", "В 1756 г."], ["1920-yilda", "В 1920 г."]], 0],
+        ["Buxoroda Mang'itlar sulolasi qachon hokimiyatga kelgan?", "Когда в Бухаре к власти пришла династия Мангытов?", [["1601-yilda", "В 1601 г."], ["1756-yilda", "В 1756 г."], ["1868-yilda", "В 1868 г."], ["1501-yilda", "В 1501 г."]], 1],
+        ["Buxoro hukmdori qachondan boshlab «amir» unvonini olgan (Shohmurod)?", "С какого времени правитель Бухары стал носить титул «эмир» (Шахмурад)?", [["1601-yildan", "С 1601 г."], ["1709-yildan", "С 1709 г."], ["1785-yildan", "С 1785 г."], ["1920-yildan", "С 1920 г."]], 2],
+        ["Buxoro amirligining so'nggi amiri kim?", "Кто был последним эмиром Бухары?", [["Amir Muzaffar", "Эмир Музаффар"], ["Amir Nasrullo", "Эмир Насрулла"], ["Amir Shohmurod", "Эмир Шахмурад"], ["Sayyid Olimxon", "Сейид Алим-хан"]], 3],
+        ["Buxoro amirligi qachon Rossiyaning vassaliga (protektoratiga) aylangan?", "Когда Бухарский эмират стал вассалом (протекторатом) России?", [["1868-yilda", "В 1868 г."], ["1920-yilda", "В 1920 г."], ["1756-yilda", "В 1756 г."], ["1924-yilda", "В 1924 г."]], 0],
+        ["Buxoro amirligi qachon tugatilgan?", "Когда был ликвидирован Бухарский эмират?", [["1868-yilda", "В 1868 г."], ["1920-yilda", "В 1920 г."], ["1924-yilda", "В 1924 г."], ["1991-yilda", "В 1991 г."]], 1],
+        ["Buxoro amirligi tugatilgach qanday respublika tuzilgan?", "Какая республика была образована после ликвидации Бухарского эмирата?", [["Turkiston ASSR", "Туркестанская АССР"], ["Xorazm XSR", "Хорезмская НСР"], ["Buxoro Xalq Sovet Respublikasi", "Бухарская Народная Советская Республика"], ["O'zbekiston SSR", "Узбекская ССР"]], 2],
+        ["Nodir devonbegi madrasasi Buxorodagi qaysi ansamblga kiradi?", "В какой бухарский ансамбль входит медресе Надир-Диванбеги?", [["Registon", "Регистан"], ["Shohizinda", "Шахи-Зинда"], ["Ichan qal'a", "Ичан-кала"], ["Labi hovuz", "Ляби-хауз"]], 3],
+        ["Buxorodagi Ark nima bo'lgan?", "Чем был Арк в Бухаре?", [["Hukmdor qarorgohi — qal'a", "Резиденцией правителя — крепостью"], ["Bozor", "Базаром"], ["Madrasa", "Медресе"], ["Karvonsaroy", "Караван-сараем"]], 0],
+        ["Buxoroda Mang'itlar sulolasining asoschisi kim?", "Кто основал династию Мангытов в Бухаре?", [["Subhonqulixon", "Субханкули-хан"], ["Muhammad Rahimbiy", "Мухаммад Рахим-бий"], ["Abdullaxon II", "Абдулла-хан II"], ["Sayyid Olimxon", "Сейид Алим-хан"]], 1]
+      ]
+    }
+  ]
+}
