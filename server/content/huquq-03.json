@@ -1,0 +1,83 @@
+{
+  "key": "huquq",
+  "from": 11,
+  "name": ["Huquq", "Право"],
+  "aliases": ["право", "правоведение", "huquqshunoslik"],
+  "topics": [
+    {
+      "t": ["Sud hokimiyati", "Судебная власть"],
+      "q": [
+        ["O'zbekistonda sud hokimiyati qanday maqomga ega?", "Каким статусом обладает судебная власть в Узбекистане?", [["Qonun chiqaruvchi va ijro etuvchi hokimiyatdan mustaqil", "Независима от законодательной и исполнительной власти"], ["Hokimga bo'ysunadi", "Подчиняется хокиму"], ["Prokurorga bo'ysunadi", "Подчиняется прокурору"], ["Vazirlikka bo'ysunadi", "Подчиняется министерству"]], 0],
+        ["Umumiy yurisdiksiya sudlarining oliy organi qaysi?", "Какой орган является высшим органом судов общей юрисдикции?", [["Konstitutsiyaviy sud", "Конституционный суд"], ["Oliy sud", "Верховный суд"], ["Bosh prokuratura", "Генеральная прокуратура"], ["Adliya vazirligi", "Министерство юстиции"]], 1],
+        ["Sudyalarni tanlash va lavozimga tavsiya etish bilan qaysi organ shug'ullanadi?", "Какой орган занимается отбором и рекомендацией судей на должность?", [["Adliya vazirligi", "Министерство юстиции"], ["Senat", "Сенат"], ["Sudyalar oliy kengashi", "Высший судейский совет"], ["Prokuratura", "Прокуратура"]], 2],
+        ["Sudlarda ishlar umumiy qoidaga ko'ra qanday ko'riladi?", "Как по общему правилу рассматриваются дела в судах?", [["Yopiq holda", "В закрытом режиме"], ["Faqat yozma tarzda", "Только письменно"], ["Faqat sudya xohishiga ko'ra", "Только по желанию судьи"], ["Ochiq (oshkora)", "Открыто (гласно)"]], 3],
+        ["Jinoyat ishlarida ayblovni sudda kim quvvatlaydi?", "Кто поддерживает обвинение в суде по уголовным делам?", [["Prokuror", "Прокурор"], ["Advokat", "Адвокат"], ["Notarius", "Нотариус"], ["Sud ijrochisi", "Судебный исполнитель"]], 0],
+        ["Ayblanuvchiga malakali yuridik yordam ko'rsatuvchi shaxs kim?", "Кто оказывает обвиняемому квалифицированную юридическую помощь?", [["Prokuror", "Прокурор"], ["Advokat (himoyachi)", "Адвокат (защитник)"], ["Tergovchi", "Следователь"], ["Sudya", "Судья"]], 1],
+        ["Iqtisodiy nizolarni qaysi sudlar ko'radi?", "Какие суды рассматривают экономические споры?", [["Harbiy sudlar", "Военные суды"], ["Jinoyat ishlari bo'yicha sudlar", "Суды по уголовным делам"], ["Iqtisodiy sudlar", "Экономические суды"], ["Konstitutsiyaviy sud", "Конституционный суд"]], 2],
+        ["Birinchi instansiya sudi qaroridan norozi taraf qanday shikoyat bera oladi?", "Какую жалобу может подать сторона, несогласная с решением суда первой инстанции?", [["Hokimga ariza", "Заявление хокиму"], ["Mahallaga murojaat", "Обращение в махаллю"], ["Bank orqali so'rov", "Запрос через банк"], ["Apellyatsiya shikoyati", "Апелляционную жалобу"]], 3],
+        ["O'zbekistonda sudlar kimning nomidan qaror chiqaradi?", "От чьего имени выносят решения суды в Узбекистане?", [["O'zbekiston Respublikasi nomidan", "От имени Республики Узбекистан"], ["Prezident nomidan", "От имени Президента"], ["Sudya nomidan", "От имени судьи"], ["Prokuror nomidan", "От имени прокурора"]], 0],
+        ["Fuqarolik ishi bo'yicha sudga beriladigan talab hujjati qanday ataladi?", "Как называется документ с требованием, подаваемый в суд по гражданскому делу?", [["Ayblov xulosasi", "Обвинительное заключение"], ["Da'vo arizasi", "Исковое заявление"], ["Hukm", "Приговор"], ["Bayonnoma", "Протокол"]], 1]
+      ]
+    },
+    {
+      "t": ["Saylov huquqi", "Избирательное право"],
+      "q": [
+        ["O'zbekistonda fuqarolar necha yoshdan saylash huquqiga ega?", "С какого возраста граждане Узбекистана имеют право избирать?", [["16 yoshdan", "С 16 лет"], ["21 yoshdan", "С 21 года"], ["18 yoshdan", "С 18 лет"], ["25 yoshdan", "С 25 лет"]], 2],
+        ["Saylovlarni tashkil etuvchi va o'tkazuvchi oliy organ qaysi?", "Какой высший орган организует и проводит выборы?", [["Oliy sud", "Верховный суд"], ["Adliya vazirligi", "Министерство юстиции"], ["Vazirlar Mahkamasi", "Кабинет Министров"], ["Markaziy saylov komissiyasi", "Центральная избирательная комиссия"]], 3],
+        ["O'zbekistonda saylovlar to'g'risidagi asosiy qonun hujjati qaysi?", "Какой основной законодательный акт о выборах действует в Узбекистане?", [["Saylov kodeksi", "Избирательный кодекс"], ["Fuqarolik kodeksi", "Гражданский кодекс"], ["Mehnat kodeksi", "Трудовой кодекс"], ["Oila kodeksi", "Семейный кодекс"]], 0],
+        ["Saylov tamoyillaridan biri qaysi?", "Какой из принципов является принципом выборов?", [["Ochiq ovoz berish", "Открытое голосование"], ["Yashirin ovoz berish", "Тайное голосование"], ["Majburiy ovoz berish", "Обязательное голосование"], ["Mulkiy senz", "Имущественный ценз"]], 1],
+        ["Sud tomonidan muomalaga layoqatsiz deb topilgan shaxslar saylovda ishtirok eta oladimi?", "Могут ли участвовать в выборах лица, признанные судом недееспособными?", [["Ha, eta oladi", "Да, могут"], ["Faqat mahalliy saylovlarda", "Только в местных выборах"], ["Yo'q, eta olmaydi", "Нет, не могут"], ["Faqat referendumda", "Только в референдуме"]], 2],
+        ["«Bir saylovchi — bir ovoz» qoidasi qaysi tamoyilni ifodalaydi?", "Какой принцип выражает правило «один избиратель — один голос»?", [["Umumiy saylov huquqi", "Всеобщее избирательное право"], ["To'g'ridan-to'g'ri saylov huquqi", "Прямое избирательное право"], ["Yashirin ovoz berish", "Тайное голосование"], ["Teng saylov huquqi", "Равное избирательное право"]], 3],
+        ["Referendum nima?", "Что такое референдум?", [["Muhim masalalar bo'yicha umumxalq ovoz berishi", "Всенародное голосование по важным вопросам"], ["Parlament majlisi", "Заседание парламента"], ["Sud jarayoni", "Судебный процесс"], ["Hukumat yig'ilishi", "Заседание правительства"]], 0],
+        ["O'zbekistonda saylovda ishtirok etish qanday?", "Каким является участие в выборах в Узбекистане?", [["Majburiy", "Обязательным"], ["Ixtiyoriy", "Добровольным"], ["Faqat erkaklar uchun majburiy", "Обязательным только для мужчин"], ["Jarima bilan ta'minlanadigan majburiyat", "Обязанностью под угрозой штрафа"]], 1],
+        ["Ovoz berishni bevosita tashkil etuvchi quyi saylov komissiyasi qaysi?", "Какая низовая избирательная комиссия непосредственно организует голосование?", [["Markaziy saylov komissiyasi", "Центральная избирательная комиссия"], ["Okrug saylov komissiyasi", "Окружная избирательная комиссия"], ["Uchastka saylov komissiyasi", "Участковая избирательная комиссия"], ["Viloyat sudi", "Областной суд"]], 2],
+        ["Respublika miqyosidagi saylovlarda kim saylash huquqiga ega emas?", "Кто не имеет права голоса на общереспубликанских выборах?", [["18 yoshga to'lgan fuqaro", "Гражданин, достигший 18 лет"], ["Talaba fuqaro", "Гражданин-студент"], ["Pensioner fuqaro", "Гражданин-пенсионер"], ["Chet el fuqarosi", "Иностранный гражданин"]], 3]
+      ]
+    },
+    {
+      "t": ["Fuqarolik huquqi asoslari", "Основы гражданского права"],
+      "q": [
+        ["Fuqarolik huquqi qanday munosabatlarni tartibga soladi?", "Какие отношения регулирует гражданское право?", [["Mulkiy va ular bilan bog'liq shaxsiy nomulkiy munosabatlarni", "Имущественные и связанные с ними личные неимущественные отношения"], ["Jinoyat va jazo masalalarini", "Вопросы преступления и наказания"], ["Davlat boshqaruvini", "Государственное управление"], ["Davlatlararo munosabatlarni", "Межгосударственные отношения"]], 0],
+        ["O'zbekiston Fuqarolik kodeksining birinchi qismi qachon qabul qilingan?", "Когда была принята первая часть Гражданского кодекса Узбекистана?", [["1992-yilda", "В 1992 г."], ["1995-yilda", "В 1995 г."], ["1998-yilda", "В 1998 г."], ["2001-yilda", "В 2001 г."]], 1],
+        ["Fuqarolik huquqida da'vo muddatining umumiy muddati qancha?", "Каков общий срок исковой давности в гражданском праве?", [["1 yil", "1 год"], ["2 yil", "2 года"], ["3 yil", "3 года"], ["5 yil", "5 лет"]], 2],
+        ["Fuqarolik huquqining asosiy tartibga solish usuli qaysi?", "Каков основной метод регулирования гражданского права?", [["Hokimiyat va bo'ysunish", "Власти и подчинения"], ["Jazolash", "Наказания"], ["Majburlash", "Принуждения"], ["Taraflarning tengligi (dispozitivlik)", "Равенства сторон (диспозитивный)"]], 3],
+        ["Fuqarolik huquqining subyektlari kimlar?", "Кто является субъектами гражданского права?", [["Jismoniy va yuridik shaxslar, davlat", "Физические и юридические лица, государство"], ["Faqat davlat", "Только государство"], ["Faqat sud", "Только суд"], ["Faqat chet elliklar", "Только иностранцы"]], 0],
+        ["Vasiylik kimlar ustidan belgilanadi?", "Над кем устанавливается опека?", [["14–18 yoshdagilar ustidan", "Над лицами 14–18 лет"], ["14 yoshga to'lmaganlar va muomalaga layoqatsizlar ustidan", "Над лицами до 14 лет и недееспособными"], ["Pensionerlar ustidan", "Над пенсионерами"], ["Talabalar ustidan", "Над студентами"]], 1],
+        ["Fuqaro yashash joyida qancha vaqt u haqda ma'lumot bo'lmasa, sud uni bedarak yo'qolgan deb topishi mumkin?", "При отсутствии сведений о гражданине в течение какого срока суд может признать его безвестно отсутствующим?", [["3 yil", "3 года"], ["5 yil", "5 лет"], ["1 yil", "1 год"], ["6 oy", "6 месяцев"]], 2],
+        ["Umumiy qoidaga ko'ra fuqaro u haqda necha yil ma'lumot bo'lmasa vafot etgan deb e'lon qilinishi mumkin?", "Через сколько лет отсутствия сведений гражданин по общему правилу может быть объявлен умершим?", [["1 yil", "1 год"], ["10 yil", "10 лет"], ["6 oy", "6 месяцев"], ["3 yil", "3 года"]], 3],
+        ["Meros qanday asoslarda o'tadi?", "На каких основаниях переходит наследство?", [["Vasiyat va qonun bo'yicha", "По завещанию и по закону"], ["Faqat sud qarori bilan", "Только по решению суда"], ["Faqat davlatga", "Только государству"], ["Faqat oldi-sotdi shartnomasi bilan", "Только по договору купли-продажи"]], 0],
+        ["Vasiyatnoma umumiy qoidaga ko'ra qanday shaklda tuziladi?", "В какой форме по общему правилу составляется завещание?", [["Og'zaki", "Устно"], ["Yozma, notarial tasdiqlangan", "Письменно с нотариальным удостоверением"], ["SMS orqali", "Через SMS"], ["Guvohlarsiz og'zaki", "Устно без свидетелей"]], 1]
+      ]
+    },
+    {
+      "t": ["Mulk huquqi", "Право собственности"],
+      "q": [
+        ["Mulkdorning vakolatlari qaysilar?", "Каковы правомочия собственника?", [["Sotish, ijara, garov", "Продажа, аренда, залог"], ["Ega va kesim", "Подлежащее и сказуемое"], ["Egalik qilish, foydalanish va tasarruf etish", "Владение, пользование и распоряжение"], ["Saqlash, tashish, sug'urtalash", "Хранение, перевозка, страхование"]], 2],
+        ["Konstitutsiyaga ko'ra xususiy mulk qanday maqomga ega?", "Каким статусом обладает частная собственность согласно Конституции?", [["Davlat mulkidan pastroq", "Ниже государственной"], ["Himoya qilinmaydi", "Не защищается"], ["Faqat chet elliklarga tegishli", "Принадлежит только иностранцам"], ["Daxlsiz va davlat himoyasida", "Неприкосновенна и охраняется государством"]], 3],
+        ["Tasarruf etish vakolati nimani anglatadi?", "Что означает правомочие распоряжения?", [["Mulkning yuridik taqdirini belgilash (sotish, hadya qilish)", "Определение юридической судьбы имущества (продажа, дарение)"], ["Faqat foydalanish", "Только пользование"], ["Faqat saqlash", "Только хранение"], ["Faqat ko'rib turish", "Только осмотр"]], 0],
+        ["Ko'chmas mulkka misol qaysi?", "Что является примером недвижимого имущества?", [["Avtomobil", "Автомобиль"], ["Yer uchastkasi va bino", "Земельный участок и здание"], ["Telefon", "Телефон"], ["Kiyim-kechak", "Одежда"]], 1],
+        ["Mulkni o'zganing g'ayriqonuniy egaligidan talab qilib olish to'g'risidagi da'vo qanday ataladi?", "Как называется иск об истребовании имущества из чужого незаконного владения?", [["Negator da'vo", "Негаторный иск"], ["Ijara da'vosi", "Арендный иск"], ["Vindikatsion da'vo", "Виндикационный иск"], ["Garov da'vosi", "Залоговый иск"]], 2],
+        ["Mulk davlat ehtiyojlari uchun olib qo'yilganda nima qilinishi shart?", "Что обязательно при изъятии имущества для государственных нужд?", [["Hech narsa", "Ничего"], ["Faqat og'zaki ogohlantirish", "Только устное предупреждение"], ["Mulkdorni soliqdan ozod qilish", "Освобождение собственника от налогов"], ["Teng qiymatli kompensatsiya to'lash", "Выплата равноценной компенсации"]], 3],
+        ["Yer munosabatlarini tartibga soluvchi asosiy hujjat qaysi?", "Какой основной документ регулирует земельные отношения?", [["Yer kodeksi", "Земельный кодекс"], ["Oila kodeksi", "Семейный кодекс"], ["Mehnat kodeksi", "Трудовой кодекс"], ["Jinoyat kodeksi", "Уголовный кодекс"]], 0],
+        ["Qaysi biri intellektual mulk obyekti?", "Что является объектом интеллектуальной собственности?", [["Avtomobil", "Автомобиль"], ["Ixtiro", "Изобретение"], ["Uy", "Дом"], ["Naqd pul", "Наличные деньги"]], 1],
+        ["Ko'chmas mulkka bo'lgan huquq qanday tasdiqlanadi?", "Как подтверждается право на недвижимое имущество?", [["Og'zaki kelishuv bilan", "Устной договорённостью"], ["Faqat guvohlar bilan", "Только свидетелями"], ["Davlat ro'yxatidan o'tkazish bilan", "Государственной регистрацией"], ["Mahalla raisining ma'lumotnomasi bilan", "Справкой председателя махалли"]], 2],
+        ["Umumiy mulk qanday turlarga bo'linadi?", "На какие виды делится общая собственность?", [["Shaxsiy va davlat", "Личная и государственная"], ["Xususiy va jamoa", "Частная и коллективная"], ["Ko'chma va ko'chmas", "Движимая и недвижимая"], ["Ulushli va birgalikdagi", "Долевая и совместная"]], 3]
+      ]
+    },
+    {
+      "t": ["Shartnomalar va majburiyatlar", "Договоры и обязательства"],
+      "q": [
+        ["Shartnoma tuzish to'g'risidagi taklif qanday ataladi?", "Как называется предложение заключить договор?", [["Oferta", "Оферта"], ["Aksept", "Акцепт"], ["Da'vo", "Иск"], ["Garov", "Залог"]], 0],
+        ["Ofertani qabul qilish haqidagi javob qanday ataladi?", "Как называется ответ о принятии оферты?", [["Oferta", "Оферта"], ["Aksept", "Акцепт"], ["Neustoyka", "Неустойка"], ["Kafillik", "Поручительство"]], 1],
+        ["Shartnoma erkinligi tamoyili nimani anglatadi?", "Что означает принцип свободы договора?", [["Shartnoma tuzish hamma uchun majburiy", "Заключение договора обязательно для всех"], ["Shartlarni faqat davlat belgilaydi", "Условия определяет только государство"], ["Taraflar shartnoma tuzish va shartlarini belgilashda erkin", "Стороны свободны в заключении договора и определении его условий"], ["Shartnoma faqat sud orqali tuziladi", "Договор заключается только через суд"]], 2],
+        ["Oldi-sotdi shartnomasida mulkni topshiruvchi taraf kim?", "Какая сторона передаёт имущество по договору купли-продажи?", [["Xaridor", "Покупатель"], ["Ijarachi", "Арендатор"], ["Pudratchi", "Подрядчик"], ["Sotuvchi", "Продавец"]], 3],
+        ["Majburiyat bajarilmaganda to'lanadigan, qonun yoki shartnomada belgilangan pul summasi qanday ataladi?", "Как называется денежная сумма, установленная законом или договором и уплачиваемая при неисполнении обязательства?", [["Neustoyka (jarima, penya)", "Неустойка (штраф, пеня)"], ["Aksept", "Акцепт"], ["Oferta", "Оферта"], ["Ijara haqi", "Арендная плата"]], 0],
+        ["Mol-mulkni haq evaziga vaqtincha egalik qilish va foydalanishga berish shartnomasi qaysi?", "Какой договор предусматривает передачу имущества за плату во временное владение и пользование?", [["Hadya", "Дарение"], ["Ijara", "Аренда"], ["Oldi-sotdi", "Купля-продажа"], ["Qarz", "Заём"]], 1],
+        ["Mulkni bepul berish shartnomasi qaysi?", "Какой договор предусматривает безвозмездную передачу имущества?", [["Ijara", "Аренда"], ["Pudrat", "Подряд"], ["Hadya", "Дарение"], ["Ayirboshlash", "Мена"]], 2],
+        ["Qaysi biri majburiyat bajarilishini ta'minlash usuli?", "Что является способом обеспечения исполнения обязательств?", [["Oferta", "Оферта"], ["Aksept", "Акцепт"], ["Reklama", "Реклама"], ["Garov", "Залог"]], 3],
+        ["Turar joyni oldi-sotdi shartnomasi qanday shaklda tuziladi?", "В какой форме заключается договор купли-продажи жилья?", [["Yozma, notarial tasdiqlangan", "Письменно, с нотариальным удостоверением"], ["Og'zaki", "Устно"], ["Elektron xat yetarli", "Достаточно электронного письма"], ["Shakl ahamiyatga ega emas", "Форма не имеет значения"]], 0],
+        ["Bir taraf ikkinchi tarafning topshirig'iga ko'ra ishni bajarib, natijasini topshiradigan shartnoma qaysi?", "Какой договор предусматривает выполнение работы по заданию другой стороны и сдачу её результата?", [["Ijara", "Аренда"], ["Pudrat", "Подряд"], ["Hadya", "Дарение"], ["Saqlash", "Хранение"]], 1]
+      ]
+    }
+  ]
+}
