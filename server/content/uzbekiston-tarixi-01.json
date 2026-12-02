@@ -1,0 +1,83 @@
+{
+  "key": "uzbekiston-tarixi",
+  "from": 1,
+  "name": ["O'zbekiston tarixi", "История Узбекистана"],
+  "aliases": ["история узбекистана", "uzbekistan tarixi"],
+  "topics": [
+    {
+      "t": ["Tosh davri", "Каменный век"],
+      "q": [
+        ["O'zbekiston hududidagi eng qadimgi paleolit makonlaridan biri qaysi?", "Какая из стоянок является одной из древнейших палеолитических стоянок на территории Узбекистана?", [["Selung'ur", "Сельунгур"], ["Afrosiyob", "Афрасиаб"], ["Tuproqqal'a", "Топрак-кала"], ["Varaxsha", "Варахша"]], 0],
+        ["Teshiktosh g'oridan kimning qoldiqlari topilgan?", "Чьи останки были найдены в пещере Тешик-Таш?", [["Kromanyon odamining", "Кроманьонца"], ["Neandertal bolaning", "Ребёнка-неандертальца"], ["Pitekantropning", "Питекантропа"], ["Avstralopitekning", "Австралопитека"]], 1],
+        ["Teshiktosh g'ori qaysi viloyatda joylashgan?", "В какой области находится пещера Тешик-Таш?", [["Farg'ona", "Ферганской"], ["Navoiy", "Навоийской"], ["Surxondaryo", "Сурхандарьинской"], ["Xorazm", "Хорезмской"]], 2],
+        ["Odamlar olovdan foydalanishni qaysi davrda o'rgangan?", "В какую эпоху люди научились пользоваться огнём?", [["Neolit", "Неолит"], ["Bronza davri", "Бронзовый век"], ["Temir davri", "Железный век"], ["Paleolit", "Палеолит"]], 3],
+        ["Kaltaminor madaniyati qaysi davrga mansub?", "К какой эпохе относится кельтеминарская культура?", [["Neolit", "Неолит"], ["Paleolit", "Палеолит"], ["Bronza davri", "Бронзовый век"], ["Temir davri", "Железный век"]], 0],
+        ["Tosh davri bosqichlarining to'g'ri ketma-ketligini toping.", "Найдите правильную последовательность этапов каменного века.", [["Neolit, mezolit, paleolit", "Неолит, мезолит, палеолит"], ["Paleolit, mezolit, neolit", "Палеолит, мезолит, неолит"], ["Mezolit, paleolit, neolit", "Мезолит, палеолит, неолит"], ["Paleolit, neolit, mezolit", "Палеолит, неолит, мезолит"]], 1],
+        ["Kamon va o'q qaysi davrda paydo bo'lgan?", "В какую эпоху появились лук и стрелы?", [["Paleolit", "Палеолит"], ["Bronza davri", "Бронзовый век"], ["Mezolit", "Мезолит"], ["Temir davri", "Железный век"]], 2],
+        ["Dehqonchilik va chorvachilik qaysi davrda vujudga kelgan?", "В какую эпоху возникли земледелие и скотоводство?", [["Ilk paleolit", "Ранний палеолит"], ["Mezolit", "Мезолит"], ["O'rta paleolit", "Средний палеолит"], ["Neolit", "Неолит"]], 3],
+        ["Zarautsoy qoyatosh suratlari qaysi hududda joylashgan?", "Где находятся наскальные рисунки Зараут-Сая?", [["Surxondaryo viloyati", "Сурхандарьинская область"], ["Toshkent viloyati", "Ташкентская область"], ["Samarqand viloyati", "Самаркандская область"], ["Qoraqalpog'iston", "Каракалпакстан"]], 0],
+        ["Obirahmat g'ori qaysi viloyatda joylashgan?", "В какой области находится грот Оби-Рахмат?", [["Surxondaryo", "Сурхандарьинской"], ["Toshkent", "Ташкентской"], ["Buxoro", "Бухарской"], ["Xorazm", "Хорезмской"]], 1]
+      ]
+    },
+    {
+      "t": ["Bronza davri va ilk shaharlar", "Бронзовый век и первые города"],
+      "q": [
+        ["Sopollitepa yodgorligi qaysi viloyatda joylashgan?", "В какой области находится памятник Сапаллитепа?", [["Xorazm", "Хорезмской"], ["Farg'ona", "Ферганской"], ["Surxondaryo", "Сурхандарьинской"], ["Toshkent", "Ташкентской"]], 2],
+        ["Bronza qaysi metallarning qotishmasi?", "Сплавом каких металлов является бронза?", [["Temir va mis", "Железа и меди"], ["Oltin va kumush", "Золота и серебра"], ["Temir va qalay", "Железа и олова"], ["Mis va qalay", "Меди и олова"]], 3],
+        ["Jarqo'ton yodgorligi qaysi davrga oid?", "К какой эпохе относится памятник Джаркутан?", [["Bronza davri", "Бронзовый век"], ["Paleolit", "Палеолит"], ["O'rta asrlar", "Средневековье"], ["Yangi davr", "Новое время"]], 0],
+        ["Tozabog'yop madaniyati qayerda tarqalgan?", "Где была распространена тазабагъябская культура?", [["Farg'ona vodiysida", "В Ферганской долине"], ["Xorazmda (Quyi Amudaryo)", "В Хорезме (низовья Амударьи)"], ["Surxondaryoda", "В Сурхандарье"], ["Toshkent vohasida", "В Ташкентском оазисе"]], 1],
+        ["Chust madaniyati qayerda tarqalgan?", "Где была распространена чустская культура?", [["Xorazmda", "В Хорезме"], ["Surxondaryoda", "В Сурхандарье"], ["Farg'ona vodiysida", "В Ферганской долине"], ["Zarafshon vodiysida", "В Зеравшанской долине"]], 2],
+        ["Ilk shaharlar paydo bo'lishining asosiy sabablaridan biri qaysi?", "Какова одна из главных причин появления первых городов?", [["Ovchilikning rivojlanishi", "Развитие охоты"], ["Terimchilik", "Собирательство"], ["Ko'chmanchilikka o'tish", "Переход к кочевничеству"], ["Hunarmandchilik va savdoning rivojlanishi", "Развитие ремесла и торговли"]], 3],
+        ["Zardushtiylikning muqaddas kitobi qaysi?", "Какая книга является священной в зороастризме?", [["Avesto", "Авеста"], ["Qur'on", "Коран"], ["Injil", "Евангелие"], ["Tavrot", "Тора"]], 0],
+        ["Zardushtiylikda nima muqaddas sanalgan?", "Что считалось священным в зороастризме?", [["Temir", "Железо"], ["Olov", "Огонь"], ["Tosh", "Камень"], ["Oltin", "Золото"]], 1],
+        ["O'rta Osiyoda temirdan foydalanish taxminan qachon boshlangan?", "Когда примерно началось использование железа в Средней Азии?", [["Mil. avv. III ming yillikda", "В III тыс. до н. э."], ["Mil. avv. II ming yillik boshida", "В начале II тыс. до н. э."], ["Mil. avv. I ming yillik boshida", "В начале I тыс. до н. э."], ["Milodiy I asrda", "В I в. н. э."]], 2],
+        ["Bronza davrida qanday dehqonchilik rivojlangan?", "Какое земледелие развивалось в бронзовом веке?", [["Faqat lalmi dehqonchilik", "Только богарное"], ["Faqat bog'dorchilik", "Только садоводство"], ["Ko'chma dehqonchilik", "Подсечное"], ["Sun'iy sug'orishga asoslangan", "Основанное на искусственном орошении"]], 3]
+      ]
+    },
+    {
+      "t": ["Qadimgi davlatlar va Ahamoniylar", "Древние государства и Ахемениды"],
+      "q": [
+        ["Ahamoniylar davlatining asoschisi kim?", "Кто основал державу Ахеменидов?", [["Kir II", "Кир II"], ["Doro I", "Дарий I"], ["Kserks", "Ксеркс"], ["Kambiz", "Камбиз"]], 0],
+        ["Kir II ga qarshi kurashgan massagetlar malikasi kim?", "Как звали царицу массагетов, боровшуюся против Кира II?", [["Zarina", "Зарина"], ["To'maris", "Томирис"], ["Roksana", "Роксана"], ["Kleopatra", "Клеопатра"]], 1],
+        ["Cho'pon Shiroq jasorati qaysi ahamoniy podshosiga qarshi ko'rsatilgan?", "Против какого ахеменидского царя совершил подвиг пастух Ширак?", [["Kir II", "Кира II"], ["Kserks", "Ксеркса"], ["Doro I", "Дария I"], ["Kambiz", "Камбиза"]], 2],
+        ["Qadimgi So'g'diyonaning markaziy shahri qaysi?", "Какой город был центром древней Согдианы?", [["Baqtra", "Бактры"], ["Xiva", "Хива"], ["Termiz", "Термез"], ["Marokanda (Samarqand)", "Мараканда (Самарканд)"]], 3],
+        ["Qadimgi Baqtriyaning poytaxti qaysi shahar?", "Какой город был столицей древней Бактрии?", [["Baqtra (Balx)", "Бактры (Балх)"], ["Marokanda", "Мараканда"], ["Kat", "Кят"], ["Ershi", "Эрши"]], 0],
+        ["Behistun yozuvi qaysi podshoga tegishli?", "Какому царю принадлежит Бехистунская надпись?", [["Kir II", "Киру II"], ["Doro I", "Дарию I"], ["Iskandar", "Александру"], ["Kserks", "Ксерксу"]], 1],
+        ["Qadimgi Xorazm poytaxtlaridan biri qaysi?", "Какой город был одной из столиц древнего Хорезма?", [["Marokanda", "Мараканда"], ["Baqtra", "Бактры"], ["Tuproqqal'a", "Топрак-кала"], ["Ershi", "Эрши"]], 2],
+        ["Ahamoniylar bosib olingan hududlarni qanday ma'muriy birliklarga bo'lgan?", "На какие административные единицы Ахемениды делили завоёванные земли?", [["Viloyatlar", "Области"], ["Xonliklar", "Ханства"], ["Tumanlar", "Тумены"], ["Satrapiyalar", "Сатрапии"]], 3],
+        ["Ershi shahri qaysi qadimgi davlatning poytaxti bo'lgan?", "Столицей какого древнего государства был город Эрши?", [["Dovon (Farg'ona)", "Давань (Фергана)"], ["Baqtriya", "Бактрия"], ["So'g'd", "Согд"], ["Xorazm", "Хорезм"]], 0],
+        ["Ahamoniylar davlatiga kim barham bergan?", "Кто положил конец державе Ахеменидов?", [["Rim imperiyasi", "Римская империя"], ["Iskandar Makedonskiy", "Александр Македонский"], ["Kushonlar", "Кушаны"], ["Arablar", "Арабы"]], 1]
+      ]
+    },
+    {
+      "t": ["Iskandar yurishlari va ellinistik davr", "Походы Александра и эллинистический период"],
+      "q": [
+        ["Iskandar Makedonskiy O'rta Osiyoga qachon kirib kelgan?", "Когда Александр Македонский вторгся в Среднюю Азию?", [["Mil. avv. 530-yilda", "В 530 г. до н. э."], ["Mil. avv. 250-yilda", "В 250 г. до н. э."], ["Mil. avv. 329-yilda", "В 329 г. до н. э."], ["Milodiy 712-yilda", "В 712 г. н. э."]], 2],
+        ["Iskandarga qarshi So'g'diyonada qo'zg'olon ko'targan sarkarda kim?", "Кто возглавил восстание в Согдиане против Александра?", [["Shiroq", "Ширак"], ["To'maris", "Томирис"], ["Muqanna", "Муканна"], ["Spitamen", "Спитамен"]], 3],
+        ["Iskandar uylangan baqtriyalik zodagon qizi kim?", "На какой знатной бактрийке женился Александр?", [["Roksana", "Роксана"], ["To'maris", "Томирис"], ["Zarina", "Зарина"], ["Kleopatra", "Клеопатра"]], 0],
+        ["Iskandar Sirdaryo bo'yida qaysi shaharga asos solgan?", "Какой город основал Александр на берегу Сырдарьи?", [["Misr Aleksandriyasi", "Александрию Египетскую"], ["Aleksandriya Esxata", "Александрию Эсхату"], ["Marokanda", "Мараканду"], ["Baqtra", "Бактры"]], 1],
+        ["Iskandar vafotidan keyin O'rta Osiyo qaysi davlat tarkibiga kirgan?", "В состав какого государства вошла Средняя Азия после смерти Александра?", [["Rim", "Рима"], ["Kushon podsholigi", "Кушанского царства"], ["Salavkiylar davlati", "Державы Селевкидов"], ["Sosoniylar", "Сасанидов"]], 2],
+        ["Salavkiylardan ajralib chiqqan davlat qaysi?", "Какое государство отделилось от Селевкидов?", [["Xorazm", "Хорезм"], ["Kushon podsholigi", "Кушанское царство"], ["Eftaliylar davlati", "Государство эфталитов"], ["Yunon-Baqtriya podsholigi", "Греко-Бактрийское царство"]], 3],
+        ["Yunon-Baqtriya podsholigining asoschisi kim?", "Кто основал Греко-Бактрийское царство?", [["Diodot", "Диодот"], ["Evtidem", "Евтидем"], ["Menandr", "Менандр"], ["Salavk", "Селевк"]], 0],
+        ["Spitamen qo'zg'oloni qaysi yillarda bo'lgan?", "В какие годы происходило восстание Спитамена?", [["Mil. avv. 539–530-yillar", "539–530 гг. до н. э."], ["Mil. avv. 329–327-yillar", "329–327 гг. до н. э."], ["Mil. avv. 250-yil", "250 г. до н. э."], ["Milodiy 100-yil", "100 г. н. э."]], 1],
+        ["Iskandar Makedonskiyning ustozi bo'lgan faylasuf kim?", "Какой философ был учителем Александра Македонского?", [["Platon", "Платон"], ["Sokrat", "Сократ"], ["Arastu (Aristotel)", "Аристотель"], ["Pifagor", "Пифагор"]], 2],
+        ["Iskandar qaysi davlatning podshosi bo'lgan?", "Царём какого государства был Александр?", [["Fors", "Персии"], ["Rim", "Рима"], ["Misr", "Египта"], ["Makedoniya", "Македонии"]], 3]
+      ]
+    },
+    {
+      "t": ["Kushon podsholigi", "Кушанское царство"],
+      "q": [
+        ["Kushon podsholigining eng qudratli hukmdori kim?", "Кто был самым могущественным правителем Кушанского царства?", [["Kanishka", "Канишка"], ["Kir II", "Кир II"], ["Doro I", "Дарий I"], ["Diodot", "Диодот"]], 0],
+        ["Kushon podsholigi taxminan qaysi asrlarda mavjud bo'lgan?", "Примерно в какие века существовало Кушанское царство?", [["Mil. avv. VI–IV asrlar", "VI–IV вв. до н. э."], ["Milodiy I–IV asrlar", "I–IV вв. н. э."], ["VII–IX asrlar", "VII–IX вв."], ["XI–XII asrlar", "XI–XII вв."]], 1],
+        ["Kushonlar davrida keng tarqalgan dinlardan biri qaysi?", "Какая религия была широко распространена в кушанский период?", [["Islom", "Ислам"], ["Xristianlik", "Христианство"], ["Buddaviylik", "Буддизм"], ["Iudaizm", "Иудаизм"]], 2],
+        ["Fayoztepa va Qoratepa buddaviy majmualari qaysi shahar yaqinida joylashgan?", "Возле какого города находятся буддийские комплексы Фаязтепа и Каратепа?", [["Samarqand", "Самарканд"], ["Xiva", "Хива"], ["Qo'qon", "Коканд"], ["Termiz", "Термез"]], 3],
+        ["Kushon davriga oid Dalvarzintepa qaysi viloyatda joylashgan?", "В какой области находится Дальверзинтепа кушанского периода?", [["Surxondaryo", "Сурхандарьинской"], ["Xorazm", "Хорезмской"], ["Farg'ona", "Ферганской"], ["Navoiy", "Навоийской"]], 0],
+        ["Xitoyni G'arb mamlakatlari bilan bog'lagan savdo yo'li qanday ataladi?", "Как называется торговый путь, связывавший Китай со странами Запада?", [["Kahrabo yo'li", "Янтарный путь"], ["Buyuk ipak yo'li", "Великий шёлковый путь"], ["Choy yo'li", "Чайный путь"], ["Ziravorlar yo'li", "Путь специй"]], 1],
+        ["Kushon podsholigining asoschisi kim?", "Кто основал Кушанское царство?", [["Kanishka", "Канишка"], ["Vasudeva", "Васудева"], ["Kujula Kadfiz", "Куджула Кадфиз"], ["Diodot", "Диодот"]], 2],
+        ["Buyuk ipak yo'li qachon faoliyat boshlagan?", "Когда начал действовать Великий шёлковый путь?", [["Milodiy X asrda", "В X в. н. э."], ["Milodiy V asrda", "В V в. н. э."], ["Mil. avv. X asrda", "В X в. до н. э."], ["Mil. avv. II asrda", "Во II в. до н. э."]], 3],
+        ["Kushon podsholigining zamondoshi bo'lgan yirik davlatlar qaysilar?", "Какие крупные государства были современниками Кушанского царства?", [["Rim, Parfiya, Xitoy (Xan)", "Рим, Парфия, Китай (Хань)"], ["Mo'g'ullar, Oltin O'rda", "Монголы, Золотая Орда"], ["Usmonlilar, Safaviylar", "Османы, Сефевиды"], ["Arab xalifaligi, Vizantiya", "Арабский халифат, Византия"]], 0],
+        ["Kushonlardan keyin O'rta Osiyoda kuchaygan davlatlardan biri qaysi?", "Какое государство усилилось в Средней Азии после кушан?", [["Somoniylar", "Саманиды"], ["Eftaliylar", "Эфталиты"], ["Temuriylar", "Тимуриды"], ["Qoraxoniylar", "Караханиды"]], 1]
+      ]
+    }
+  ]
+}
