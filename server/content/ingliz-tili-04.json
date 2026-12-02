@@ -1,0 +1,83 @@
+{
+  "key": "ingliz-tili",
+  "from": 16,
+  "name": ["Ingliz tili", "Английский язык"],
+  "aliases": ["english", "английский"],
+  "topics": [
+    {
+      "t": ["Sifatlar va ularning darajalari", "Прилагательные и степени сравнения"],
+      "q": [
+        ["«big» sifatining qiyosiy darajasi qaysi?", "Какова сравнительная степень прилагательного «big»?", ["biger", "bigger", "more big", "biggest"], 1],
+        ["«good» sifatining orttirma darajasi qaysi?", "Какова превосходная степень прилагательного «good»?", ["the goodest", "the better", "the best", "the most good"], 2],
+        ["«beautiful» sifatining qiyosiy darajasi qaysi?", "Какова сравнительная степень прилагательного «beautiful»?", ["beautifuller", "most beautiful", "beautifulest", "more beautiful"], 3],
+        ["Bo'sh joyni to'ldiring: She is ___ than her sister.", "Заполните пропуск: She is ___ than her sister.", ["taller", "tallest", "more tall", "tall"], 0],
+        ["«bad» sifatining qiyosiy darajasi qaysi?", "Какова сравнительная степень прилагательного «bad»?", ["badder", "worse", "worst", "more bad"], 1],
+        ["Bo'sh joyni to'ldiring: This is the ___ building in the city.", "Заполните пропуск: This is the ___ building in the city.", ["higher", "high", "highest", "most high"], 2],
+        ["Bo'sh joyni to'ldiring: He is as ___ as his father.", "Заполните пропуск: He is as ___ as his father.", ["taller", "tallest", "more tall", "tall"], 3],
+        ["«happy» sifatining orttirma darajasi qaysi?", "Какова превосходная степень прилагательного «happy»?", ["the happiest", "the happyest", "the most happy", "the happier"], 0],
+        ["«far» sifatining qiyosiy darajasi qaysi?", "Какова сравнительная степень прилагательного «far»?", ["farer", "farther", "farrer", "most far"], 1],
+        ["Sifatlar to'g'ri tartibda joylashgan birikmani tanlang.", "Выберите сочетание с правильным порядком прилагательных.", ["a red small beautiful car", "a small red beautiful car", "a beautiful small red car", "a red beautiful small car"], 2]
+      ]
+    },
+    {
+      "t": ["Ravishlar", "Наречия"],
+      "q": [
+        ["«quick» sifatidan yasalgan ravish qaysi?", "Какое наречие образовано от прилагательного «quick»?", ["quickly", "quickely", "quicky", "quicked"], 0],
+        ["«good» sifatiga mos ravish qaysi?", "Какое наречие соответствует прилагательному «good»?", ["goodly", "well", "good", "better"], 1],
+        ["Bo'sh joyni to'ldiring: She drives very ___.", "Заполните пропуск: She drives very ___.", ["careful", "care", "carefully", "carefull"], 2],
+        ["Qaysi gap to'g'ri?", "Какое предложение правильное?", ["She always is late.", "Always she late is.", "She late always is.", "She is always late."], 3],
+        ["Bo'sh joyni to'ldiring: He works very ___.", "Заполните пропуск: He works very ___.", ["hardly", "hard", "hardy", "hardely"], 1],
+        ["Qaysi ravish «har doim» (100%) ma'nosini bildiradi?", "Какое наречие означает «всегда» (100 %)?", ["never", "sometimes", "often", "always"], 3],
+        ["«hardly» ravishi qanday ma'noni bildiradi?", "Что означает наречие «hardly»?", [["Deyarli … emas", "Едва ли, почти не"], ["Qattiq, tirishib", "Усердно"], ["Tez", "Быстро"], ["Har doim", "Всегда"]], 0],
+        ["«fast» ravishining qiyosiy darajasi qaysi?", "Какова сравнительная степень наречия «fast»?", ["more fast", "faster", "fastly", "fastest"], 1],
+        ["Bo'sh joyni to'ldiring: He speaks English ___.", "Заполните пропуск: He speaks English ___.", ["fluent", "fluency", "fluently", "fluenter"], 2],
+        ["Qaysi so'z o'rin ravishi?", "Какое слово является наречием места?", ["here", "happy", "slowly", "often"], 0]
+      ]
+    },
+    {
+      "t": ["Vaqt va o'rin predloglari", "Предлоги времени и места"],
+      "q": [
+        ["Bo'sh joyni to'ldiring: I was born ___ 2008.", "Заполните пропуск: I was born ___ 2008.", ["on", "at", "in", "by"], 2],
+        ["Bo'sh joyni to'ldiring: The meeting is ___ Monday.", "Заполните пропуск: The meeting is ___ Monday.", ["in", "on", "at", "to"], 1],
+        ["Bo'sh joyni to'ldiring: School starts ___ 8 o'clock.", "Заполните пропуск: School starts ___ 8 o'clock.", ["in", "on", "by", "at"], 3],
+        ["Bo'sh joyni to'ldiring: The book is ___ the table.", "Заполните пропуск: The book is ___ the table.", ["on", "in", "at", "into"], 0],
+        ["Bo'sh joyni to'ldiring: She lives ___ Tashkent.", "Заполните пропуск: She lives ___ Tashkent.", ["at", "in", "on", "to"], 1],
+        ["Bo'sh joyni to'ldiring: We arrived ___ the airport at noon.", "Заполните пропуск: We arrived ___ the airport at noon.", ["in", "to", "at", "on"], 2],
+        ["Bo'sh joyni to'ldiring: The cat is ___ the box.", "Заполните пропуск: The cat is ___ the box.", ["on", "at", "by", "in"], 3],
+        ["Bo'sh joyni to'ldiring: I'm going ___ the cinema tonight.", "Заполните пропуск: I'm going ___ the cinema tonight.", ["to", "at", "in", "on"], 0],
+        ["Bo'sh joyni to'ldiring (britancha): What are you doing ___ the weekend?", "Заполните пропуск (британский вариант): What are you doing ___ the weekend?", ["in", "at", "into", "for"], 1],
+        ["Bo'sh joyni to'ldiring: He is good ___ maths.", "Заполните пропуск: He is good ___ maths.", ["in", "on", "at", "with"], 2]
+      ]
+    },
+    {
+      "t": ["Gerundiy va infinitiv", "Герундий и инфинитив"],
+      "q": [
+        ["Bo'sh joyni to'ldiring: I enjoy ___ books.", "Заполните пропуск: I enjoy ___ books.", ["read", "to read", "reading", "reads"], 2],
+        ["Bo'sh joyni to'ldiring: She wants ___ a doctor.", "Заполните пропуск: She wants ___ a doctor.", ["become", "becoming", "became", "to become"], 3],
+        ["Bo'sh joyni to'ldiring: He decided ___ abroad.", "Заполните пропуск: He decided ___ abroad.", ["to study", "studying", "study", "studied"], 0],
+        ["Bo'sh joyni to'ldiring: Please stop ___! I can't hear the teacher.", "Заполните пропуск: Please stop ___! I can't hear the teacher.", ["to talk", "talking", "talk", "talked"], 1],
+        ["Bo'sh joyni to'ldiring: I'm interested ___ learning languages.", "Заполните пропуск: I'm interested ___ learning languages.", ["on", "at", "in", "for"], 2],
+        ["Bo'sh joyni to'ldiring: Try to avoid ___ fast food.", "Заполните пропуск: Try to avoid ___ fast food.", ["to eat", "eat", "ate", "eating"], 3],
+        ["Bo'sh joyni to'ldiring: Let me ___ you.", "Заполните пропуск: Let me ___ you.", ["help", "to help", "helping", "helped"], 0],
+        ["Bo'sh joyni to'ldiring: She is good at ___.", "Заполните пропуск: She is good at ___.", ["sing", "singing", "to sing", "sang"], 1],
+        ["Bo'sh joyni to'ldiring: I hope ___ you soon.", "Заполните пропуск: I hope ___ you soon.", ["seeing", "see", "to see", "saw"], 2],
+        ["Bo'sh joyni to'ldiring: Would you mind ___ the window?", "Заполните пропуск: Would you mind ___ the window?", ["to open", "open", "opened", "opening"], 3]
+      ]
+    },
+    {
+      "t": ["Savol gaplar", "Вопросительные предложения"],
+      "q": [
+        ["Bo'sh joyni to'ldiring: ___ do you live?", "Заполните пропуск: ___ do you live?", ["Where", "What", "Who", "Whose"], 0],
+        ["Bo'sh joyni to'ldiring: ___ is your name?", "Заполните пропуск: ___ is your name?", ["Who", "What", "Which", "How"], 1],
+        ["Bo'sh joyni to'ldiring: ___ old are you?", "Заполните пропуск: ___ old are you?", ["What", "Which", "How", "Who"], 2],
+        ["Bo'sh joyni to'ldiring: ___ car is this? — It's my father's.", "Заполните пропуск: ___ car is this? — It's my father's.", ["Who", "Who's", "Which", "Whose"], 3],
+        ["Ajratilgan savolni to'ldiring: She is a student, ___?", "Дополните разделительный вопрос: She is a student, ___?", ["isn't she", "doesn't she", "is she", "aren't she"], 0],
+        ["Ajratilgan savolni to'ldiring: You like pizza, ___?", "Дополните разделительный вопрос: You like pizza, ___?", ["do you", "don't you", "aren't you", "isn't it"], 1],
+        ["Bo'sh joyni to'ldiring (sabab so'rash): ___ did you come here?", "Заполните пропуск (вопрос о причине): ___ did you come here?", ["When", "Where", "Why", "Who"], 2],
+        ["Bo'sh joyni to'ldiring: ___ times a week do you swim?", "Заполните пропуск: ___ times a week do you swim?", ["How much", "How long", "How often", "How many"], 3],
+        ["Qaysi savol to'g'ri tuzilgan?", "Какой вопрос составлен правильно?", ["Does he work here?", "Do he work here?", "Does he works here?", "He works here does?"], 0],
+        ["Egaga beriladigan savolni to'ldiring: Who ___ the window?", "Дополните вопрос к подлежащему: Who ___ the window?", ["did break", "broke", "breaked", "did broke"], 1]
+      ]
+    }
+  ]
+}

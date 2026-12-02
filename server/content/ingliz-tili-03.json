@@ -1,0 +1,83 @@
+{
+  "key": "ingliz-tili",
+  "from": 11,
+  "name": ["Ingliz tili", "Английский язык"],
+  "aliases": ["english", "английский"],
+  "topics": [
+    {
+      "t": ["Shart gaplar (Conditionals)", "Условные предложения (Conditionals)"],
+      "q": [
+        ["Bo'sh joyni to'ldiring: If it rains, we ___ at home.", "Заполните пропуск: If it rains, we ___ at home.", ["stay", "will stay", "would stay", "stayed"], 1],
+        ["Bo'sh joyni to'ldiring: If I ___ rich, I would buy a big house.", "Заполните пропуск: If I ___ rich, I would buy a big house.", ["am", "will be", "were", "be"], 2],
+        ["Bo'sh joyni to'ldiring: If you heat ice, it ___.", "Заполните пропуск: If you heat ice, it ___.", ["would melt", "melted", "will melted", "melts"], 3],
+        ["Bo'sh joyni to'ldiring: If she had studied, she ___ the exam.", "Заполните пропуск: If she had studied, she ___ the exam.", ["would have passed", "will pass", "passed", "would pass"], 0],
+        ["Ikkinchi tur shart gapning tuzilishi qanday?", "Какова структура условного предложения второго типа?", ["If + Present Simple, will + V", "If + Past Simple, would + V", "If + Past Perfect, would have + V3", "If + Present Simple, Present Simple"], 1],
+        ["Bo'sh joyni to'ldiring: If I were you, I ___ apologize.", "Заполните пропуск: If I were you, I ___ apologize.", ["will", "am", "would", "did"], 2],
+        ["«unless» so'zi qaysi ma'noni bildiradi?", "Какое значение имеет слово «unless»?", ["because", "when", "although", "if not"], 3],
+        ["Nol tur shart gaplar (Zero Conditional) nimani ifodalaydi?", "Что выражают условные предложения нулевого типа (Zero Conditional)?", [["Umumiy haqiqat va qonuniyatlarni", "Общие истины и закономерности"], ["Haqiqatga to'g'ri kelmaydigan o'tmishni", "Нереальное прошлое"], ["Faqat kelajakdagi rejani", "Только план на будущее"], ["Xushmuomala iltimosni", "Вежливую просьбу"]], 0],
+        ["Bo'sh joyni to'ldiring: If he ___ earlier, he wouldn't have missed the bus.", "Заполните пропуск: If he ___ earlier, he wouldn't have missed the bus.", ["left", "had left", "has left", "leaves"], 1],
+        ["Bo'sh joyni to'ldiring: If we ___ the bus, we will be late.", "Заполните пропуск: If we ___ the bus, we will be late.", ["will miss", "missed", "miss", "would miss"], 2]
+      ]
+    },
+    {
+      "t": ["O'zlashtirma gap (Reported Speech)", "Косвенная речь (Reported Speech)"],
+      "q": [
+        ["He said, \"I am tired.\" → He said that he ___ tired.", "He said, \"I am tired.\" → He said that he ___ tired.", ["is", "was", "were", "has been"], 1],
+        ["She said, \"I will come.\" → She said that she ___ come.", "She said, \"I will come.\" → She said that she ___ come.", ["will", "shall", "would", "can"], 2],
+        ["\"I like tea,\" Tom said. → Tom said that he ___ tea.", "\"I like tea,\" Tom said. → Tom said that he ___ tea.", ["like", "likes", "has liked", "liked"], 3],
+        ["He asked, \"Where do you live?\" → He asked where I ___.", "He asked, \"Where do you live?\" → He asked where I ___.", ["lived", "do live", "did live", "live"], 0],
+        ["O'zlashtirma gapga o'tganda «today» so'zi nimaga almashadi?", "На что меняется «today» при переводе в косвенную речь?", ["tomorrow", "that day", "yesterday", "this day"], 1],
+        ["O'zlashtirma gapga o'tganda «here» so'zi nimaga almashadi?", "На что меняется «here» при переводе в косвенную речь?", ["here", "where", "there", "this"], 2],
+        ["\"Close the door,\" she said. → She told me ___ the door.", "\"Close the door,\" she said. → She told me ___ the door.", ["close", "closing", "closed", "to close"], 3],
+        ["She asked, \"Are you ready?\" → She asked ___ I was ready.", "She asked, \"Are you ready?\" → She asked ___ I was ready.", ["if", "that", "what", "do"], 0],
+        ["\"I have finished,\" he said. → He said that he ___ finished.", "\"I have finished,\" he said. → He said that he ___ finished.", ["has", "had", "have", "was"], 1],
+        ["\"Can you help me?\" she asked. → She asked if I ___ help her.", "\"Can you help me?\" she asked. → She asked if I ___ help her.", ["can", "will", "could", "may to"], 2]
+      ]
+    },
+    {
+      "t": ["Artikllar", "Артикли"],
+      "q": [
+        ["Bo'sh joyni to'ldiring: I saw ___ elephant at the zoo.", "Заполните пропуск: I saw ___ elephant at the zoo.", ["a", "an", "the", "—"], 1],
+        ["Bo'sh joyni to'ldiring: ___ sun rises in the east.", "Заполните пропуск: ___ sun rises in the east.", ["A", "An", "The", "—"], 2],
+        ["Bo'sh joyni to'ldiring: She is ___ engineer.", "Заполните пропуск: She is ___ engineer.", ["a", "the", "—", "an"], 3],
+        ["Bo'sh joyni to'ldiring: I need ___ umbrella.", "Заполните пропуск: I need ___ umbrella.", ["an", "a", "the", "—"], 0],
+        ["Bo'sh joyni to'ldiring (artikl kerak bo'lmasa «—» ni tanlang): He plays ___ football.", "Заполните пропуск (если артикль не нужен, выберите «—»): He plays ___ football.", ["a", "—", "the", "an"], 1],
+        ["Bo'sh joyni to'ldiring: ___ Nile is a very long river.", "Заполните пропуск: ___ Nile is a very long river.", ["A", "An", "The", "—"], 2],
+        ["Bo'sh joyni to'ldiring: She has ___ university degree.", "Заполните пропуск: She has ___ university degree.", ["an", "the", "—", "a"], 3],
+        ["Bo'sh joyni to'ldiring (artikl kerak bo'lmasa «—» ni tanlang): I go to school by ___ bus.", "Заполните пропуск (если артикль не нужен, выберите «—»): I go to school by ___ bus.", ["—", "a", "the", "an"], 0],
+        ["Bo'sh joyni to'ldiring: This is ___ best day of my life.", "Заполните пропуск: This is ___ best day of my life.", ["a", "the", "an", "—"], 1],
+        ["Bo'sh joyni to'ldiring: I waited for ___ hour.", "Заполните пропуск: I waited for ___ hour.", ["a", "the", "an", "—"], 2]
+      ]
+    },
+    {
+      "t": ["Otlar: ko'plik, sanaladigan va sanalmaydigan", "Существительные: множественное число, исчисляемые и неисчисляемые"],
+      "q": [
+        ["«child» so'zining ko'plik shakli qaysi?", "Какова форма множественного числа слова «child»?", ["childs", "children", "childrens", "childes"], 1],
+        ["«box» so'zining ko'plik shakli qaysi?", "Какова форма множественного числа слова «box»?", ["boxs", "boxen", "boxes", "box"], 2],
+        ["«mouse» so'zining ko'plik shakli qaysi?", "Какова форма множественного числа слова «mouse»?", ["mouses", "mices", "mouse", "mice"], 3],
+        ["Qaysi ot sanalmaydigan?", "Какое существительное неисчисляемое?", ["water", "apple", "book", "chair"], 0],
+        ["«tooth» so'zining ko'plik shakli qaysi?", "Какова форма множественного числа слова «tooth»?", ["tooths", "teeth", "teeths", "toothes"], 1],
+        ["Bo'sh joyni to'ldiring: How ___ sugar do you need?", "Заполните пропуск: How ___ sugar do you need?", ["many", "few", "much", "a few"], 2],
+        ["Bo'sh joyni to'ldiring: How ___ students are there in your class?", "Заполните пропуск: How ___ students are there in your class?", ["much", "little", "a little", "many"], 3],
+        ["«knife» so'zining ko'plik shakli qaysi?", "Какова форма множественного числа слова «knife»?", ["knives", "knifes", "knifs", "knive"], 0],
+        ["Bo'sh joyni to'ldiring: There is ___ milk in the fridge.", "Заполните пропуск: There is ___ milk in the fridge.", ["a", "some", "many", "an"], 1],
+        ["«man» so'zining ko'plik shakli qaysi?", "Какова форма множественного числа слова «man»?", ["mans", "mens", "men", "manes"], 2]
+      ]
+    },
+    {
+      "t": ["Olmoshlar", "Местоимения"],
+      "q": [
+        ["Bo'sh joyni to'ldiring: This is my book. It's ___.", "Заполните пропуск: This is my book. It's ___.", ["my", "me", "mine", "I"], 2],
+        ["Bo'sh joyni to'ldiring: ___ is my sister.", "Заполните пропуск: ___ is my sister.", ["Her", "She", "Hers", "Herself"], 1],
+        ["Bo'sh joyni to'ldiring: Give ___ the pen, please.", "Заполните пропуск: Give ___ the pen, please.", ["I", "my", "mine", "me"], 3],
+        ["Bo'sh joyni to'ldiring: They did it ___.", "Заполните пропуск: They did it ___.", ["themselves", "theirselves", "them", "theirs"], 0],
+        ["Bo'sh joyni to'ldiring: Is this ___ car?", "Заполните пропуск: Is this ___ car?", ["you", "your", "yours", "yourself"], 1],
+        ["Bo'sh joyni to'ldiring: We love ___ parents.", "Заполните пропуск: We love ___ parents.", ["us", "ours", "our", "we"], 2],
+        ["Bo'sh joyni to'ldiring: The dog wagged ___ tail.", "Заполните пропуск: The dog wagged ___ tail.", ["it's", "it", "itself", "its"], 3],
+        ["Bo'sh joyni to'ldiring: ___ are my friends over there.", "Заполните пропуск: ___ are my friends over there.", ["Those", "This", "That", "It"], 0],
+        ["«he» olmoshining obyekt kelishigidagi shakli qaysi?", "Какова объектная форма местоимения «he»?", ["he", "him", "his", "himself"], 1],
+        ["Bo'sh joyni to'ldiring: Is there ___ in the room?", "Заполните пропуск: Is there ___ in the room?", ["somebody's", "nobody", "anybody", "everybody's"], 2]
+      ]
+    }
+  ]
+}
