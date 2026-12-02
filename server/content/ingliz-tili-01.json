@@ -1,0 +1,83 @@
+{
+  "key": "ingliz-tili",
+  "from": 1,
+  "name": ["Ingliz tili", "Английский язык"],
+  "aliases": ["english", "английский"],
+  "topics": [
+    {
+      "t": ["«To be» fe'li", "Глагол «to be»"],
+      "q": [
+        ["Bo'sh joyni to'ldiring: She ___ a teacher.", "Заполните пропуск: She ___ a teacher.", ["is", "am", "are", "be"], 0],
+        ["Bo'sh joyni to'ldiring: They ___ students.", "Заполните пропуск: They ___ students.", ["is", "am", "are", "be"], 2],
+        ["Bo'sh joyni to'ldiring: I ___ from Uzbekistan.", "Заполните пропуск: I ___ from Uzbekistan.", ["is", "am", "are", "been"], 1],
+        ["Bo'sh joyni to'ldiring: ___ you hungry?", "Заполните пропуск: ___ you hungry?", ["Is", "Am", "Be", "Are"], 3],
+        ["Bo'sh joyni to'ldiring: He ___ at home now.", "Заполните пропуск: He ___ at home now.", ["isn't", "aren't", "am not", "don't"], 0],
+        ["Bo'sh joyni to'ldiring: We ___ in London last year.", "Заполните пропуск: We ___ in London last year.", ["was", "were", "are", "been"], 1],
+        ["Bo'sh joyni to'ldiring: It ___ cold yesterday.", "Заполните пропуск: It ___ cold yesterday.", ["were", "is", "was", "be"], 2],
+        ["Bo'sh joyni to'ldiring: There ___ many books on the table.", "Заполните пропуск: There ___ many books on the table.", ["is", "am", "be", "are"], 3],
+        ["«Is he your brother?» savoliga to'g'ri qisqa javobni tanlang.", "Выберите правильный краткий ответ на вопрос «Is he your brother?».", ["Yes, he is.", "Yes, he does.", "Yes, he are.", "Yes, he am."], 0],
+        ["Bo'sh joyni to'ldiring: Where ___ your parents yesterday?", "Заполните пропуск: Where ___ your parents yesterday?", ["was", "were", "are", "did"], 1]
+      ]
+    },
+    {
+      "t": ["Present Simple", "Present Simple"],
+      "q": [
+        ["Bo'sh joyni to'ldiring: He ___ football every Sunday.", "Заполните пропуск: He ___ football every Sunday.", ["play", "plays", "playing", "is play"], 1],
+        ["Bo'sh joyni to'ldiring: They ___ in Tashkent.", "Заполните пропуск: They ___ in Tashkent.", ["lives", "living", "live", "is live"], 2],
+        ["Bo'sh joyni to'ldiring: She ___ not like coffee.", "Заполните пропуск: She ___ not like coffee.", ["do", "is", "are", "does"], 3],
+        ["Bo'sh joyni to'ldiring: ___ you speak English?", "Заполните пропуск: ___ you speak English?", ["Do", "Does", "Are", "Is"], 0],
+        ["Bo'sh joyni to'ldiring: Water ___ at 100 degrees Celsius.", "Заполните пропуск: Water ___ at 100 degrees Celsius.", ["boil", "boils", "is boiling", "boiled"], 1],
+        ["Bo'sh joyni to'ldiring: My brother ___ TV in the evenings.", "Заполните пропуск: My brother ___ TV in the evenings.", ["watch", "watchs", "watches", "watching"], 2],
+        ["Present Simple bilan ko'pincha qaysi so'z ishlatiladi?", "Какое слово чаще всего употребляется с Present Simple?", ["now", "at the moment", "right now", "usually"], 3],
+        ["Bo'sh joyni to'ldiring: Where ___ she work?", "Заполните пропуск: Where ___ she work?", ["does", "do", "is", "are"], 0],
+        ["Bo'sh joyni to'ldiring: I ___ not understand this word.", "Заполните пропуск: I ___ not understand this word.", ["does", "do", "am", "is"], 1],
+        ["Bo'sh joyni to'ldiring: The train ___ at 8 a.m. every day.", "Заполните пропуск: The train ___ at 8 a.m. every day.", ["leave", "leaving", "leaves", "is leave"], 2]
+      ]
+    },
+    {
+      "t": ["Present Continuous", "Present Continuous"],
+      "q": [
+        ["Bo'sh joyni to'ldiring: Look! The baby ___ .", "Заполните пропуск: Look! The baby ___ .", ["sleeps", "is sleeping", "sleep", "slept"], 1],
+        ["Bo'sh joyni to'ldiring: They ___ football now.", "Заполните пропуск: They ___ football now.", ["play", "plays", "are playing", "played"], 2],
+        ["Bo'sh joyni to'ldiring: I ___ a book at the moment.", "Заполните пропуск: I ___ a book at the moment.", ["read", "reads", "is reading", "am reading"], 3],
+        ["Bo'sh joyni to'ldiring: What ___ you doing?", "Заполните пропуск: What ___ you doing?", ["are", "is", "do", "does"], 0],
+        ["Bo'sh joyni to'ldiring: She ___ not working today.", "Заполните пропуск: She ___ not working today.", ["are", "is", "am", "does"], 1],
+        ["«swim» fe'lining -ing shaklini toping.", "Найдите форму -ing глагола «swim».", ["swiming", "swimmming", "swimming", "swimeing"], 2],
+        ["«write» fe'lining -ing shaklini toping.", "Найдите форму -ing глагола «write».", ["writeing", "writting", "wrote", "writing"], 3],
+        ["Qaysi fe'l odatda Continuous zamonlarida ishlatilmaydi?", "Какой глагол обычно не употребляется во временах Continuous?", ["know", "run", "play", "read"], 0],
+        ["Bo'sh joyni to'ldiring: Listen! Someone ___ at the door.", "Заполните пропуск: Listen! Someone ___ at the door.", ["knocks", "is knocking", "knock", "knocked"], 1],
+        ["Bo'sh joyni to'ldiring (aniq reja): We ___ to Samarkand tomorrow.", "Заполните пропуск (решённый план): We ___ to Samarkand tomorrow.", ["go", "goes", "are going", "went"], 2]
+      ]
+    },
+    {
+      "t": ["Past Simple", "Past Simple"],
+      "q": [
+        ["Bo'sh joyni to'ldiring: I ___ to school yesterday.", "Заполните пропуск: I ___ to school yesterday.", ["go", "goes", "went", "gone"], 2],
+        ["Bo'sh joyni to'ldiring: She ___ a letter last week.", "Заполните пропуск: She ___ a letter last week.", ["writes", "wrote", "written", "write"], 1],
+        ["Bo'sh joyni to'ldiring: ___ you see the film yesterday?", "Заполните пропуск: ___ you see the film yesterday?", ["Did", "Do", "Were", "Have"], 0],
+        ["Bo'sh joyni to'ldiring: They didn't ___ the answer.", "Заполните пропуск: They didn't ___ the answer.", ["knew", "known", "knows", "know"], 3],
+        ["«buy» fe'lining o'tgan zamon shaklini toping.", "Найдите форму прошедшего времени глагола «buy».", ["buyed", "bought", "brought", "buy"], 1],
+        ["«study» fe'lining o'tgan zamon shaklini toping.", "Найдите форму прошедшего времени глагола «study».", ["studyed", "studing", "studied", "studies"], 2],
+        ["Qaysi vaqt ifodasi Past Simple bilan ishlatiladi?", "Какое выражение времени употребляется с Past Simple?", ["two days ago", "now", "since 2020", "tomorrow"], 0],
+        ["Bo'sh joyni to'ldiring: He ___ at home last night.", "Заполните пропуск: He ___ at home last night.", ["is", "were", "be", "was"], 3],
+        ["Bo'sh joyni to'ldiring: Where did you ___ last summer?", "Заполните пропуск: Where did you ___ last summer?", ["went", "go", "gone", "going"], 1],
+        ["«take» fe'lining o'tgan zamon shaklini toping.", "Найдите форму прошедшего времени глагола «take».", ["took", "taked", "taken", "takes"], 0]
+      ]
+    },
+    {
+      "t": ["Past Continuous", "Past Continuous"],
+      "q": [
+        ["Bo'sh joyni to'ldiring: I ___ TV when he called.", "Заполните пропуск: I ___ TV when he called.", ["watched", "was watching", "were watching", "watch"], 1],
+        ["Bo'sh joyni to'ldiring: They ___ dinner at 7 p.m. yesterday.", "Заполните пропуск: They ___ dinner at 7 p.m. yesterday.", ["was having", "had having", "were having", "have"], 2],
+        ["Bo'sh joyni to'ldiring: While she ___ home, it started to rain.", "Заполните пропуск: While she ___ home, it started to rain.", ["walk", "walks", "were walking", "was walking"], 3],
+        ["Bo'sh joyni to'ldiring: What ___ you doing at 8 o'clock last night?", "Заполните пропуск: What ___ you doing at 8 o'clock last night?", ["were", "was", "did", "are"], 0],
+        ["Bo'sh joyni to'ldiring: He ___ sleeping when I came.", "Заполните пропуск: He ___ sleeping when I came.", ["weren't", "wasn't", "didn't", "isn't"], 1],
+        ["Qaysi gap to'g'ri?", "Какое предложение правильное?", ["I was reading when the phone rang.", "I was read when the phone rang.", "I were reading when the phone rang.", "I reading when the phone rang."], 0],
+        ["Past Continuous qanday yasaladi?", "Как образуется Past Continuous?", ["have + V3", "will + V", "was/were + V-ing", "did + V"], 2],
+        ["Bo'sh joyni to'ldiring: The sun ___ and the birds were singing.", "Заполните пропуск: The sun ___ and the birds were singing.", ["shined", "was shining", "were shining", "shines"], 1],
+        ["Qaysi so'z Past Continuous bilan ko'p ishlatiladi?", "Какое слово часто употребляется с Past Continuous?", ["ago", "yesterday", "already", "while"], 3],
+        ["Bo'sh joyni to'ldiring: We ___ when the teacher entered the room.", "Заполните пропуск: We ___ when the teacher entered the room.", ["was talking", "talked", "were talking", "talk"], 2]
+      ]
+    }
+  ]
+}

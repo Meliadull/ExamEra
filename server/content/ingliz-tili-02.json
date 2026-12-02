@@ -1,0 +1,83 @@
+{
+  "key": "ingliz-tili",
+  "from": 6,
+  "name": ["Ingliz tili", "Английский язык"],
+  "aliases": ["english", "английский"],
+  "topics": [
+    {
+      "t": ["Future Simple va «be going to»", "Future Simple и «be going to»"],
+      "q": [
+        ["Bo'sh joyni to'ldiring: I think it ___ rain tomorrow.", "Заполните пропуск: I think it ___ rain tomorrow.", ["will", "is", "does", "was"], 0],
+        ["Bo'sh joyni to'ldiring: Look at those clouds! It ___ rain.", "Заполните пропуск: Look at those clouds! It ___ rain.", ["will be", "is going to", "goes to", "going"], 1],
+        ["Bo'sh joyni to'ldiring: I ___ help you tomorrow.", "Заполните пропуск: I ___ help you tomorrow.", ["am", "did", "will", "was"], 2],
+        ["Bo'sh joyni to'ldiring: She ___ come to the party, she is busy.", "Заполните пропуск: She ___ come to the party, she is busy.", ["doesn't", "isn't", "didn't", "won't"], 3],
+        ["Bo'sh joyni to'ldiring: ___ you open the window, please?", "Заполните пропуск: ___ you open the window, please?", ["Will", "Do", "Are", "Did"], 0],
+        ["Bo'sh joyni to'ldiring (oldindan reja): We ___ visit our grandparents next week.", "Заполните пропуск (заранее решённый план): We ___ visit our grandparents next week.", ["go", "are going to", "went", "goes"], 1],
+        ["Qaysi vaqt ifodasi kelasi zamonga ishora qiladi?", "Какое выражение времени указывает на будущее?", ["last year", "two days ago", "next year", "yesterday"], 2],
+        ["Bo'sh joyni to'ldiring: He will ___ a doctor.", "Заполните пропуск: He will ___ a doctor.", ["is", "been", "being", "be"], 3],
+        ["Taklif bildiring: ___ I carry your bag?", "Выразите предложение помощи: ___ I carry your bag?", ["Shall", "Do", "Am", "Did"], 0],
+        ["Bo'sh joyni to'ldiring: They ___ arrive at 5 p.m. tomorrow.", "Заполните пропуск: They ___ arrive at 5 p.m. tomorrow.", ["did", "will", "were", "have"], 1]
+      ]
+    },
+    {
+      "t": ["Present Perfect", "Present Perfect"],
+      "q": [
+        ["Bo'sh joyni to'ldiring: I ___ already finished my homework.", "Заполните пропуск: I ___ already finished my homework.", ["has", "have", "had", "am"], 1],
+        ["Bo'sh joyni to'ldiring: She ___ never been to London.", "Заполните пропуск: She ___ never been to London.", ["have", "is", "has", "did"], 2],
+        ["Bo'sh joyni to'ldiring: ___ you ever seen a lion?", "Заполните пропуск: ___ you ever seen a lion?", ["Did", "Are", "Do", "Have"], 3],
+        ["«go» fe'lining uchinchi shakli (V3) qaysi?", "Какова третья форма (V3) глагола «go»?", ["gone", "went", "goed", "going"], 0],
+        ["Bo'sh joyni to'ldiring: They have lived here ___ 2015.", "Заполните пропуск: They have lived here ___ 2015.", ["for", "since", "ago", "from"], 1],
+        ["Bo'sh joyni to'ldiring: We have known each other ___ ten years.", "Заполните пропуск: We have known each other ___ ten years.", ["since", "ago", "for", "during"], 2],
+        ["Bo'sh joyni to'ldiring: He hasn't called ___.", "Заполните пропуск: He hasn't called ___.", ["already", "ever", "just", "yet"], 3],
+        ["Present Perfect qanday yasaladi?", "Как образуется Present Perfect?", ["have/has + V3", "was + V-ing", "will + V", "did + V"], 0],
+        ["«write» fe'lining uchinchi shakli (V3) qaysi?", "Какова третья форма (V3) глагола «write»?", ["wrote", "written", "writed", "writing"], 1],
+        ["Bo'sh joyni to'ldiring: I ___ just seen him.", "Заполните пропуск: I ___ just seen him.", ["had", "am", "have", "has"], 2]
+      ]
+    },
+    {
+      "t": ["Past Perfect", "Past Perfect"],
+      "q": [
+        ["Bo'sh joyni to'ldiring: When I arrived, the train ___ already left.", "Заполните пропуск: When I arrived, the train ___ already left.", ["has", "have", "had", "was"], 2],
+        ["Past Perfect qanday yasaladi?", "Как образуется Past Perfect?", ["had + V3", "have + V3", "was + V-ing", "will + V"], 0],
+        ["Bo'sh joyni to'ldiring: She said she ___ the film before.", "Заполните пропуск: She said she ___ the film before.", ["saw", "has seen", "sees", "had seen"], 3],
+        ["Bo'sh joyni to'ldiring: After he ___ dinner, he went out.", "Заполните пропуск: After he ___ dinner, he went out.", ["eats", "had eaten", "has eaten", "eating"], 1],
+        ["Bo'sh joyni to'ldiring: Before we came, they ___ the room.", "Заполните пропуск: Before we came, they ___ the room.", ["had cleaned", "cleans", "have cleaned", "cleaning"], 0],
+        ["«begin» fe'lining uchinchi shakli (V3) qaysi?", "Какова третья форма (V3) глагола «begin»?", ["began", "begun", "beginned", "begin"], 1],
+        ["Bo'sh joyni to'ldiring: I didn't know him because I ___ him before.", "Заполните пропуск: I didn't know him because I ___ him before.", ["haven't met", "didn't meet", "hadn't met", "don't meet"], 2],
+        ["Bo'sh joyni to'ldiring: By the time she called, I ___ asleep.", "Заполните пропуск: By the time she called, I ___ asleep.", ["fell", "have fallen", "fall", "had fallen"], 3],
+        ["Past Perfect nimani bildiradi?", "Что выражает Past Perfect?", [["O'tmishdagi boshqa harakatdan oldin tugagan harakatni", "Действие, завершившееся до другого действия в прошлом"], ["Hozir davom etayotgan harakatni", "Действие, происходящее сейчас"], ["Kelajakdagi rejani", "План на будущее"], ["Doimiy odatni", "Постоянную привычку"]], 0],
+        ["Bo'sh joyni to'ldiring: ___ you finished the work before the meeting started?", "Заполните пропуск: ___ you finished the work before the meeting started?", ["Have", "Had", "Did", "Were"], 1]
+      ]
+    },
+    {
+      "t": ["Modal fe'llar", "Модальные глаголы"],
+      "q": [
+        ["Bo'sh joyni to'ldiring: You ___ wear a seat belt. It's the law.", "Заполните пропуск: You ___ wear a seat belt. It's the law.", ["must", "can", "may", "might"], 0],
+        ["Bo'sh joyni to'ldiring (ruxsat so'rash): ___ I come in?", "Заполните пропуск (просьба о разрешении): ___ I come in?", ["Must", "May", "Should", "Need"], 1],
+        ["Bo'sh joyni to'ldiring: She ___ swim very well.", "Заполните пропуск: She ___ swim very well.", ["must", "should", "can", "has"], 2],
+        ["Bo'sh joyni to'ldiring (maslahat): You look ill. You ___ see a doctor.", "Заполните пропуск (совет): You look ill. You ___ see a doctor.", ["can", "may", "must to", "should"], 3],
+        ["«can» fe'lining o'tgan zamon shakli qaysi?", "Какова форма прошедшего времени глагола «can»?", ["could", "can't", "cans", "canned"], 0],
+        ["Bo'sh joyni to'ldiring: You ___ smoke here. It's forbidden.", "Заполните пропуск: You ___ smoke here. It's forbidden.", ["don't have to", "mustn't", "needn't", "shouldn't to"], 1],
+        ["Bo'sh joyni to'ldiring: You ___ to come early; it's optional.", "Заполните пропуск: You ___ to come early; it's optional.", ["mustn't", "can't", "don't have", "shouldn't"], 2],
+        ["Bo'sh joyni to'ldiring (ehtimol): Take an umbrella. It ___ rain later.", "Заполните пропуск (вероятность): Take an umbrella. It ___ rain later.", ["must", "has", "should to", "might"], 3],
+        ["Modal fe'llardan keyin (ought to, have to dan tashqari) fe'l qanday shaklda keladi?", "В какой форме употребляется глагол после модальных (кроме ought to, have to)?", [["«to»siz asosiy shakl (V1)", "Основная форма без «to» (V1)"], ["V-ing", "V-ing"], ["V3", "V3"], ["to + V-ing", "to + V-ing"]], 0],
+        ["Bo'sh joyni to'ldiring: He ___ speak three languages when he was young.", "Заполните пропуск: He ___ speak three languages when he was young.", ["can", "could", "may", "must"], 1]
+      ]
+    },
+    {
+      "t": ["Majhul nisbat (Passive Voice)", "Страдательный залог (Passive Voice)"],
+      "q": [
+        ["Bo'sh joyni to'ldiring: «Khamsa» ___ by Alisher Navoi.", "Заполните пропуск: «Khamsa» ___ by Alisher Navoi.", ["wrote", "was written", "is writing", "has write"], 1],
+        ["Bo'sh joyni to'ldiring: English ___ all over the world.", "Заполните пропуск: English ___ all over the world.", ["speaks", "spoke", "is spoken", "is speaking"], 2],
+        ["Bo'sh joyni to'ldiring: The room ___ every day.", "Заполните пропуск: The room ___ every day.", ["cleans", "is cleaning", "cleaned", "is cleaned"], 3],
+        ["Majhul nisbat (Passive) qanday yasaladi?", "Как образуется страдательный залог (Passive)?", ["be + V3", "have + V-ing", "do + V", "will + V-ing"], 0],
+        ["Bo'sh joyni to'ldiring: The new school ___ next year.", "Заполните пропуск: The new school ___ next year.", ["will build", "will be built", "is building", "builds"], 1],
+        ["Bo'sh joyni to'ldiring: The letter has ___ sent.", "Заполните пропуск: The letter has ___ sent.", ["be", "being", "been", "was"], 2],
+        ["«They make cars here» gapini majhul nisbatga aylantiring.", "Преобразуйте «They make cars here» в страдательный залог.", ["Cars make here.", "Cars are making here.", "Cars were make here.", "Cars are made here."], 3],
+        ["Bo'sh joyni to'ldiring: The thief ___ yesterday.", "Заполните пропуск: The thief ___ yesterday.", ["was caught", "caught", "is caught", "catches"], 0],
+        ["Majhul gapda harakatni bajaruvchi qaysi predlog bilan beriladi?", "С каким предлогом в пассивном предложении указывается исполнитель действия?", ["with", "by", "from", "of"], 1],
+        ["Bo'sh joyni to'ldiring: The homework must ___ today.", "Заполните пропуск: The homework must ___ today.", ["do", "done", "be done", "doing"], 2]
+      ]
+    }
+  ]
+}
