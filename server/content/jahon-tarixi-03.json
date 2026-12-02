@@ -1,0 +1,83 @@
+{
+  "key": "jahon-tarixi",
+  "from": 11,
+  "name": ["Jahon tarixi", "Всемирная история"],
+  "aliases": ["всемирная история", "world history"],
+  "topics": [
+    {
+      "t": ["Buyuk geografik kashfiyotlar", "Великие географические открытия"],
+      "q": [
+        ["1492-yilda Amerikani kim kashf etgan?", "Кто открыл Америку в 1492 г.?", [["Xristofor Kolumb", "Христофор Колумб"], ["Fernan Magellan", "Фернан Магеллан"], ["Vasko da Gama", "Васко да Гама"], ["Jeyms Kuk", "Джеймс Кук"]], 0],
+        ["1498-yilda Hindistonga dengiz yo'lini kim ochgan?", "Кто открыл морской путь в Индию в 1498 г.?", [["Xristofor Kolumb", "Христофор Колумб"], ["Vasko da Gama", "Васко да Гама"], ["Fernan Magellan", "Фернан Магеллан"], ["Bartolomeu Diash", "Бартоломеу Диаш"]], 1],
+        ["Birinchi dunyo bo'ylab sayohatga kim rahbarlik qilgan?", "Кто возглавил первое кругосветное плавание?", [["Xristofor Kolumb", "Христофор Колумб"], ["Vasko da Gama", "Васко да Гама"], ["Fernan Magellan", "Фернан Магеллан"], ["Amerigo Vespuchchi", "Америго Веспуччи"]], 2],
+        ["Amerika qit'asi kimning nomi bilan atalgan?", "В честь кого названа Америка?", [["Xristofor Kolumb", "Христофора Колумба"], ["Ernan Kortes", "Эрнана Кортеса"], ["Fernan Magellan", "Фернана Магеллана"], ["Amerigo Vespuchchi", "Америго Веспуччи"]], 3],
+        ["Afrikaning janubidagi Yaxshi Umid burnigacha birinchi bo'lib suzib borgan portugaliyalik kim?", "Какой португалец первым доплыл до мыса Доброй Надежды?", [["Bartolomeu Diash", "Бартоломеу Диаш"], ["Xristofor Kolumb", "Христофор Колумб"], ["Jeyms Kuk", "Джеймс Кук"], ["Fransisko Pisarro", "Франсиско Писарро"]], 0],
+        ["Atsteklar davlatini bosib olgan ispan konkistadori kim?", "Какой испанский конкистадор завоевал государство ацтеков?", [["Fransisko Pisarro", "Франсиско Писарро"], ["Ernan Kortes", "Эрнан Кортес"], ["Fernan Magellan", "Фернан Магеллан"], ["Xristofor Kolumb", "Христофор Колумб"]], 1],
+        ["Inklar davlatini bosib olgan konkistador kim?", "Какой конкистадор завоевал государство инков?", [["Ernan Kortes", "Эрнан Кортес"], ["Xristofor Kolumb", "Христофор Колумб"], ["Fransisko Pisarro", "Франсиско Писарро"], ["Vasko da Gama", "Васко да Гама"]], 2],
+        ["Kolumb ekspeditsiyasini qaysi davlat moliyalashtirgan?", "Какая страна финансировала экспедицию Колумба?", [["Portugaliya", "Португалия"], ["Angliya", "Англия"], ["Fransiya", "Франция"], ["Ispaniya", "Испания"]], 3],
+        ["1494-yilgi Tordesilyas shartnomasi bo'yicha dunyo qaysi davlatlar o'rtasida taqsimlangan?", "Между какими странами был разделён мир по Тордесильясскому договору 1494 г.?", [["Ispaniya va Portugaliya", "Испанией и Португалией"], ["Angliya va Fransiya", "Англией и Францией"], ["Gollandiya va Angliya", "Голландией и Англией"], ["Rossiya va Turkiya", "Россией и Турцией"]], 0],
+        ["Avstraliyaning sharqiy qirg'og'ini tadqiq qilgan ingliz dengizchisi kim?", "Какой английский мореплаватель исследовал восточное побережье Австралии?", [["Fernan Magellan", "Фернан Магеллан"], ["Jeyms Kuk", "Джеймс Кук"], ["Xristofor Kolumb", "Христофор Колумб"], ["Bartolomeu Diash", "Бартоломеу Диаш"]], 1]
+      ]
+    },
+    {
+      "t": ["Reformatsiya", "Реформация"],
+      "q": [
+        ["Reformatsiya qachon boshlangan?", "Когда началась Реформация?", [["1453-yilda", "В 1453 г."], ["1492-yilda", "В 1492 г."], ["1517-yilda", "В 1517 г."], ["1648-yilda", "В 1648 г."]], 2],
+        ["95 tezisni e'lon qilgan kim?", "Кто обнародовал 95 тезисов?", [["Jan Kalvin", "Жан Кальвин"], ["Erazm Rotterdamskiy", "Эразм Роттердамский"], ["Ulrix Tsvingli", "Ульрих Цвингли"], ["Martin Lyuter", "Мартин Лютер"]], 3],
+        ["Martin Lyuter qaysi mamlakatda faoliyat yuritgan?", "В какой стране действовал Мартин Лютер?", [["Germaniyada", "В Германии"], ["Fransiyada", "Во Франции"], ["Angliyada", "В Англии"], ["Ispaniyada", "В Испании"]], 0],
+        ["Lyuter birinchi navbatda nimaga qarshi chiqqan?", "Против чего прежде всего выступил Лютер?", [["Kitob bosishga", "Против книгопечатания"], ["Indulgensiyalar sotilishiga", "Против продажи индульгенций"], ["Ilm-fanga", "Против науки"], ["Savdoga", "Против торговли"]], 1],
+        ["Jenevada Reformatsiyaga rahbarlik qilgan kim?", "Кто возглавил Реформацию в Женеве?", [["Martin Lyuter", "Мартин Лютер"], ["Ignatiy Loyola", "Игнатий Лойола"], ["Jan Kalvin", "Жан Кальвин"], ["Yan Gus", "Ян Гус"]], 2],
+        ["Angliya cherkovini Rim papasidan ajratgan qirol kim?", "Какой король отделил английскую церковь от папы римского?", [["Richard I", "Ричард I"], ["Vilgelm Fotih", "Вильгельм Завоеватель"], ["Karl I", "Карл I"], ["Genrix VIII", "Генрих VIII"]], 3],
+        ["Katolik cherkovining Reformatsiyaga qarshi kurashi qanday ataladi?", "Как называется борьба католической церкви против Реформации?", [["Kontrreformatsiya", "Контрреформация"], ["Renessans", "Ренессанс"], ["Rekonkista", "Реконкиста"], ["Restavratsiya", "Реставрация"]], 0],
+        ["Iyezuitlar ordenining asoschisi kim?", "Кто основал орден иезуитов?", [["Martin Lyuter", "Мартин Лютер"], ["Ignatiy Loyola", "Игнатий Лойола"], ["Jan Kalvin", "Жан Кальвин"], ["Papa Urban II", "Папа Урбан II"]], 1],
+        ["Fransiyada gugenotlarga din erkinligi bergan Nant edikti qachon qabul qilingan?", "Когда был издан Нантский эдикт, давший свободу вероисповедания гугенотам?", [["1517-yilda", "В 1517 г."], ["1648-yilda", "В 1648 г."], ["1598-yilda", "В 1598 г."], ["1789-yilda", "В 1789 г."]], 2],
+        ["O'ttiz yillik urushni yakunlagan sulh qanday ataladi?", "Как называется мир, завершивший Тридцатилетнюю войну?", [["Verden shartnomasi", "Верденский договор"], ["Versal shartnomasi", "Версальский договор"], ["Tordesilyas shartnomasi", "Тордесильясский договор"], ["Vestfaliya sulhi", "Вестфальский мир"]], 3]
+      ]
+    },
+    {
+      "t": ["XVII asr Angliya inqilobi", "Английская революция XVII века"],
+      "q": [
+        ["Angliya inqilobi qachon boshlangan?", "Когда началась Английская революция?", [["1640-yilda", "В 1640 г."], ["1789-yilda", "В 1789 г."], ["1517-yilda", "В 1517 г."], ["1688-yilda", "В 1688 г."]], 0],
+        ["Inqilob davrida qatl etilgan ingliz qiroli kim?", "Какой английский король был казнён во время революции?", [["Genrix VIII", "Генрих VIII"], ["Karl I", "Карл I"], ["Yakov I", "Яков I"], ["Vilgelm III", "Вильгельм III"]], 1],
+        ["Parlament armiyasiga rahbarlik qilgan va lord-protektor bo'lgan kim?", "Кто возглавлял армию парламента и стал лордом-протектором?", [["Karl I", "Карл I"], ["Vilgelm Oranskiy", "Вильгельм Оранский"], ["Oliver Kromvel", "Оливер Кромвель"], ["Isaak Nyuton", "Исаак Ньютон"]], 2],
+        ["Karl I qachon qatl etilgan?", "Когда был казнён Карл I?", [["1640-yilda", "В 1640 г."], ["1688-yilda", "В 1688 г."], ["1660-yilda", "В 1660 г."], ["1649-yilda", "В 1649 г."]], 3],
+        ["1688-yilgi «Shonli inqilob» natijasida taxtga kim kelgan?", "Кто занял престол в результате «Славной революции» 1688 г.?", [["Vilgelm Oranskiy", "Вильгельм Оранский"], ["Karl II", "Карл II"], ["Oliver Kromvel", "Оливер Кромвель"], ["Yakov II", "Яков II"]], 0],
+        ["1689-yilda Angliyada qanday hujjat qabul qilingan?", "Какой документ был принят в Англии в 1689 г.?", [["Buyuk erkinliklar xartiyasi", "Великая хартия вольностей"], ["Huquqlar to'g'risidagi bill", "Билль о правах"], ["Mustaqillik deklaratsiyasi", "Декларация независимости"], ["Napoleon kodeksi", "Кодекс Наполеона"]], 1],
+        ["Angliyada monarxiya qachon tiklangan (Restavratsiya)?", "Когда в Англии была восстановлена монархия (Реставрация)?", [["1649-yilda", "В 1649 г."], ["1688-yilda", "В 1688 г."], ["1660-yilda", "В 1660 г."], ["1640-yilda", "В 1640 г."]], 2],
+        ["Inqiloblar natijasida Angliyada qanday boshqaruv shakli qaror topgan?", "Какая форма правления утвердилась в Англии в результате революций?", [["Mutlaq monarxiya", "Абсолютная монархия"], ["Doimiy respublika", "Постоянная республика"], ["Harbiy diktatura", "Военная диктатура"], ["Konstitutsiyaviy (parlamentar) monarxiya", "Конституционная (парламентская) монархия"]], 3],
+        ["Angliya parlamenti qanday palatalardan iborat?", "Из каких палат состоит английский парламент?", [["Lordlar palatasi va Jamoalar palatasi", "Палата лордов и Палата общин"], ["Senat va Kongress", "Сенат и Конгресс"], ["Duma va Kengash", "Дума и Совет"], ["Bundestag va Bundesrat", "Бундестаг и Бундесрат"]], 0],
+        ["Oliver Kromvel qanday unvon olgan?", "Какой титул получил Оливер Кромвель?", [["Qirol", "Король"], ["Lord-protektor", "Лорд-протектор"], ["Imperator", "Император"], ["Prezident", "Президент"]], 1]
+      ]
+    },
+    {
+      "t": ["AQShning mustaqillik uchun urushi", "Война за независимость США"],
+      "q": [
+        ["AQSh Mustaqillik deklaratsiyasi qachon qabul qilingan?", "Когда была принята Декларация независимости США?", [["1789-yilda", "В 1789 г."], ["1783-yilda", "В 1783 г."], ["1776-yil 4-iyulda", "4 июля 1776 г."], ["1865-yilda", "В 1865 г."]], 2],
+        ["Mustaqillik deklaratsiyasining asosiy muallifi kim?", "Кто основной автор Декларации независимости?", [["Jorj Vashington", "Джордж Вашингтон"], ["Benjamin Franklin", "Бенджамин Франклин"], ["Avraam Linkoln", "Авраам Линкольн"], ["Tomas Jefferson", "Томас Джефферсон"]], 3],
+        ["AQShning birinchi prezidenti kim?", "Кто был первым президентом США?", [["Jorj Vashington", "Джордж Вашингтон"], ["Tomas Jefferson", "Томас Джефферсон"], ["Avraam Linkoln", "Авраам Линкольн"], ["Benjamin Franklin", "Бенджамин Франклин"]], 0],
+        ["Mustaqillik urushida koloniyalar qaysi davlatga qarshi kurashgan?", "Против какой страны воевали колонии в Войне за независимость?", [["Ispaniyaga", "Против Испании"], ["Buyuk Britaniyaga", "Против Великобритании"], ["Fransiyaga", "Против Франции"], ["Gollandiyaga", "Против Голландии"]], 1],
+        ["«Boston choy ziyofati» qachon bo'lgan?", "Когда произошло «Бостонское чаепитие»?", [["1776-yilda", "В 1776 г."], ["1789-yilda", "В 1789 г."], ["1773-yilda", "В 1773 г."], ["1812-yilda", "В 1812 г."]], 2],
+        ["Mustaqillik urushida amerikaliklarni qo'llab-quvvatlagan Yevropa davlati qaysi?", "Какая европейская страна поддержала американцев в Войне за независимость?", [["Angliya", "Англия"], ["Rossiya", "Россия"], ["Portugaliya", "Португалия"], ["Fransiya", "Франция"]], 3],
+        ["Britaniya AQSh mustaqilligini qaysi shartnoma bilan tan olgan?", "Каким договором Британия признала независимость США?", [["1783-yilgi Parij tinchlik shartnomasi", "Парижским мирным договором 1783 г."], ["Vestfaliya sulhi", "Вестфальским миром"], ["Versal shartnomasi", "Версальским договором"], ["Vena kongressi qarorlari", "Решениями Венского конгресса"]], 0],
+        ["AQSh Konstitutsiyasi qachon qabul qilingan?", "Когда была принята Конституция США?", [["1776-yilda", "В 1776 г."], ["1787-yilda", "В 1787 г."], ["1791-yilda", "В 1791 г."], ["1865-yilda", "В 1865 г."]], 1],
+        ["Mustaqillikni dastlab nechta koloniya e'lon qilgan?", "Сколько колоний первоначально провозгласили независимость?", ["50", "10", "13", "20"], 2],
+        ["Chaqmoq qaytargichni ixtiro qilgan AQSh asoschilaridan biri kim?", "Кто из отцов-основателей США изобрёл громоотвод?", [["Jorj Vashington", "Джордж Вашингтон"], ["Tomas Jefferson", "Томас Джефферсон"], ["Avraam Linkoln", "Авраам Линкольн"], ["Benjamin Franklin", "Бенджамин Франклин"]], 3]
+      ]
+    },
+    {
+      "t": ["Buyuk fransuz inqilobi", "Великая французская революция"],
+      "q": [
+        ["Buyuk fransuz inqilobi qachon boshlangan?", "Когда началась Великая французская революция?", [["1789-yilda", "В 1789 г."], ["1776-yilda", "В 1776 г."], ["1815-yilda", "В 1815 г."], ["1848-yilda", "В 1848 г."]], 0],
+        ["Inqilob boshlanishining ramzi bo'lgan qaysi qal'a egallangan?", "Взятие какой крепости стало символом начала революции?", [["Tauer", "Тауэр"], ["Bastiliya", "Бастилия"], ["Luvr", "Лувр"], ["Versal", "Версаль"]], 1],
+        ["1789-yilda Fransiyada qanday hujjat qabul qilingan?", "Какой документ был принят во Франции в 1789 г.?", [["Huquqlar to'g'risidagi bill", "Билль о правах"], ["Buyuk erkinliklar xartiyasi", "Великая хартия вольностей"], ["Inson va fuqaro huquqlari deklaratsiyasi", "Декларация прав человека и гражданина"], ["Napoleon kodeksi", "Кодекс Наполеона"]], 2],
+        ["Inqilob davrida qatl etilgan fransuz qiroli kim?", "Какой французский король был казнён во время революции?", [["Lyudovik XIV", "Людовик XIV"], ["Karl X", "Карл X"], ["Napoleon III", "Наполеон III"], ["Lyudovik XVI", "Людовик XVI"]], 3],
+        ["Yakobinchilar diktaturasining rahbari kim?", "Кто был лидером якобинской диктатуры?", [["Maksimilian Robespyer", "Максимилиан Робеспьер"], ["Napoleon Bonapart", "Наполеон Бонапарт"], ["Lafayet", "Лафайет"], ["Lyudovik XVI", "Людовик XVI"]], 0],
+        ["Fransuz inqilobining shiori qanday?", "Каков лозунг Французской революции?", [["«Xudo, qirol, vatan»", "«Бог, король, отечество»"], ["«Erkinlik, tenglik, birodarlik»", "«Свобода, равенство, братство»"], ["«Yer va erkinlik»", "«Земля и воля»"], ["«Non va tinchlik»", "«Хлеб и мир»"]], 1],
+        ["Fransiya qachon respublika deb e'lon qilingan (Birinchi respublika)?", "Когда Франция была провозглашена республикой (Первая республика)?", [["1789-yilda", "В 1789 г."], ["1804-yilda", "В 1804 г."], ["1792-yilda", "В 1792 г."], ["1799-yilda", "В 1799 г."]], 2],
+        ["Fransiyaning milliy bayrami qaysi kun?", "Какой день является национальным праздником Франции?", [["1-may", "1 мая"], ["4-iyul", "4 июля"], ["11-noyabr", "11 ноября"], ["14-iyul", "14 июля"]], 3],
+        ["Inqilobgacha Fransiya jamiyati nechta tabaqaga bo'lingan?", "На сколько сословий делилось французское общество до революции?", ["3", "2", "4", "5"], 0],
+        ["1799-yilgi davlat to'ntarishi (18-brumer) natijasida hokimiyatga kim kelgan?", "Кто пришёл к власти в результате переворота 18 брюмера 1799 г.?", [["Maksimilian Robespyer", "Максимилиан Робеспьер"], ["Napoleon Bonapart", "Наполеон Бонапарт"], ["Lyudovik XVIII", "Людовик XVIII"], ["Jorj Danton", "Жорж Дантон"]], 1]
+      ]
+    }
+  ]
+}
