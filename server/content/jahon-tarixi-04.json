@@ -1,0 +1,83 @@
+{
+  "key": "jahon-tarixi",
+  "from": 16,
+  "name": ["Jahon tarixi", "Всемирная история"],
+  "aliases": ["всемирная история", "world history"],
+  "topics": [
+    {
+      "t": ["Napoleon urushlari", "Наполеоновские войны"],
+      "q": [
+        ["Napoleon Bonapart qachon imperator deb e'lon qilingan?", "Когда Наполеон Бонапарт был провозглашён императором?", [["1799-yilda", "В 1799 г."], ["1815-yilda", "В 1815 г."], ["1804-yilda", "В 1804 г."], ["1812-yilda", "В 1812 г."]], 2],
+        ["Napoleon qaysi orolda tug'ilgan?", "На каком острове родился Наполеон?", [["Elba", "Эльба"], ["Muqaddas Yelena", "Святой Елены"], ["Sitsiliya", "Сицилия"], ["Korsika", "Корсика"]], 3],
+        ["1805-yilgi Austerlits jangi qanday nom bilan ham mashhur?", "Под каким названием известна также Аустерлицкая битва 1805 г.?", [["«Uch imperator jangi»", "«Битва трёх императоров»"], ["«Xalqlar jangi»", "«Битва народов»"], ["«Yuz kun»", "«Сто дней»"], ["«Borodino jangi»", "«Бородинская битва»"]], 0],
+        ["Napoleonning Rossiyaga yurishi qachon bo'lgan?", "Когда состоялся поход Наполеона в Россию?", [["1805-yilda", "В 1805 г."], ["1812-yilda", "В 1812 г."], ["1815-yilda", "В 1815 г."], ["1799-yilda", "В 1799 г."]], 1],
+        ["1812-yilgi urushning eng yirik jangi qaysi?", "Какое сражение стало крупнейшим в войне 1812 г.?", [["Vaterloo jangi", "Битва при Ватерлоо"], ["Austerlits jangi", "Аустерлицкое сражение"], ["Borodino jangi", "Бородинское сражение"], ["Leyptsig jangi", "Лейпцигская битва"]], 2],
+        ["Napoleon 1815-yilda qaysi jangda so'nggi marta mag'lub bo'lgan?", "В какой битве Наполеон потерпел последнее поражение в 1815 г.?", [["Borodino jangi", "Бородинская битва"], ["Austerlits jangi", "Аустерлицкая битва"], ["Leyptsig jangi", "Лейпцигская битва"], ["Vaterloo jangi", "Битва при Ватерлоо"]], 3],
+        ["Napoleon umrining so'nggi yillarini qaysi orolda o'tkazgan?", "На каком острове Наполеон провёл последние годы жизни?", [["Muqaddas Yelena", "Святой Елены"], ["Korsika", "Корсика"], ["Elba", "Эльба"], ["Sitsiliya", "Сицилия"]], 0],
+        ["1804-yilda Fransiyada qabul qilingan fuqarolik qonunlari to'plami qanday ataladi?", "Как называется свод гражданских законов, принятый во Франции в 1804 г.?", [["Huquqlar to'g'risidagi bill", "Билль о правах"], ["Napoleon kodeksi", "Кодекс Наполеона"], ["Yustinian kodeksi", "Кодекс Юстиниана"], ["Buyuk erkinliklar xartiyasi", "Великая хартия вольностей"]], 1],
+        ["Napoleondan keyingi Yevropa tartibini belgilagan anjuman qaysi?", "Какой форум определил устройство Европы после Наполеона?", [["1783-yilgi Parij sulhi", "Парижский мир 1783 г."], ["Versal konferensiyasi", "Версальская конференция"], ["Vena kongressi", "Венский конгресс"], ["Yalta konferensiyasi", "Ялтинская конференция"]], 2],
+        ["1812-yilda rus armiyasining bosh qo'mondoni kim bo'lgan?", "Кто был главнокомандующим русской армией в 1812 г.?", [["A. V. Suvorov", "А. В. Суворов"], ["P. I. Bagration", "П. И. Багратион"], ["Napoleon", "Наполеон"], ["M. I. Kutuzov", "М. И. Кутузов"]], 3]
+      ]
+    },
+    {
+      "t": ["Sanoat inqilobi", "Промышленный переворот"],
+      "q": [
+        ["Sanoat inqilobi birinchi bo'lib qaysi mamlakatda boshlangan?", "В какой стране впервые начался промышленный переворот?", [["Angliyada", "В Англии"], ["Fransiyada", "Во Франции"], ["Germaniyada", "В Германии"], ["AQShda", "В США"]], 0],
+        ["Bug' mashinasini takomillashtirgan ixtirochi kim?", "Какой изобретатель усовершенствовал паровую машину?", [["Tomas Edison", "Томас Эдисон"], ["Jeyms Uatt", "Джеймс Уатт"], ["Genri Ford", "Генри Форд"], ["Aleksandr Bell", "Александр Белл"]], 1],
+        ["«Raketa» parovozini yaratgan ixtirochi kim?", "Кто создал паровоз «Ракета»?", [["Jeyms Uatt", "Джеймс Уатт"], ["Robert Fulton", "Роберт Фултон"], ["Jorj Stefenson", "Джордж Стефенсон"], ["Tomas Edison", "Томас Эдисон"]], 2],
+        ["Paroxodni ixtiro qilgan kim?", "Кто изобрёл пароход?", [["Jorj Stefenson", "Джордж Стефенсон"], ["Jeyms Uatt", "Джеймс Уатт"], ["Edmund Kartrayt", "Эдмунд Картрайт"], ["Robert Fulton", "Роберт Фултон"]], 3],
+        ["Telefonni ixtiro qilgan kim?", "Кто изобрёл телефон?", [["Aleksandr Bell", "Александр Белл"], ["Tomas Edison", "Томас Эдисон"], ["Samuel Morze", "Сэмюэл Морзе"], ["Gulyelmo Markoni", "Гульельмо Маркони"]], 0],
+        ["Sanoat inqilobining mohiyati nima?", "В чём суть промышленного переворота?", [["Qishloq xo'jaligiga qaytish", "Возврат к сельскому хозяйству"], ["Qo'l mehnatidan mashinali ishlab chiqarishga o'tish", "Переход от ручного труда к машинному производству"], ["Savdoning taqiqlanishi", "Запрет торговли"], ["Feodalizmning tiklanishi", "Восстановление феодализма"]], 1],
+        ["Telegraf alifbosini (nuqta va tire) yaratgan kim?", "Кто создал телеграфную азбуку (точки и тире)?", [["Aleksandr Bell", "Александр Белл"], ["Tomas Edison", "Томас Эдисон"], ["Samuel Morze", "Сэмюэл Морзе"], ["Aleksandr Popov", "Александр Попов"]], 2],
+        ["Cho'g'lanma lampani takomillashtirgan amerikalik ixtirochi kim?", "Какой американский изобретатель усовершенствовал лампу накаливания?", [["Aleksandr Bell", "Александр Белл"], ["Samuel Morze", "Сэмюэл Морзе"], ["Genri Ford", "Генри Форд"], ["Tomas Edison", "Томас Эдисон"]], 3],
+        ["«Kapital» asarining muallifi kim?", "Кто автор труда «Капитал»?", [["Karl Marks", "Карл Маркс"], ["Adam Smit", "Адам Смит"], ["Charlz Darvin", "Чарльз Дарвин"], ["Georg Gegel", "Георг Гегель"]], 0],
+        ["Sanoat inqilobi natijasida qanday yangi ijtimoiy sinf shakllangan?", "Какой новый общественный класс сформировался в результате промышленного переворота?", [["Feodallar", "Феодалы"], ["Yollanma ishchilar (proletariat)", "Наёмные рабочие (пролетариат)"], ["Ritsarlar", "Рыцари"], ["Qullar", "Рабы"]], 1]
+      ]
+    },
+    {
+      "t": ["Germaniya va Italiyaning birlashishi", "Объединение Германии и Италии"],
+      "q": [
+        ["Germaniyani birlashtirgan «temir kansler» kim?", "Кто такой «железный канцлер», объединивший Германию?", [["Vilgelm II", "Вильгельм II"], ["Adolf Gitler", "Адольф Гитлер"], ["Otto fon Bismark", "Отто фон Бисмарк"], ["Klemens Metternix", "Клеменс Меттерних"]], 2],
+        ["Germaniya imperiyasi qachon e'lon qilingan?", "Когда была провозглашена Германская империя?", [["1848-yilda", "В 1848 г."], ["1866-yilda", "В 1866 г."], ["1914-yilda", "В 1914 г."], ["1871-yilda", "В 1871 г."]], 3],
+        ["Germaniya imperiyasi qayerda e'lon qilingan?", "Где была провозглашена Германская империя?", [["Versal saroyida", "В Версальском дворце"], ["Berlinda", "В Берлине"], ["Venada", "В Вене"], ["Myunxenda", "В Мюнхене"]], 0],
+        ["Germaniyani birlashtirishga qaysi davlat rahbarlik qilgan?", "Какое государство возглавило объединение Германии?", [["Avstriya", "Австрия"], ["Prussiya", "Пруссия"], ["Bavariya", "Бавария"], ["Saksoniya", "Саксония"]], 1],
+        ["Italiyani birlashtirishda «Mingtalik» (qizil ko'ylaklilar) harakatining rahbari kim?", "Кто возглавил «Тысячу» (краснорубашечников) в борьбе за объединение Италии?", [["Kamillo Kavur", "Камилло Кавур"], ["Juzeppe Matsini", "Джузеппе Мадзини"], ["Juzeppe Garibaldi", "Джузеппе Гарибальди"], ["Viktor Emmanuil II", "Виктор Эммануил II"]], 2],
+        ["Birlashgan Italiyaning birinchi qiroli kim?", "Кто был первым королём объединённой Италии?", [["Juzeppe Garibaldi", "Джузеппе Гарибальди"], ["Kamillo Kavur", "Камилло Кавур"], ["Napoleon III", "Наполеон III"], ["Viktor Emmanuil II", "Виктор Эммануил II"]], 3],
+        ["Italiya qirolligi qachon e'lon qilingan?", "Когда было провозглашено Итальянское королевство?", [["1861-yilda", "В 1861 г."], ["1871-yilda", "В 1871 г."], ["1848-yilda", "В 1848 г."], ["1815-yilda", "В 1815 г."]], 0],
+        ["Fransiya–Prussiya urushi qaysi yillarda bo'lgan?", "В какие годы шла Франко-прусская война?", [["1853–1856-yillar", "1853–1856 гг."], ["1870–1871-yillar", "1870–1871 гг."], ["1914–1918-yillar", "1914–1918 гг."], ["1861–1865-yillar", "1861–1865 гг."]], 1],
+        ["Sardiniya qirolligining bosh vaziri, Italiyani birlashtirish tashkilotchisi kim?", "Кто был премьер-министром Сардинского королевства и организатором объединения Италии?", [["Juzeppe Garibaldi", "Джузеппе Гарибальди"], ["Juzeppe Matsini", "Джузеппе Мадзини"], ["Kamillo Kavur", "Камилло Кавур"], ["Otto fon Bismark", "Отто фон Бисмарк"]], 2],
+        ["1848–1849-yillardagi Yevropa inqiloblari qanday nom bilan mashhur?", "Под каким названием известны европейские революции 1848–1849 гг.?", [["«Shonli inqilob»", "«Славная революция»"], ["«Baxmal inqilob»", "«Бархатная революция»"], ["«Sanoat inqilobi»", "«Промышленная революция»"], ["«Xalqlar bahori»", "«Весна народов»"]], 3]
+      ]
+    },
+    {
+      "t": ["AQShdagi fuqarolar urushi", "Гражданская война в США"],
+      "q": [
+        ["AQShdagi fuqarolar urushi qaysi yillarda bo'lgan?", "В какие годы шла Гражданская война в США?", [["1861–1865-yillar", "1861–1865 гг."], ["1775–1783-yillar", "1775–1783 гг."], ["1914–1918-yillar", "1914–1918 гг."], ["1812–1815-yillar", "1812–1815 гг."]], 0],
+        ["Fuqarolar urushi davrida AQSh prezidenti kim bo'lgan?", "Кто был президентом США во время Гражданской войны?", [["Jorj Vashington", "Джордж Вашингтон"], ["Avraam Linkoln", "Авраам Линкольн"], ["Tomas Jefferson", "Томас Джефферсон"], ["Franklin Ruzvelt", "Франклин Рузвельт"]], 1],
+        ["Fuqarolar urushining asosiy sababi nima edi?", "Какова главная причина Гражданской войны?", [["Fransiya bilan nizo", "Конфликт с Францией"], ["Oltin konlari uchun kurash", "Борьба за золотые прииски"], ["Qullik masalasida Shimol va Janub o'rtasidagi ziddiyat", "Противоречия Севера и Юга по вопросу рабства"], ["Indeyslar bilan urush", "Война с индейцами"]], 2],
+        ["Fuqarolar urushida qaysi tomon g'alaba qozongan?", "Какая сторона победила в Гражданской войне?", [["Janub (Konfederatsiya)", "Юг (Конфедерация)"], ["Buyuk Britaniya", "Великобритания"], ["Hech qaysi", "Ни одна"], ["Shimol (Ittifoq)", "Север (Союз)"]], 3],
+        ["Qullarni ozod qilish to'g'risidagi Proklamatsiya qachon kuchga kirgan?", "Когда вступила в силу Прокламация об освобождении рабов?", [["1863-yilda", "В 1863 г."], ["1776-yilda", "В 1776 г."], ["1787-yilda", "В 1787 г."], ["1898-yilda", "В 1898 г."]], 0],
+        ["Janub armiyasining bosh qo'mondoni kim bo'lgan?", "Кто был главнокомандующим армией Юга?", [["Uliss Grant", "Улисс Грант"], ["Robert Li", "Роберт Ли"], ["Uilyam Sherman", "Уильям Шерман"], ["Avraam Linkoln", "Авраам Линкольн"]], 1],
+        ["Shimol armiyasi qo'mondoni, keyinchalik AQSh prezidenti bo'lgan kim?", "Кто командовал армией Севера и позже стал президентом США?", [["Robert Li", "Роберт Ли"], ["Jefferson Devis", "Джефферсон Дэвис"], ["Uliss Grant", "Улисс Грант"], ["Jorj Vashington", "Джордж Вашингтон"]], 2],
+        ["Avraam Linkoln qachon o'ldirilgan?", "Когда был убит Авраам Линкольн?", [["1861-yilda", "В 1861 г."], ["1863-yilda", "В 1863 г."], ["1870-yilda", "В 1870 г."], ["1865-yilda", "В 1865 г."]], 3],
+        ["Ittifoqdan ajralib chiqqan janubiy shtatlar birlashmasi qanday atalgan?", "Как называлось объединение отделившихся южных штатов?", [["Konfederatsiya", "Конфедерация"], ["Federatsiya", "Федерация"], ["Ittifoq", "Союз"], ["Hamdo'stlik", "Содружество"]], 0],
+        ["Butun AQShda qullikni bekor qilgan Konstitutsiya tuzatishi qaysi?", "Какая поправка к Конституции отменила рабство во всех США?", [["1-tuzatish", "1-я поправка"], ["13-tuzatish", "13-я поправка"], ["19-tuzatish", "19-я поправка"], ["21-tuzatish", "21-я поправка"]], 1]
+      ]
+    },
+    {
+      "t": ["Birinchi jahon urushi", "Первая мировая война"],
+      "q": [
+        ["Birinchi jahon urushi qaysi yillarda bo'lgan?", "В какие годы шла Первая мировая война?", [["1939–1945-yillar", "1939–1945 гг."], ["1870–1871-yillar", "1870–1871 гг."], ["1914–1918-yillar", "1914–1918 гг."], ["1904–1905-yillar", "1904–1905 гг."]], 2],
+        ["Urushga bahona bo'lgan voqea — Sarayevoda kim o'ldirilgan?", "Кто был убит в Сараеве, что стало поводом к войне?", [["Kayzer Vilgelm II", "Кайзер Вильгельм II"], ["Imperator Nikolay II", "Император Николай II"], ["Otto fon Bismark", "Отто фон Бисмарк"], ["Ertsgersog Frans Ferdinand", "Эрцгерцог Франц Фердинанд"]], 3],
+        ["Antanta blokiga qaysi davlatlar kirgan?", "Какие страны входили в Антанту?", [["Angliya, Fransiya, Rossiya", "Англия, Франция, Россия"], ["Germaniya, Avstriya-Vengriya, Italiya", "Германия, Австро-Венгрия, Италия"], ["AQSh, Yaponiya, Xitoy", "США, Япония, Китай"], ["Turkiya, Bolgariya, Germaniya", "Турция, Болгария, Германия"]], 0],
+        ["Qaysi davlat Germaniya bilan birga Markaziy davlatlar blokida bo'lgan?", "Какое государство вместе с Германией входило в блок Центральных держав?", [["Fransiya", "Франция"], ["Avstriya-Vengriya", "Австро-Венгрия"], ["Rossiya", "Россия"], ["Angliya", "Англия"]], 1],
+        ["Birinchi jahon urushini rasmiy yakunlagan tinchlik shartnomasi qaysi?", "Какой мирный договор официально завершил Первую мировую войну?", [["Vestfaliya sulhi", "Вестфальский мир"], ["Vena kongressi yakuniy akti", "Заключительный акт Венского конгресса"], ["Versal shartnomasi", "Версальский договор"], ["1783-yilgi Parij shartnomasi", "Парижский договор 1783 г."]], 2],
+        ["Kimyoviy qurol (zaharli gaz) keng ko'lamda birinchi marta qaysi jangda qo'llanilgan?", "В каком сражении впервые массово применили химическое оружие (отравляющий газ)?", [["Verden jangi", "Битва при Вердене"], ["Marna jangi", "Битва на Марне"], ["Somma jangi", "Битва на Сомме"], ["Ipr jangi", "Битва при Ипре"]], 3],
+        ["Birinchi jahon urushidan keyin tuzilgan xalqaro tashkilot qaysi?", "Какая международная организация была создана после Первой мировой войны?", [["Millatlar Ligasi", "Лига Наций"], ["BMT", "ООН"], ["NATO", "НАТО"], ["Varshava shartnomasi tashkiloti", "Организация Варшавского договора"]], 0],
+        ["AQSh Birinchi jahon urushiga qachon kirgan?", "Когда США вступили в Первую мировую войну?", [["1914-yilda", "В 1914 г."], ["1917-yilda", "В 1917 г."], ["1918-yilda", "В 1918 г."], ["1916-yilda", "В 1916 г."]], 1],
+        ["Urush harakatlarini to'xtatgan Kompyen sulhi qachon imzolangan?", "Когда было подписано Компьенское перемирие, прекратившее боевые действия?", [["1917-yil 7-noyabrda", "7 ноября 1917 г."], ["1919-yil 28-iyunda", "28 июня 1919 г."], ["1918-yil 11-noyabrda", "11 ноября 1918 г."], ["1914-yil 28-iyulda", "28 июля 1914 г."]], 2],
+        ["Birinchi jahon urushida ilk bor qo'llanilgan yangi harbiy texnika qaysi?", "Какая новая военная техника впервые применялась в Первой мировой войне?", [["Atom bombasi", "Атомная бомба"], ["Ballistik raketalar", "Баллистические ракеты"], ["Reaktiv samolyotlar", "Реактивные самолёты"], ["Tanklar", "Танки"]], 3]
+      ]
+    }
+  ]
+}
