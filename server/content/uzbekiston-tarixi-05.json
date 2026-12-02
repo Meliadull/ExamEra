@@ -1,0 +1,83 @@
+{
+  "key": "uzbekiston-tarixi",
+  "from": 21,
+  "name": ["O'zbekiston tarixi", "История Узбекистана"],
+  "aliases": ["история узбекистана", "uzbekistan tarixi"],
+  "topics": [
+    {
+      "t": ["Ikkinchi jahon urushi yillarida O'zbekiston", "Узбекистан в годы Второй мировой войны"],
+      "q": [
+        ["Ikkinchi jahon urushi qachon boshlangan?", "Когда началась Вторая мировая война?", [["1939-yil 1-sentabrda", "1 сентября 1939 г."], ["1941-yil 22-iyunda", "22 июня 1941 г."], ["1914-yilda", "В 1914 г."], ["1945-yilda", "В 1945 г."]], 0],
+        ["Germaniya SSSRga qachon hujum qilgan?", "Когда Германия напала на СССР?", [["1939-yil 1-sentabrda", "1 сентября 1939 г."], ["1941-yil 22-iyunda", "22 июня 1941 г."], ["1942-yilda", "В 1942 г."], ["1945-yil 9-mayda", "9 мая 1945 г."]], 1],
+        ["Urush yillarida 14 nafar yetim bolani asrab olgan toshkentlik oila qaysi?", "Какая ташкентская семья в годы войны усыновила 14 детей-сирот?", [["Oxunboboyevlar", "Ахунбабаевы"], ["Rashidovlar", "Рашидовы"], ["Shomahmudovlar", "Шамахмудовы"], ["Yusupovlar", "Юсуповы"]], 2],
+        ["Ikkinchi jahon urushi butunlay qachon tugagan?", "Когда полностью закончилась Вторая мировая война?", [["1945-yil 9-mayda", "9 мая 1945 г."], ["1944-yilda", "В 1944 г."], ["1941-yilda", "В 1941 г."], ["1945-yil 2-sentabrda", "2 сентября 1945 г."]], 3],
+        ["Urush yillarida qurilgan Farhod GESi qaysi daryoda joylashgan?", "На какой реке построена в годы войны Фархадская ГЭС?", [["Sirdaryo", "Сырдарья"], ["Amudaryo", "Амударья"], ["Chirchiq", "Чирчик"], ["Zarafshon", "Зеравшан"]], 0],
+        ["Urush yillarida O'zbekiston metallurgiya zavodi qaysi shaharda qurilgan?", "В каком городе в годы войны построен Узбекский металлургический завод?", [["Olmaliq", "Алмалык"], ["Bekobod", "Бекабад"], ["Navoiy", "Навои"], ["Chirchiq", "Чирчик"]], 1],
+        ["Urush yillarida O'zbekiston frontga asosan nimalar yetkazib bergan?", "Что в основном поставлял Узбекистан фронту в годы войны?", [["Faqat neft", "Только нефть"], ["Harbiy kemalar", "Военные корабли"], ["Oziq-ovqat, paxta, qurol-yarog' va kiyim-kechak", "Продовольствие, хлопок, вооружение и обмундирование"], ["Faqat ko'mir", "Только уголь"]], 2],
+        ["9-may O'zbekistonda qanday kun sifatida nishonlanadi?", "Как отмечается 9 мая в Узбекистане?", [["Mustaqillik kuni", "День независимости"], ["Konstitutsiya kuni", "День Конституции"], ["Navro'z bayrami", "Праздник Навруз"], ["Xotira va qadrlash kuni", "День памяти и почестей"]], 3],
+        ["Urush yillarida O'zbekistonga taxminan qancha aholi evakuatsiya qilingan?", "Примерно сколько человек было эвакуировано в Узбекистан в годы войны?", [["1 milliondan ortiq", "Более 1 миллиона"], ["10 ming", "10 тысяч"], ["50 ming", "50 тысяч"], ["100 mingga yaqin", "Около 100 тысяч"]], 0],
+        ["Toshkentdagi «Motamsaro ona» haykali qayerda joylashgan?", "Где в Ташкенте находится монумент «Скорбящая мать»?", [["Amir Temur xiyobonida", "В сквере Амира Темура"], ["Mustaqillik maydonida", "На площади Независимости"], ["Chorsu bozorida", "На базаре Чорсу"], ["Registon maydonida", "На площади Регистан"]], 1]
+      ]
+    },
+    {
+      "t": ["O'zbekiston 1945–1991-yillarda", "Узбекистан в 1945–1991 годах"],
+      "q": [
+        ["Toshkent zilzilasi qachon sodir bo'lgan?", "Когда произошло Ташкентское землетрясение?", [["1956-yilda", "В 1956 г."], ["1991-yilda", "В 1991 г."], ["1966-yilda", "В 1966 г."], ["1976-yilda", "В 1976 г."]], 2],
+        ["1959–1983-yillarda O'zbekiston Kompartiyasi MQ birinchi kotibi kim bo'lgan?", "Кто был первым секретарём ЦК Компартии Узбекистана в 1959–1983 гг.?", [["Usmon Yusupov", "Усман Юсупов"], ["Akmal Ikromov", "Акмаль Икрамов"], ["Islom Karimov", "Ислам Каримов"], ["Sharof Rashidov", "Шараф Рашидов"]], 3],
+        ["1980-yillarda O'zbekistonga qarshi uyushtirilgan qatag'on kampaniyasi qanday atalgan?", "Как называлась репрессивная кампания против Узбекистана в 1980-е годы?", [["«Paxta ishi»", "«Хлопковое дело»"], ["«Hujum»", "«Худжум»"], ["«Kollektivlashtirish»", "«Коллективизация»"], ["«Bosmachilik»", "«Басмачество»"]], 0],
+        ["Orol dengizi fojiasining asosiy sababi nima?", "Какова главная причина трагедии Аральского моря?", [["Kuchli zilzila", "Сильное землетрясение"], ["Amudaryo va Sirdaryo suvining sug'orish uchun haddan tashqari olinishi", "Чрезмерный забор воды Амударьи и Сырдарьи на орошение"], ["Yog'ingarchilik ko'payishi", "Увеличение осадков"], ["Dengiz sathining ko'tarilishi", "Подъём уровня моря"]], 1],
+        ["Toshkent metropoliteni qachon ishga tushirilgan?", "Когда был открыт Ташкентский метрополитен?", [["1966-yilda", "В 1966 г."], ["1991-yilda", "В 1991 г."], ["1977-yilda", "В 1977 г."], ["1983-yilda", "В 1983 г."]], 2],
+        ["O'zbek tiliga davlat tili maqomini bergan Qonun qachon qabul qilingan?", "Когда был принят закон о придании узбекскому языку статуса государственного?", [["1991-yil 31-avgustda", "31 августа 1991 г."], ["1992-yil 8-dekabrda", "8 декабря 1992 г."], ["1995-yilda", "В 1995 г."], ["1989-yil 21-oktabrda", "21 октября 1989 г."]], 3],
+        ["SSSRda «qayta qurish» siyosatini boshlagan rahbar kim?", "Кто из руководителей СССР начал политику «перестройки»?", [["M. S. Gorbachyov", "М. С. Горбачёв"], ["L. I. Brejnev", "Л. И. Брежнев"], ["I. V. Stalin", "И. В. Сталин"], ["N. S. Xrushchyov", "Н. С. Хрущёв"]], 0],
+        ["Islom Karimov O'zbekiston SSR Prezidenti etib qachon saylangan?", "Когда Ислам Каримов был избран Президентом Узбекской ССР?", [["1991-yil 1-sentabrda", "1 сентября 1991 г."], ["1990-yil 24-martda", "24 марта 1990 г."], ["1989-yil iyunda", "В июне 1989 г."], ["1992-yilda", "В 1992 г."]], 1],
+        ["O'zbekiston SSRning Mustaqillik (suverenitet) deklaratsiyasi qachon qabul qilingan?", "Когда была принята Декларация о независимости (суверенитете) Узбекской ССР?", [["1991-yil 31-avgustda", "31 августа 1991 г."], ["1989-yilda", "В 1989 г."], ["1990-yil 20-iyunda", "20 июня 1990 г."], ["1992-yil 8-dekabrda", "8 декабря 1992 г."]], 2],
+        ["Navoiy kon-metallurgiya kombinati asosan nima ishlab chiqaradi?", "Что в основном производит Навоийский горно-металлургический комбинат?", [["Neft", "Нефть"], ["Paxta tolasi", "Хлопковое волокно"], ["Avtomobillar", "Автомобили"], ["Oltin va uran", "Золото и уран"]], 3]
+      ]
+    },
+    {
+      "t": ["Mustaqillikka erishish", "Обретение независимости"],
+      "q": [
+        ["O'zbekiston mustaqilligi qachon e'lon qilingan?", "Когда была провозглашена независимость Узбекистана?", [["1991-yil 31-avgustda", "31 августа 1991 г."], ["1991-yil 1-sentabrda", "1 сентября 1991 г."], ["1992-yil 8-dekabrda", "8 декабря 1992 г."], ["1990-yil 20-iyunda", "20 июня 1990 г."]], 0],
+        ["Mustaqillik kuni qaysi sanada nishonlanadi?", "Какого числа отмечается День независимости?", [["31-avgust", "31 августа"], ["1-sentabr", "1 сентября"], ["8-dekabr", "8 декабря"], ["21-mart", "21 марта"]], 1],
+        ["Mustaqillik bo'yicha referendum va birinchi Prezident saylovi qachon o'tkazilgan?", "Когда прошли референдум о независимости и первые президентские выборы?", [["1991-yil 31-avgustda", "31 августа 1991 г."], ["1992-yil 8-dekabrda", "8 декабря 1992 г."], ["1991-yil 29-dekabrda", "29 декабря 1991 г."], ["1990-yil 24-martda", "24 марта 1990 г."]], 2],
+        ["Mustaqil O'zbekistonning birinchi Prezidenti kim?", "Кто был первым Президентом независимого Узбекистана?", [["Shavkat Mirziyoyev", "Шавкат Мирзиёев"], ["Sharof Rashidov", "Шараф Рашидов"], ["Usmon Yusupov", "Усман Юсупов"], ["Islom Karimov", "Ислам Каримов"]], 3],
+        ["O'zbekiston BMTga qachon a'zo bo'lgan?", "Когда Узбекистан стал членом ООН?", [["1992-yil 2-martda", "2 марта 1992 г."], ["1991-yil 1-sentabrda", "1 сентября 1991 г."], ["1995-yilda", "В 1995 г."], ["2001-yilda", "В 2001 г."]], 0],
+        ["Mustaqil O'zbekistonning milliy valyutasi qanday ataladi?", "Как называется национальная валюта Узбекистана?", [["Rubl", "Рубль"], ["So'm", "Сум"], ["Tenge", "Тенге"], ["Manat", "Манат"]], 1],
+        ["So'm to'liq muomalaga qachon kiritilgan?", "Когда сум был полностью введён в обращение?", [["1991-yilda", "В 1991 г."], ["1992-yil 8-dekabrda", "8 декабря 1992 г."], ["1994-yil 1-iyulda", "1 июля 1994 г."], ["2000-yilda", "В 2000 г."]], 2],
+        ["Mustaqillikning dastlabki yillarida iqtisodiy islohotlar nechta tamoyilga asoslangan?", "На скольких принципах основывались экономические реформы первых лет независимости?", ["3", "10", "7", "5"], 3],
+        ["O'zbekiston Respublikasining Davlat bayrog'i qachon qabul qilingan?", "Когда был принят Государственный флаг Республики Узбекистан?", [["1991-yil 18-noyabrda", "18 ноября 1991 г."], ["1992-yil 2-iyulda", "2 июля 1992 г."], ["1992-yil 10-dekabrda", "10 декабря 1992 г."], ["1992-yil 8-dekabrda", "8 декабря 1992 г."]], 0],
+        ["1991-yil dekabrida O'zbekiston qaysi tashkilotga qo'shilgan?", "В какое объединение вошёл Узбекистан в декабре 1991 г.?", [["Yevropa Ittifoqi", "Европейский союз"], ["Mustaqil Davlatlar Hamdo'stligi (MDH)", "Содружество Независимых Государств (СНГ)"], ["NATO", "НАТО"], ["OPEK", "ОПЕК"]], 1]
+      ]
+    },
+    {
+      "t": ["Konstitutsiya va davlat ramzlari", "Конституция и государственные символы"],
+      "q": [
+        ["Mustaqil O'zbekistonning birinchi Konstitutsiyasi qachon qabul qilingan?", "Когда была принята первая Конституция независимого Узбекистана?", [["1991-yil 31-avgustda", "31 августа 1991 г."], ["1990-yil 20-iyunda", "20 июня 1990 г."], ["1992-yil 8-dekabrda", "8 декабря 1992 г."], ["2023-yil 30-aprelda", "30 апреля 2023 г."]], 2],
+        ["Yangi tahrirdagi Konstitutsiya qachon referendumda qabul qilingan?", "Когда Конституция в новой редакции была принята на референдуме?", [["1992-yil 8-dekabrda", "8 декабря 1992 г."], ["1991-yil 29-dekabrda", "29 декабря 1991 г."], ["2017-yilda", "В 2017 г."], ["2023-yil 30-aprelda", "30 апреля 2023 г."]], 3],
+        ["O'zbekiston Respublikasining Davlat gerbi qachon qabul qilingan?", "Когда был принят Государственный герб Республики Узбекистан?", [["1992-yil 2-iyulda", "2 июля 1992 г."], ["1991-yil 18-noyabrda", "18 ноября 1991 г."], ["1992-yil 10-dekabrda", "10 декабря 1992 г."], ["1992-yil 8-dekabrda", "8 декабря 1992 г."]], 0],
+        ["O'zbekiston Respublikasining Davlat madhiyasi qachon tasdiqlangan?", "Когда был утверждён Государственный гимн Республики Узбекистан?", [["1992-yil 2-iyulda", "2 июля 1992 г."], ["1992-yil 10-dekabrda", "10 декабря 1992 г."], ["1991-yil 18-noyabrda", "18 ноября 1991 г."], ["1994-yil 1-iyulda", "1 июля 1994 г."]], 1],
+        ["Davlat madhiyasi so'zlarining muallifi kim?", "Кто автор слов Государственного гимна?", [["Erkin Vohidov", "Эркин Вахидов"], ["Mutal Burhonov", "Мутал Бурханов"], ["Abdulla Oripov", "Абдулла Арипов"], ["G'afur G'ulom", "Гафур Гулям"]], 2],
+        ["Davlat madhiyasi musiqasining muallifi kim?", "Кто автор музыки Государственного гимна?", [["Abdulla Oripov", "Абдулла Арипов"], ["Erkin Vohidov", "Эркин Вахидов"], ["Yunus Rajabiy", "Юнус Раджаби"], ["Mutal Burhonov", "Мутал Бурханов"]], 3],
+        ["Davlat bayrog'ida nechta yulduz tasvirlangan?", "Сколько звёзд изображено на Государственном флаге?", ["12", "10", "14", "7"], 0],
+        ["Davlat gerbida qanday afsonaviy qush tasvirlangan?", "Какая мифическая птица изображена на Государственном гербе?", [["Burgut", "Орёл"], ["Humo", "Хумо"], ["Qaldirg'och", "Ласточка"], ["Laylak", "Аист"]], 1],
+        ["Davlat bayrog'idagi moviy rang nimani anglatadi?", "Что символизирует голубой цвет Государственного флага?", [["Paxtani", "Хлопок"], ["Tinchlikni", "Мир"], ["Mangu osmon va obihayotni", "Вечное небо и живительную воду"], ["Hayot kuchini", "Жизненную силу"]], 2],
+        ["Konstitutsiyaga ko'ra davlat hokimiyati qaysi tamoyil asosida tashkil etiladi?", "На каком принципе, согласно Конституции, строится государственная власть?", [["Mutlaq monarxiya", "Абсолютной монархии"], ["Bir partiyaviylik", "Однопартийности"], ["Hokimiyatning bir qo'lda to'planishi", "Сосредоточения власти в одних руках"], ["Hokimiyatlar bo'linishi", "Разделения властей"]], 3]
+      ]
+    },
+    {
+      "t": ["Mustaqil O'zbekiston: islohotlar va taraqqiyot", "Независимый Узбекистан: реформы и развитие"],
+      "q": [
+        ["O'zbekiston Respublikasining ikkinchi Prezidenti kim?", "Кто является вторым Президентом Республики Узбекистан?", [["Shavkat Mirziyoyev", "Шавкат Мирзиёев"], ["Islom Karimov", "Ислам Каримов"], ["Abdulla Aripov", "Абдулла Арипов"], ["Nigmatilla Yo'ldoshev", "Нигматилла Юлдашев"]], 0],
+        ["2017–2021-yillarga mo'ljallangan Harakatlar strategiyasi nechta ustuvor yo'nalishdan iborat?", "Из скольких приоритетных направлений состояла Стратегия действий на 2017–2021 годы?", ["3", "5", "7", "10"], 1],
+        ["2022–2026-yillarga mo'ljallangan strategiya qanday nomlanadi?", "Как называется стратегия на 2022–2026 годы?", [["Harakatlar strategiyasi", "Стратегия действий"], ["Kadrlar tayyorlash milliy dasturi", "Национальная программа по подготовке кадров"], ["Yangi O'zbekistonning taraqqiyot strategiyasi", "Стратегия развития Нового Узбекистана"], ["«Obod qishloq» dasturi", "Программа «Обод кишлок»"]], 2],
+        ["Oliy Majlis qanday tuzilgan?", "Какова структура Олий Мажлиса?", [["Bir palatali", "Однопалатный"], ["Uch palatali", "Трёхпалатный"], ["Faqat Senatdan iborat", "Состоит только из Сената"], ["Ikki palatali (Qonunchilik palatasi va Senat)", "Двухпалатный (Законодательная палата и Сенат)"]], 3],
+        ["O'zbekistonda valyuta bozori qachon erkinlashtirilgan?", "Когда в Узбекистане был либерализован валютный рынок?", [["2017-yil sentabrda", "В сентябре 2017 г."], ["1994-yilda", "В 1994 г."], ["2010-yilda", "В 2010 г."], ["2023-yilda", "В 2023 г."]], 0],
+        ["Yangi tahrirdagi Konstitutsiyaga ko'ra Prezidentning vakolat muddati necha yil?", "Каков срок полномочий Президента по Конституции в новой редакции?", [["5 yil", "5 лет"], ["7 yil", "7 лет"], ["4 yil", "4 года"], ["10 yil", "10 лет"]], 1],
+        ["O'zbekistonda nechta viloyat bor?", "Сколько областей в Узбекистане?", ["10", "14", "12", "13"], 2],
+        ["O'zbekiston tarkibidagi suveren respublika qaysi?", "Какая суверенная республика входит в состав Узбекистана?", [["Xorazm", "Хорезм"], ["Farg'ona", "Фергана"], ["Buxoro", "Бухара"], ["Qoraqalpog'iston", "Каракалпакстан"]], 3],
+        ["1997-yilda qabul qilingan ta'lim sohasidagi muhim dastur qaysi?", "Какая важная программа в сфере образования была принята в 1997 г.?", [["Kadrlar tayyorlash milliy dasturi", "Национальная программа по подготовке кадров"], ["Harakatlar strategiyasi", "Стратегия действий"], ["«Obod mahalla» dasturi", "Программа «Обод махалла»"], ["Yangi iqtisodiy siyosat", "Новая экономическая политика"]], 0],
+        ["O'zbekiston nechta davlat bilan chegaradosh?", "Со сколькими государствами граничит Узбекистан?", ["4", "5", "6", "3"], 1]
+      ]
+    }
+  ]
+}
