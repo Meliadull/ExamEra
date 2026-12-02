@@ -1,0 +1,83 @@
+{
+  "key": "jahon-tarixi",
+  "from": 1,
+  "name": ["Jahon tarixi", "Всемирная история"],
+  "aliases": ["всемирная история", "world history"],
+  "topics": [
+    {
+      "t": ["Qadimgi Misr", "Древний Египет"],
+      "q": [
+        ["Qadimgi Misr qaysi daryo bo'yida vujudga kelgan?", "На берегах какой реки возник Древний Египет?", [["Nil", "Нил"], ["Frot", "Евфрат"], ["Hind", "Инд"], ["Yanszi", "Янцзы"]], 0],
+        ["Qadimgi Misr hukmdorlari qanday atalgan?", "Как назывались правители Древнего Египта?", [["Imperator", "Император"], ["Fir'avn", "Фараон"], ["Xoqon", "Каган"], ["Konsul", "Консул"]], 1],
+        ["Misrdagi eng katta piramida qaysi fir'avnga tegishli?", "Какому фараону принадлежит самая большая пирамида Египта?", [["Tutanxamon", "Тутанхамону"], ["Ramses II", "Рамсесу II"], ["Xeops (Xufu)", "Хеопсу (Хуфу)"], ["Kleopatra", "Клеопатре"]], 2],
+        ["Qadimgi misrliklar qanday yozuvdan foydalangan?", "Какую письменность использовали древние египтяне?", [["Mixxat", "Клинопись"], ["Lotin yozuvi", "Латиница"], ["Run yozuvi", "Руны"], ["Iyerogliflar", "Иероглифы"]], 3],
+        ["Misr iyerogliflarini birinchi bo'lib kim o'qigan?", "Кто первым расшифровал египетские иероглифы?", [["Jan-Fransua Shampolon", "Жан-Франсуа Шампольон"], ["Isaak Nyuton", "Исаак Ньютон"], ["Gerodot", "Геродот"], ["Xristofor Kolumb", "Христофор Колумб"]], 0],
+        ["Misrliklar yozish uchun asosan nimadan foydalangan?", "На чём в основном писали египтяне?", [["Pergament", "Пергамент"], ["Papirus", "Папирус"], ["Metall plastinkalar", "Металлические пластины"], ["Loy taxtachalar", "Глиняные таблички"]], 1],
+        ["Qadimgi Misrda quyosh xudosi qanday atalgan?", "Как звали бога солнца в Древнем Египте?", [["Osiris", "Осирис"], ["Anubis", "Анубис"], ["Ra", "Ра"], ["Zevs", "Зевс"]], 2],
+        ["Mil. avv. 30-yilda Misr qaysi davlatning provinsiyasiga aylangan?", "Провинцией какого государства стал Египет в 30 г. до н. э.?", [["Fors", "Персии"], ["Makedoniya", "Македонии"], ["Arab xalifaligi", "Арабского халифата"], ["Rim", "Рима"]], 3],
+        ["1922-yilda Tutanxamon maqbarasini kim topgan?", "Кто открыл гробницу Тутанхамона в 1922 г.?", [["Govard Karter", "Говард Картер"], ["Genrix Shliman", "Генрих Шлиман"], ["Shampolon", "Шампольон"], ["Artur Evans", "Артур Эванс"]], 0],
+        ["Mashhur piramidalar qaysi shahar yaqinida joylashgan?", "Возле какого города находятся знаменитые пирамиды?", [["Iskandariya", "Александрия"], ["Giza", "Гиза"], ["Bag'dod", "Багдад"], ["Afina", "Афины"]], 1]
+      ]
+    },
+    {
+      "t": ["Mesopotamiya va Old Osiyo", "Месопотамия и Передняя Азия"],
+      "q": [
+        ["Mesopotamiya qaysi daryolar oralig'ida joylashgan?", "Между какими реками расположена Месопотамия?", [["Nil va Kongo", "Нил и Конго"], ["Hind va Gang", "Инд и Ганг"], ["Dajla va Frot", "Тигр и Евфрат"], ["Amudaryo va Sirdaryo", "Амударья и Сырдарья"]], 2],
+        ["Mixxat yozuvini qaysi xalq yaratgan?", "Какой народ создал клинопись?", [["Misrliklar", "Египтяне"], ["Finikiyaliklar", "Финикийцы"], ["Yunonlar", "Греки"], ["Shumerlar", "Шумеры"]], 3],
+        ["Mashhur qonunlar to'plamini yaratgan Bobil podshosi kim?", "Какой вавилонский царь создал знаменитый свод законов?", [["Xammurapi", "Хаммурапи"], ["Navuxodonosor II", "Навуходоносор II"], ["Sargon", "Саргон"], ["Kir II", "Кир II"]], 0],
+        ["«Gilgamish haqida doston» qaysi xalqqa mansub?", "Какому народу принадлежит «Сказание о Гильгамеше»?", [["Misrliklarga", "Египтянам"], ["Shumerlarga", "Шумерам"], ["Rimliklarga", "Римлянам"], ["Xitoyliklarga", "Китайцам"]], 1],
+        ["Bobilning «osma bog'lari» qaysi podsho davri bilan bog'liq?", "С каким царём связывают «висячие сады» Вавилона?", [["Xammurapi", "Хаммурапи"], ["Sargon", "Саргон"], ["Navuxodonosor II", "Навуходоносор II"], ["Ashshurbanipal", "Ашшурбанапал"]], 2],
+        ["Ossuriya davlatining poytaxti qaysi shahar bo'lgan?", "Какой город был столицей Ассирии?", [["Bobil", "Вавилон"], ["Ur", "Ур"], ["Memfis", "Мемфис"], ["Nineviya", "Ниневия"]], 3],
+        ["Ashshurbanipalning mashhur kutubxonasi qayerda joylashgan?", "Где находилась знаменитая библиотека Ашшурбанапала?", [["Nineviyada", "В Ниневии"], ["Bobilda", "В Вавилоне"], ["Iskandariyada", "В Александрии"], ["Afinada", "В Афинах"]], 0],
+        ["Mil. avv. 539-yilda Bobilni kim bosib olgan?", "Кто захватил Вавилон в 539 г. до н. э.?", [["Iskandar Makedonskiy", "Александр Македонский"], ["Fors podshosi Kir II", "Персидский царь Кир II"], ["Xammurapi", "Хаммурапи"], ["Rimliklar", "Римляне"]], 1],
+        ["Dastlabki alifbo yozuvini qaysi xalq yaratgan?", "Какой народ создал первое алфавитное письмо?", [["Shumerlar", "Шумеры"], ["Misrliklar", "Египтяне"], ["Finikiyaliklar", "Финикийцы"], ["Rimliklar", "Римляне"]], 2],
+        ["Shumerlar meros qilib qoldirgan, soatni 60 daqiqaga bo'lishga asos bo'lgan sanoq tizimi qaysi?", "Какая система счёта шумеров легла в основу деления часа на 60 минут?", [["O'nlik", "Десятичная"], ["Ikkilik", "Двоичная"], ["O'n ikkilik", "Двенадцатеричная"], ["Oltmishlik", "Шестидесятеричная"]], 3]
+      ]
+    },
+    {
+      "t": ["Qadimgi Hindiston va Xitoy", "Древняя Индия и Китай"],
+      "q": [
+        ["Qadimgi Hindistondagi ijtimoiy tabaqalar qanday atalgan?", "Как назывались общественные сословия в Древней Индии?", [["Varnalar (kastalar)", "Варны (касты)"], ["Gildiyalar", "Гильдии"], ["Patritsiylar", "Патриции"], ["Samuraylar", "Самураи"]], 0],
+        ["Buddaviylikning asoschisi kim?", "Кто основал буддизм?", [["Konfutsiy", "Конфуций"], ["Siddxartha Gautama (Budda)", "Сиддхартха Гаутама (Будда)"], ["Lao-szi", "Лао-цзы"], ["Zardusht", "Заратустра"]], 1],
+        ["Konfutsiy qaysi mamlakatda yashagan?", "В какой стране жил Конфуций?", [["Hindistonda", "В Индии"], ["Misrda", "В Египте"], ["Xitoyda", "В Китае"], ["Yaponiyada", "В Японии"]], 2],
+        ["Xitoyni birlashtirgan birinchi imperator kim?", "Кто был первым императором, объединившим Китай?", [["Lyu Ban", "Лю Бан"], ["U-di", "У-ди"], ["Xubilay", "Хубилай"], ["Sin Shixuandi", "Цинь Шихуанди"]], 3],
+        ["Buyuk Xitoy devori asosan nima maqsadda qurilgan?", "С какой целью в основном строилась Великая Китайская стена?", [["Ko'chmanchilar hujumidan himoyalanish uchun", "Для защиты от набегов кочевников"], ["Suv toshqinidan saqlanish uchun", "Для защиты от наводнений"], ["Savdo yo'li sifatida", "Как торговый путь"], ["Diniy marosimlar uchun", "Для религиозных обрядов"]], 0],
+        ["Qog'oz qaysi mamlakatda ixtiro qilingan?", "В какой стране была изобретена бумага?", [["Hindistonda", "В Индии"], ["Xitoyda", "В Китае"], ["Misrda", "В Египте"], ["Yunonistonda", "В Греции"]], 1],
+        ["Sanskrit tilidagi qadimgi hind dostoni qaysi?", "Какой древнеиндийский эпос написан на санскрите?", [["«Iliada»", "«Илиада»"], ["«Gilgamish»", "«Гильгамеш»"], ["«Mahabharata»", "«Махабхарата»"], ["«Shohnoma»", "«Шахнаме»"]], 2],
+        ["Mauriya sulolasining buddaviylikni qo'llab-quvvatlagan mashhur hukmdori kim?", "Какой знаменитый правитель династии Маурьев покровительствовал буддизму?", [["Kanishka", "Канишка"], ["Bobur", "Бабур"], ["Akbar", "Акбар"], ["Ashoka", "Ашока"]], 3],
+        ["Xan sulolasi qaysi mamlakatda hukmronlik qilgan?", "В какой стране правила династия Хань?", [["Xitoyda", "В Китае"], ["Hindistonda", "В Индии"], ["Forsda", "В Персии"], ["Misrda", "В Египте"]], 0],
+        ["Kompas qaysi mamlakatda ixtiro qilingan?", "В какой стране был изобретён компас?", [["Yunonistonda", "В Греции"], ["Xitoyda", "В Китае"], ["Rimda", "В Риме"], ["Hindistonda", "В Индии"]], 1]
+      ]
+    },
+    {
+      "t": ["Qadimgi Yunoniston", "Древняя Греция"],
+      "q": [
+        ["Birinchi Olimpiya o'yinlari qachon o'tkazilgan?", "Когда прошли первые Олимпийские игры?", [["Mil. avv. 1200-yilda", "В 1200 г. до н. э."], ["Milodiy 393-yilda", "В 393 г. н. э."], ["Mil. avv. 776-yilda", "В 776 г. до н. э."], ["Mil. avv. 490-yilda", "В 490 г. до н. э."]], 2],
+        ["Demokratiya vatani hisoblangan yunon polisi qaysi?", "Какой греческий полис считается родиной демократии?", [["Sparta", "Спарта"], ["Korinf", "Коринф"], ["Fiva", "Фивы"], ["Afina", "Афины"]], 3],
+        ["«Iliada» va «Odisseya» dostonlarining muallifi kim?", "Кто автор поэм «Илиада» и «Одиссея»?", [["Gomer", "Гомер"], ["Gerodot", "Геродот"], ["Sofokl", "Софокл"], ["Platon", "Платон"]], 0],
+        ["«Tarix otasi» deb ataladigan yunon olimi kim?", "Какого греческого учёного называют «отцом истории»?", [["Gomer", "Гомер"], ["Gerodot", "Геродот"], ["Fukidid", "Фукидид"], ["Arastu", "Аристотель"]], 1],
+        ["Mil. avv. 490-yilgi Marafon jangi kimlar o'rtasida bo'lgan?", "Между кем произошла Марафонская битва 490 г. до н. э.?", [["Afina va Sparta", "Афинами и Спартой"], ["Rim va Karfagen", "Римом и Карфагеном"], ["Yunonlar va forslar", "Греками и персами"], ["Makedoniya va Rim", "Македонией и Римом"]], 2],
+        ["Peloponnes urushi kimlar o'rtasida bo'lgan?", "Между кем шла Пелопоннесская война?", [["Yunonlar va forslar", "Греками и персами"], ["Rim va Karfagen", "Римом и Карфагеном"], ["Makedoniya va Fors", "Македонией и Персией"], ["Afina va Sparta", "Афинами и Спартой"]], 3],
+        ["Afina demokratiyasining gullagan davridagi mashhur rahbar kim?", "Кто был знаменитым руководителем Афин в период расцвета демократии?", [["Perikl", "Перикл"], ["Leonid", "Леонид"], ["Filipp II", "Филипп II"], ["Yuliy Sezar", "Юлий Цезарь"]], 0],
+        ["Fermopil jangida 300 spartalikka kim qo'mondonlik qilgan?", "Кто командовал 300 спартанцами в битве при Фермопилах?", [["Perikl", "Перикл"], ["Podsho Leonid", "Царь Леонид"], ["Kserks", "Ксеркс"], ["Solon", "Солон"]], 1],
+        ["Qadimgi yunonlarning bosh xudosi kim?", "Кто был верховным богом древних греков?", [["Ra", "Ра"], ["Yupiter", "Юпитер"], ["Zevs", "Зевс"], ["Odin", "Один"]], 2],
+        ["Platonning ustozi kim bo'lgan?", "Кто был учителем Платона?", [["Arastu", "Аристотель"], ["Pifagor", "Пифагор"], ["Gerodot", "Геродот"], ["Sokrat", "Сократ"]], 3]
+      ]
+    },
+    {
+      "t": ["Qadimgi Rim", "Древний Рим"],
+      "q": [
+        ["Rivoyatga ko'ra Rimga qachon asos solingan?", "Когда, согласно преданию, был основан Рим?", [["Mil. avv. 753-yilda", "В 753 г. до н. э."], ["Mil. avv. 776-yilda", "В 776 г. до н. э."], ["Milodiy 476-yilda", "В 476 г. н. э."], ["Mil. avv. 44-yilda", "В 44 г. до н. э."]], 0],
+        ["Rim respublikasida eng oliy mansabdorlar qanday atalgan?", "Как назывались высшие должностные лица Римской республики?", [["Fir'avnlar", "Фараоны"], ["Konsullar", "Консулы"], ["Arxontlar", "Архонты"], ["Xoqonlar", "Каганы"]], 1],
+        ["Rim bilan Karfagen o'rtasidagi urushlar qanday atalgan?", "Как назывались войны между Римом и Карфагеном?", [["Peloponnes urushlari", "Пелопоннесские войны"], ["Salib yurishlari", "Крестовые походы"], ["Puni urushlari", "Пунические войны"], ["Yuz yillik urush", "Столетняя война"]], 2],
+        ["Alp tog'lari orqali Italiyaga yurish qilgan karfagenlik sarkarda kim?", "Какой карфагенский полководец совершил поход в Италию через Альпы?", [["Yuliy Sezar", "Юлий Цезарь"], ["Spartak", "Спартак"], ["Pompey", "Помпей"], ["Gannibal", "Ганнибал"]], 3],
+        ["Mil. avv. 74–71-yillardagi qullar qo'zg'oloni rahbari kim?", "Кто возглавил восстание рабов в 74–71 гг. до н. э.?", [["Spartak", "Спартак"], ["Gannibal", "Ганнибал"], ["Brut", "Брут"], ["Neron", "Нерон"]], 0],
+        ["Rimning birinchi imperatori kim?", "Кто был первым римским императором?", [["Yuliy Sezar", "Юлий Цезарь"], ["Oktavian Avgust", "Октавиан Август"], ["Neron", "Нерон"], ["Konstantin", "Константин"]], 1],
+        ["Yuliy Sezar qachon o'ldirilgan?", "Когда был убит Юлий Цезарь?", [["Mil. avv. 753-yilda", "В 753 г. до н. э."], ["Milodiy 476-yilda", "В 476 г. н. э."], ["Mil. avv. 44-yilda", "В 44 г. до н. э."], ["Milodiy 395-yilda", "В 395 г. н. э."]], 2],
+        ["Rim imperiyasi qachon G'arbiy va Sharqiy qismlarga bo'lingan?", "Когда Римская империя разделилась на Западную и Восточную?", [["476-yilda", "В 476 г."], ["Mil. avv. 753-yilda", "В 753 г. до н. э."], ["1453-yilda", "В 1453 г."], ["395-yilda", "В 395 г."]], 3],
+        ["G'arbiy Rim imperiyasi qachon qulagan?", "Когда пала Западная Римская империя?", [["476-yilda", "В 476 г."], ["395-yilda", "В 395 г."], ["1453-yilda", "В 1453 г."], ["1066-yilda", "В 1066 г."]], 0],
+        ["313-yilda xristianlikka erkinlik bergan Rim imperatori kim?", "Какой римский император в 313 г. даровал свободу христианству?", [["Neron", "Нерон"], ["Konstantin", "Константин"], ["Avgust", "Август"], ["Tiberiy", "Тиберий"]], 1]
+      ]
+    }
+  ]
+}
