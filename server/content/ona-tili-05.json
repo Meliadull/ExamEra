@@ -1,0 +1,83 @@
+{
+  "key": "ona-tili",
+  "from": 21,
+  "name": ["Ona tili va adabiyot", "Родной язык и литература"],
+  "aliases": ["ona tili", "o'zbek tili", "adabiyot", "узбекский язык", "родной язык", "литература"],
+  "topics": [
+    {
+      "t": ["Abdulla Qodiriy", "Абдулла Кадыри"],
+      "q": [
+        ["Birinchi o'zbek romani qaysi?", "Какой роман считается первым узбекским романом?", [["«O'tkan kunlar»", "«Минувшие дни»"], ["«Kecha va kunduz»", "«Ночь и день»"], ["«Sarob»", "«Мираж»"], ["«Navoiy»", "«Навои»"]], 0],
+        ["«O'tkan kunlar» romanining bosh qahramoni (qiz) kim?", "Как зовут главную героиню романа «Минувшие дни»?", [["Barchin", "Барчин"], ["Kumush", "Кумуш"], ["Ra'no", "Раъно"], ["Layli", "Лейли"]], 1],
+        ["«O'tkan kunlar» romanining bosh qahramoni (yigit) kim?", "Как зовут главного героя романа «Минувшие дни»?", [["Anvar", "Анвар"], ["Yo'lchi", "Йулчи"], ["Otabek", "Отабек"], ["Alpomish", "Алпамыш"]], 2],
+        ["Abdulla Qodiriyning ikkinchi romani qaysi?", "Какой второй роман Абдуллы Кадыри?", [["«Sarob»", "«Мираж»"], ["«Qutlug' qon»", "«Священная кровь»"], ["«Ufq»", "«Горизонт»"], ["«Mehrobdan chayon»", "«Скорпион из алтаря»"]], 3],
+        ["Abdulla Qodiriy qaysi taxallus bilan ham ijod qilgan?", "Под каким псевдонимом также писал Абдулла Кадыри?", [["Julqunboy", "Джулкунбай"], ["Foniy", "Фани"], ["Cho'lpon", "Чулпан"], ["Hamza", "Хамза"]], 0],
+        ["«Mehrobdan chayon» romanining bosh qahramonlari kimlar?", "Кто главные герои романа «Скорпион из алтаря»?", [["Otabek va Kumush", "Отабек и Кумуш"], ["Anvar va Ra'no", "Анвар и Раъно"], ["Farhod va Shirin", "Фархад и Ширин"], ["Alpomish va Barchin", "Алпамыш и Барчин"]], 1],
+        ["Abdulla Qodiriyning hayot yillari qaysi?", "Каковы годы жизни Абдуллы Кадыри?", ["1441–1501", "1483–1530", "1894–1938", "1917–1990"], 2],
+        ["«O'tkan kunlar» romanidagi voqealar qaysi davrga oid?", "К какому времени относятся события романа «Минувшие дни»?", [["XV asr Hirot", "Герат XV века"], ["Amir Temur davri", "Эпоха Амира Темура"], ["XX asr oxiri", "Конец XX века"], ["XIX asr o'rtalari, Qo'qon xonligi davri", "Середина XIX века, эпоха Кокандского ханства"]], 3],
+        ["«O'tkan kunlar» da Otabekning ikkinchi xotini kim?", "Кто вторая жена Отабека в «Минувших днях»?", [["Zaynab", "Зайнаб"], ["Kumush", "Кумуш"], ["Ra'no", "Раъно"], ["Gulshan", "Гульшан"]], 0],
+        ["«Obid ketmon» qissasining muallifi kim?", "Кто автор повести «Обид-кетмень»?", [["Cho'lpon", "Чулпан"], ["Abdulla Qodiriy", "Абдулла Кадыри"], ["Oybek", "Айбек"], ["Fitrat", "Фитрат"]], 1]
+      ]
+    },
+    {
+      "t": ["XX asr o'zbek she'riyati", "Узбекская поэзия XX века"],
+      "q": [
+        ["«Sen yetim emassan» she'rining muallifi kim?", "Кто автор стихотворения «Ты не сирота»?", [["G'afur G'ulom", "Гафур Гулям"], ["Hamid Olimjon", "Хамид Алимджан"], ["Erkin Vohidov", "Эркин Вахидов"], ["Abdulla Oripov", "Абдулла Арипов"]], 0],
+        ["«O'zbegim» qasidasining muallifi kim?", "Кто автор касыды «Узбегим»?", [["Abdulla Oripov", "Абдулла Арипов"], ["Erkin Vohidov", "Эркин Вахидов"], ["Zulfiya", "Зульфия"], ["G'afur G'ulom", "Гафур Гулям"]], 1],
+        ["O'zbekiston Respublikasi Davlat madhiyasi so'zlarining muallifi kim?", "Кто автор слов Государственного гимна Республики Узбекистан?", [["Erkin Vohidov", "Эркин Вахидов"], ["Hamid Olimjon", "Хамид Алимджан"], ["Abdulla Oripov", "Абдулла Арипов"], ["G'afur G'ulom", "Гафур Гулям"]], 2],
+        ["«Oygul bilan Baxtiyor» dostonining muallifi kim?", "Кто автор поэмы «Ойгуль и Бахтиёр»?", [["G'afur G'ulom", "Гафур Гулям"], ["Erkin Vohidov", "Эркин Вахидов"], ["Abdulla Oripov", "Абдулла Арипов"], ["Hamid Olimjon", "Хамид Алимджан"]], 3],
+        ["«Bahor keldi seni so'roqlab» she'rining muallifi bo'lgan shoira kim?", "Какая поэтесса — автор стихотворения «Весна пришла, спрашивая о тебе»?", [["Zulfiya", "Зульфия"], ["Nodira", "Надира"], ["Uvaysiy", "Увайси"], ["Gulbadanbegim", "Гульбадан-бегим"]], 0],
+        ["«Ruhlar isyoni» dostonining muallifi kim?", "Кто автор поэмы «Бунт душ»?", [["Abdulla Oripov", "Абдулла Арипов"], ["Erkin Vohidov", "Эркин Вахидов"], ["Hamid Olimjon", "Хамид Алимджан"], ["Oybek", "Айбек"]], 1],
+        ["Hamid Olimjonning rafiqasi bo'lgan shoira kim?", "Какая поэтесса была женой Хамида Алимджана?", [["Nodira", "Надира"], ["Uvaysiy", "Увайси"], ["Zulfiya", "Зульфия"], ["Zebunniso", "Зебунниса"]], 2],
+        ["Abdulla Oripov qaysi yuksak unvon sohibi bo'lgan?", "Какого высокого звания был удостоен Абдулла Арипов?", [["Nobel mukofoti laureati", "Лауреат Нобелевской премии"], ["Olimpiya chempioni", "Олимпийский чемпион"], ["Akademik-fizik", "Академик-физик"], ["O'zbekiston Qahramoni", "Герой Узбекистана"]], 3],
+        ["Barmoq vazni nimaga asoslanadi?", "На чём основан силлабический размер (бармоқ)?", [["Misralardagi bo'g'inlar sonining tengligiga", "На равенстве числа слогов в строках"], ["Cho'ziq va qisqa hijolar almashinuviga", "На чередовании долгих и кратких слогов"], ["Faqat qofiyaga", "Только на рифме"], ["Urg'uli bo'g'inlarga", "На ударных слогах"]], 0],
+        ["Hamid Olimjonning «Semurg', yoki Parizod va Bunyod» asari qanday janrda?", "В каком жанре написано произведение Хамида Алимджана «Семург, или Паризод и Бунёд»?", [["Roman", "Роман"], ["Doston-ertak", "Поэма-сказка"], ["Hikoya", "Рассказ"], ["Komediya", "Комедия"]], 1]
+      ]
+    },
+    {
+      "t": ["XX asr o'zbek nasri", "Узбекская проза XX века"],
+      "q": [
+        ["«Navoiy» romanining muallifi kim?", "Кто автор романа «Навои»?", [["Oybek", "Айбек"], ["Abdulla Qahhor", "Абдулла Каххар"], ["Said Ahmad", "Саид Ахмад"], ["O'tkir Hoshimov", "Уткир Хашимов"]], 0],
+        ["«Sarob» romanining muallifi kim?", "Кто автор романа «Мираж»?", [["Oybek", "Айбек"], ["Abdulla Qahhor", "Абдулла Каххар"], ["Cho'lpon", "Чулпан"], ["Said Ahmad", "Саид Ахмад"]], 1],
+        ["«Shum bola» qissasining muallifi kim?", "Кто автор повести «Озорник»?", [["Abdulla Qahhor", "Абдулла Каххар"], ["Oybek", "Айбек"], ["G'afur G'ulom", "Гафур Гулям"], ["O'tkir Hoshimov", "Уткир Хашимов"]], 2],
+        ["«Dunyoning ishlari» asarining muallifi kim?", "Кто автор произведения «Дела мирские»?", [["Said Ahmad", "Саид Ахмад"], ["Oybek", "Айбек"], ["Abdulla Qahhor", "Абдулла Каххар"], ["O'tkir Hoshimov", "Уткир Хашимов"]], 3],
+        ["«Ufq» trilogiyasining muallifi kim?", "Кто автор трилогии «Горизонт»?", [["Said Ahmad", "Саид Ахмад"], ["Oybek", "Айбек"], ["O'tkir Hoshimov", "Уткир Хашимов"], ["G'afur G'ulom", "Гафур Гулям"]], 0],
+        ["«Bemor» hikoyasining muallifi kim?", "Кто автор рассказа «Больная»?", [["Oybek", "Айбек"], ["Abdulla Qahhor", "Абдулла Каххар"], ["Said Ahmad", "Саид Ахмад"], ["Cho'lpon", "Чулпан"]], 1],
+        ["«Qutlug' qon» romanining muallifi kim?", "Кто автор романа «Священная кровь»?", [["Abdulla Qahhor", "Абдулла Каххар"], ["Said Ahmad", "Саид Ахмад"], ["Oybek", "Айбек"], ["Abdulla Qodiriy", "Абдулла Кадыри"]], 2],
+        ["«Ikki eshik orasi» romanining muallifi kim?", "Кто автор романа «Между двух дверей»?", [["Said Ahmad", "Саид Ахмад"], ["Abdulla Qahhor", "Абдулла Каххар"], ["Oybek", "Айбек"], ["O'tkir Hoshimov", "Уткир Хашимов"]], 3],
+        ["«Kelinlar qo'zg'oloni» komediyasining muallifi kim?", "Кто автор комедии «Бунт невесток»?", [["Said Ahmad", "Саид Ахмад"], ["Abdulla Qahhor", "Абдулла Каххар"], ["Hamza", "Хамза"], ["Fitrat", "Фитрат"]], 0],
+        ["«O'tmishdan ertaklar» qissasining muallifi kim?", "Кто автор повести «Сказки о былом»?", [["Oybek", "Айбек"], ["Abdulla Qahhor", "Абдулла Каххар"], ["G'afur G'ulom", "Гафур Гулям"], ["O'tkir Hoshimov", "Уткир Хашимов"]], 1]
+      ]
+    },
+    {
+      "t": ["Badiiy san'atlar va adabiy turlar", "Художественные приёмы и роды литературы"],
+      "q": [
+        ["Adabiyotning uch turi qaysilar?", "Каковы три рода литературы?", [["Lirika, epos, drama", "Лирика, эпос, драма"], ["Roman, qissa, hikoya", "Роман, повесть, рассказ"], ["G'azal, ruboiy, tuyuq", "Газель, рубаи, туюг"], ["Ertak, maqol, topishmoq", "Сказка, пословица, загадка"]], 0],
+        ["Tashbeh qanday badiiy san'at?", "Что за художественный приём ташбех?", [["Jonsiz narsani jonlantirish", "Олицетворение"], ["O'xshatish", "Сравнение"], ["Kuchli bo'rttirish", "Преувеличение"], ["Zid tushunchalarni qarama-qarshi qo'yish", "Противопоставление"]], 1],
+        ["Tashxis qanday badiiy san'at?", "Что за художественный приём ташхис?", [["O'xshatish", "Сравнение"], ["Bo'rttirish", "Преувеличение"], ["Jonsiz narsalarga inson xususiyatini berish (jonlantirish)", "Наделение неживого человеческими свойствами (олицетворение)"], ["Mashhur voqeaga ishora", "Намёк на известное событие"]], 2],
+        ["Mubolag'a qanday badiiy san'at?", "Что за художественный приём мубалага?", [["O'xshatish", "Сравнение"], ["Jonlantirish", "Олицетворение"], ["Qarama-qarshi qo'yish", "Противопоставление"], ["Bo'rttirib tasvirlash", "Преувеличение"]], 3],
+        ["Tazod qanday badiiy san'at?", "Что за художественный приём тазод?", [["Zid tushunchalarni qarama-qarshi qo'yish", "Противопоставление"], ["O'xshatish", "Сравнение"], ["Bo'rttirish", "Преувеличение"], ["Takrorlash", "Повтор"]], 0],
+        ["Istiora qanday badiiy san'at?", "Что за художественный приём истиора?", [["O'xshatish", "Сравнение"], ["So'zni ko'chma ma'noda qo'llash (metafora)", "Употребление слова в переносном значении (метафора)"], ["Bo'rttirish", "Преувеличение"], ["Savol-javob", "Вопрос-ответ"]], 1],
+        ["Talmeh qanday badiiy san'at?", "Что за художественный приём талмех?", [["Bo'rttirish", "Преувеличение"], ["Jonlantirish", "Олицетворение"], ["Mashhur voqea, shaxs yoki asarga ishora", "Намёк на известное событие, лицо или произведение"], ["Qarama-qarshi qo'yish", "Противопоставление"]], 2],
+        ["Dramaturgiya janrlari qaysilar?", "Каковы жанры драматургии?", [["G'azal, ruboiy, qit'a", "Газель, рубаи, кита"], ["Roman, qissa, hikoya", "Роман, повесть, рассказ"], ["Ertak, afsona, rivoyat", "Сказка, легенда, предание"], ["Tragediya, komediya, drama", "Трагедия, комедия, драма"]], 3],
+        ["Epik turga oid janrlar qaysilar?", "Какие жанры относятся к эпическому роду?", [["Roman, qissa, hikoya", "Роман, повесть, рассказ"], ["Tragediya, komediya", "Трагедия, комедия"], ["G'azal, ruboiy", "Газель, рубаи"], ["Tuyuq, qit'a", "Туюг, кита"]], 0],
+        ["Lirik qahramon kim?", "Кто такой лирический герой?", [["Dramadagi salbiy personaj", "Отрицательный персонаж драмы"], ["She'rda o'z his-tuyg'ularini ifodalayotgan «men»", "«Я», выражающее свои чувства в стихотворении"], ["Romanning hikoyachisi", "Рассказчик романа"], ["Ertakdagi sehrgar", "Волшебник из сказки"]], 1]
+      ]
+    },
+    {
+      "t": ["Aruz va she'r tuzilishi", "Аруд и строение стиха"],
+      "q": [
+        ["Aruz vazni nimaga asoslanadi?", "На чём основан аруд?", [["Cho'ziq va qisqa hijolarning tartibli almashinuviga", "На упорядоченном чередовании долгих и кратких слогов"], ["Faqat bo'g'inlar soniga", "Только на числе слогов"], ["Faqat qofiyaga", "Только на рифме"], ["Urg'u soniga", "На числе ударений"]], 0],
+        ["Barmoq vazni nimaga asoslanadi?", "На чём основан бармоқ?", [["Cho'ziq va qisqa hijolarga", "На долгих и кратких слогах"], ["Misralardagi bo'g'inlar sonining tengligiga", "На равенстве числа слогов в строках"], ["Radifga", "На редифе"], ["Faqat urg'uga", "Только на ударении"]], 1],
+        ["Bayt nechta misradan iborat?", "Из скольких строк состоит бейт?", ["1", "4", "2", "3"], 2],
+        ["Misra nima?", "Что такое мисра?", [["Ikki qatorli band", "Двустишие"], ["To'rt qatorli band", "Четверостишие"], ["Qofiya", "Рифма"], ["She'rning bir satri", "Одна строка стихотворения"]], 3],
+        ["Radif nima?", "Что такое редиф?", [["Qofiyadan keyin takrorlanib keladigan so'z yoki so'zlar", "Повторяющееся после рифмы слово или слова"], ["She'rning birinchi bayti", "Первый бейт стихотворения"], ["Shoir taxallusi", "Псевдоним поэта"], ["She'rning sarlavhasi", "Заглавие стихотворения"]], 0],
+        ["Qofiya nima?", "Что такое кафия?", [["She'rning sarlavhasi", "Заглавие стиха"], ["Misralar oxiridagi ohangdosh so'zlar", "Созвучные слова в конце строк (рифма)"], ["She'rdagi bo'g'inlar soni", "Число слогов в стихе"], ["Shoirning taxallusi", "Псевдоним поэта"]], 1],
+        ["Quyidagilardan qaysi biri aruz bahri?", "Что из перечисленного является размером (бахром) аруда?", [["Barmoq", "Бармоқ"], ["Tuyuq", "Туюг"], ["Ramal", "Рамал"], ["Lapar", "Лапар"]], 2],
+        ["Sarbast (erkin she'r) qanday she'r?", "Что такое сарбаст (свободный стих)?", [["Aruzda yozilgan g'azal", "Газель на аруде"], ["To'rt misrali she'r", "Четверостишие"], ["Faqat barmoqda yozilgan she'r", "Стих только силлабическим размером"], ["Muayyan vazn va qofiyaga qat'iy bo'ysunmaydigan she'r", "Стих без строгого размера и рифмы"]], 3],
+        ["Muxammas bandi necha misradan iborat?", "Из скольких строк состоит строфа мухаммаса?", ["5", "4", "3", "7"], 0],
+        ["Alisher Navoiyning aruz haqidagi risolasi qanday nomlanadi?", "Как называется трактат Алишера Навои об аруде?", [["«Muxtasar»", "«Мухтасар»"], ["«Mezon ul-avzon»", "«Мезан ал-авзан»"], ["«Boburnoma»", "«Бабур-наме»"], ["«Mahbub ul-qulub»", "«Махбуб ал-кулуб»"]], 1]
+      ]
+    }
+  ]
+}
