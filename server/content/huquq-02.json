@@ -1,0 +1,83 @@
+{
+  "key": "huquq",
+  "from": 6,
+  "name": ["Huquq", "Право"],
+  "aliases": ["право", "правоведение", "huquqshunoslik"],
+  "topics": [
+    {
+      "t": ["Inson huquqlari va erkinliklari", "Права и свободы человека"],
+      "q": [
+        ["Inson huquqlari umumjahon deklaratsiyasi qachon qabul qilingan?", "Когда была принята Всеобщая декларация прав человека?", [["1945-yil 24-oktabrda", "24 октября 1945 г."], ["1966-yilda", "В 1966 г."], ["1948-yil 10-dekabrda", "10 декабря 1948 г."], ["1989-yilda", "В 1989 г."]], 2],
+        ["Inson huquqlari umumjahon deklaratsiyasini qaysi tashkilot qabul qilgan?", "Какая организация приняла Всеобщую декларацию прав человека?", [["Millatlar Ligasi", "Лига Наций"], ["Yevropa Ittifoqi", "Европейский союз"], ["NATO", "НАТО"], ["BMT Bosh Assambleyasi", "Генеральная Ассамблея ООН"]], 3],
+        ["Xalqaro Inson huquqlari kuni qachon nishonlanadi?", "Когда отмечается Международный день прав человека?", [["10-dekabr", "10 декабря"], ["1-iyun", "1 июня"], ["8-mart", "8 марта"], ["9-may", "9 мая"]], 0],
+        ["Qaysi biri shaxsiy huquq hisoblanadi?", "Что относится к личным правам?", [["Saylash huquqi", "Право избирать"], ["Yashash huquqi", "Право на жизнь"], ["Mehnat qilish huquqi", "Право на труд"], ["Ta'lim olish huquqi", "Право на образование"]], 1],
+        ["Qaysi biri siyosiy huquq hisoblanadi?", "Что относится к политическим правам?", [["Yashash huquqi", "Право на жизнь"], ["Uy-joy daxlsizligi", "Неприкосновенность жилища"], ["Saylash va saylanish huquqi", "Право избирать и быть избранным"], ["Dam olish huquqi", "Право на отдых"]], 2],
+        ["Oliy Majlisning Inson huquqlari bo'yicha vakili qanday ataladi?", "Как называется Уполномоченный Олий Мажлиса по правам человека?", [["Prokuror", "Прокурор"], ["Advokat", "Адвокат"], ["Notarius", "Нотариус"], ["Ombudsman", "Омбудсман"]], 3],
+        ["BMTning Bola huquqlari to'g'risidagi konvensiyasi qachon qabul qilingan?", "Когда была принята Конвенция ООН о правах ребёнка?", [["1989-yilda", "В 1989 г."], ["1948-yilda", "В 1948 г."], ["1966-yilda", "В 1966 г."], ["2000-yilda", "В 2000 г."]], 0],
+        ["Inson huquqlari umumjahon deklaratsiyasi nechta moddadan iborat?", "Из скольких статей состоит Всеобщая декларация прав человека?", ["10", "30", "50", "100"], 1],
+        ["Konstitutsiyaga ko'ra O'zbekistonda o'lim jazosi qanday maqomga ega?", "Каков статус смертной казни в Узбекистане согласно Конституции?", [["Og'ir jinoyatlar uchun qo'llaniladi", "Применяется за тяжкие преступления"], ["Faqat urush davrida qo'llaniladi", "Применяется только в военное время"], ["Taqiqlangan", "Запрещена"], ["Sud ixtiyoriga bog'liq", "На усмотрение суда"]], 2],
+        ["Insonning asosiy huquqlari qanday xususiyatga ega?", "Каким свойством обладают основные права человека?", [["Davlat tomonidan in'om etiladi", "Даруются государством"], ["Faqat fuqarolarga tegishli", "Принадлежат только гражданам"], ["Pulga sotib olinadi", "Приобретаются за деньги"], ["Tug'ilishdan tegishli va ajralmas", "Принадлежат от рождения и неотчуждаемы"]], 3]
+      ]
+    },
+    {
+      "t": ["Fuqarolik instituti", "Институт гражданства"],
+      "q": [
+        ["O'zbekistonda ikki fuqarolik (bipatrizm) tan olinadimi?", "Признаётся ли в Узбекистане двойное гражданство?", [["Yo'q, tan olinmaydi", "Нет, не признаётся"], ["Ha, tan olinadi", "Да, признаётся"], ["Faqat bolalar uchun", "Только для детей"], ["Faqat MDH davlatlari bilan", "Только со странами СНГ"]], 0],
+        ["Fuqarolik nima?", "Что такое гражданство?", [["Yashash joyi", "Место жительства"], ["Shaxsning davlat bilan barqaror huquqiy aloqasi", "Устойчивая правовая связь лица с государством"], ["Millat", "Национальность"], ["Ish joyi", "Место работы"]], 1],
+        ["O'zbekiston fuqaroligini olish asoslaridan biri qaysi?", "Что является одним из оснований приобретения гражданства Узбекистана?", [["Turistik safar", "Туристическая поездка"], ["Chet elda o'qish", "Учёба за границей"], ["Tug'ilish bo'yicha", "По рождению"], ["Ish safari", "Командировка"]], 2],
+        ["Hech qaysi davlat fuqaroligiga ega bo'lmagan shaxs qanday ataladi?", "Как называется лицо, не имеющее гражданства ни одного государства?", [["Chet el fuqarosi", "Иностранный гражданин"], ["Bipatrid", "Бипатрид"], ["Muhojir", "Мигрант"], ["Apatrid", "Апатрид"]], 3],
+        ["Ikki davlat fuqaroligiga ega shaxs qanday ataladi?", "Как называется лицо, имеющее гражданство двух государств?", [["Bipatrid", "Бипатрид"], ["Apatrid", "Апатрид"], ["Repatriant", "Репатриант"], ["Emigrant", "Эмигрант"]], 0],
+        ["O'zbekiston fuqarosini xorijiy davlatga topshirish mumkinmi?", "Можно ли выдать гражданина Узбекистана иностранному государству?", [["Ha, istalgan vaqtda", "Да, в любое время"], ["Yo'q, umumiy qoidaga ko'ra mumkin emas", "Нет, по общему правилу нельзя"], ["Faqat hokim qarori bilan", "Только по решению хокима"], ["Faqat voyaga yetmaganlarni", "Только несовершеннолетних"]], 1],
+        ["Fuqarolikka qabul qilish masalalarini hal qiluvchi oliy mansabdor shaxs kim?", "Какое высшее должностное лицо решает вопросы приёма в гражданство?", [["Bosh vazir", "Премьер-министр"], ["Viloyat hokimi", "Хоким области"], ["O'zbekiston Respublikasi Prezidenti", "Президент Республики Узбекистан"], ["Senat raisi", "Председатель Сената"]], 2],
+        ["O'zbekiston fuqarosining shaxsini tasdiqlovchi asosiy hujjat qaysi?", "Какой документ является основным удостоверением личности гражданина Узбекистана?", [["Diplom", "Диплом"], ["Haydovchilik guvohnomasi", "Водительское удостоверение"], ["Tug'ilganlik haqidagi guvohnoma", "Свидетельство о рождении"], ["Shaxsni identifikatsiyalovchi ID-karta (pasport)", "Идентификационная ID-карта (паспорт)"]], 3],
+        ["Ota-onasi O'zbekiston fuqarosi bo'lgan bola qayerda tug'ilishidan qat'i nazar kim hisoblanadi?", "Кем считается ребёнок, родители которого граждане Узбекистана, независимо от места рождения?", [["O'zbekiston fuqarosi", "Гражданином Узбекистана"], ["Tug'ilgan davlat fuqarosi", "Гражданином страны рождения"], ["Fuqaroligi yo'q shaxs", "Лицом без гражданства"], ["18 yoshda fuqarolikni tanlaydi", "Выбирает гражданство в 18 лет"]], 0],
+        ["Fuqaroning konstitutsiyaviy burchlaridan biri qaysi?", "Что является одной из конституционных обязанностей гражданина?", [["Partiyaga a'zo bo'lish", "Состоять в партии"], ["Konstitutsiya va qonunlarga rioya qilish", "Соблюдать Конституцию и законы"], ["Chet elga chiqish", "Выезжать за границу"], ["Tadbirkorlik bilan shug'ullanish", "Заниматься предпринимательством"]], 1]
+      ]
+    },
+    {
+      "t": ["O'zbekiston Respublikasi Prezidenti", "Президент Республики Узбекистан"],
+      "q": [
+        ["Yangi tahrirdagi Konstitutsiyaga ko'ra Prezident necha yil muddatga saylanadi?", "На какой срок избирается Президент по Конституции в новой редакции?", [["4 yil", "4 года"], ["5 yil", "5 лет"], ["7 yil", "7 лет"], ["10 yil", "10 лет"]], 2],
+        ["Prezidentlikka nomzodning yoshi kamida necha yosh bo'lishi kerak?", "Каков минимальный возраст кандидата в Президенты?", [["25 yosh", "25 лет"], ["30 yosh", "30 лет"], ["40 yosh", "40 лет"], ["35 yosh", "35 лет"]], 3],
+        ["Bir shaxs Prezident lavozimini necha muddatdan ortiq egallay olmaydi?", "Сколько сроков подряд одно лицо не может превышать на посту Президента?", [["Ikki muddatdan ortiq", "Более двух сроков"], ["Bir muddatdan ortiq", "Более одного срока"], ["Uch muddatdan ortiq", "Более трёх сроков"], ["Cheklov yo'q", "Ограничений нет"]], 0],
+        ["Prezident qanday saylanadi?", "Как избирается Президент?", [["Parlament tomonidan", "Парламентом"], ["Fuqarolar tomonidan umumiy, teng va to'g'ridan-to'g'ri saylov huquqi asosida yashirin ovoz berish yo'li bilan", "Гражданами на основе всеобщего, равного и прямого избирательного права тайным голосованием"], ["Senat tomonidan", "Сенатом"], ["Vazirlar Mahkamasi tomonidan", "Кабинетом Министров"]], 1],
+        ["Prezidentlikka nomzod O'zbekistonda kamida necha yil doimiy yashagan bo'lishi kerak?", "Сколько лет кандидат в Президенты должен постоянно проживать в Узбекистане?", [["3 yil", "3 года"], ["5 yil", "5 лет"], ["10 yil", "10 лет"], ["15 yil", "15 лет"]], 2],
+        ["Konstitutsiyaga ko'ra Prezident kim hisoblanadi?", "Кем является Президент согласно Конституции?", [["Hukumat boshlig'i", "Главой правительства"], ["Parlament raisi", "Председателем парламента"], ["Oliy sud raisi", "Председателем Верховного суда"], ["Davlat boshlig'i", "Главой государства"]], 3],
+        ["Prezident Qurolli Kuchlarda qanday lavozimni egallaydi?", "Какую должность занимает Президент в Вооружённых Силах?", [["Oliy Bosh Qo'mondon", "Верховный Главнокомандующий"], ["Mudofaa vaziri", "Министр обороны"], ["Bosh shtab boshlig'i", "Начальник Генштаба"], ["Hech qanday", "Никакую"]], 0],
+        ["Prezident qanday hujjatlar chiqaradi?", "Какие акты издаёт Президент?", [["Qonunlar", "Законы"], ["Farmonlar, qarorlar va farmoyishlar", "Указы, постановления и распоряжения"], ["Sud hukmlari", "Судебные приговоры"], ["Kodekslar", "Кодексы"]], 1],
+        ["Saylangan Prezident qasamyodni qayerda qabul qiladi?", "Где приносит присягу избранный Президент?", [["Konstitutsiyaviy sudda", "В Конституционном суде"], ["Vazirlar Mahkamasi majlisida", "На заседании Кабинета Министров"], ["Oliy Majlis palatalarining qo'shma majlisida", "На совместном заседании палат Олий Мажлиса"], ["Markaziy saylov komissiyasida", "В Центральной избирательной комиссии"]], 2],
+        ["Prezident o'z vazifalarini bajara olmagan hollarda uning vazifalari vaqtincha kimga o'tadi?", "К кому временно переходят обязанности Президента, если он не может их исполнять?", [["Bosh vazirga", "К Премьер-министру"], ["Qonunchilik palatasi Spikeriga", "К Спикеру Законодательной палаты"], ["Oliy sud raisiga", "К Председателю Верховного суда"], ["Senat raisiga", "К Председателю Сената"]], 3]
+      ]
+    },
+    {
+      "t": ["Oliy Majlis", "Олий Мажлис"],
+      "q": [
+        ["Oliy Majlis qanday organ?", "Каким органом является Олий Мажлис?", [["Qonun chiqaruvchi hokimiyatni amalga oshiruvchi oliy vakillik organi", "Высший представительный орган, осуществляющий законодательную власть"], ["Oliy sud organi", "Высший судебный орган"], ["Ijro etuvchi hokimiyat organi", "Орган исполнительной власти"], ["Mahalliy o'zini o'zi boshqarish organi", "Орган местного самоуправления"]], 0],
+        ["Oliy Majlis Qonunchilik palatasi nechta deputatdan iborat?", "Из скольких депутатов состоит Законодательная палата Олий Мажлиса?", ["100", "150", "120", "200"], 1],
+        ["Qonunchilik palatasi va Senatning vakolat muddati necha yil?", "Каков срок полномочий Законодательной палаты и Сената?", [["3 yil", "3 года"], ["4 yil", "4 года"], ["5 yil", "5 лет"], ["7 yil", "7 лет"]], 2],
+        ["Senat qanday palata hisoblanadi?", "Какой палатой является Сенат?", [["Quyi palata", "Нижней палатой"], ["Hukumat palatasi", "Палатой правительства"], ["Sud palatasi", "Судебной палатой"], ["Hududiy vakillik palatasi (yuqori palata)", "Палатой территориального представительства (верхней палатой)"]], 3],
+        ["Qonun loyihasi avval qaysi palatada qabul qilinadi?", "В какой палате сначала принимается законопроект?", [["Qonunchilik palatasida", "В Законодательной палате"], ["Senatda", "В Сенате"], ["Vazirlar Mahkamasida", "В Кабинете Министров"], ["Konstitutsiyaviy sudda", "В Конституционном суде"]], 0],
+        ["Qonunchilik palatasi qabul qilgan qonunni qaysi organ ma'qullaydi?", "Какой орган одобряет закон, принятый Законодательной палатой?", [["Vazirlar Mahkamasi", "Кабинет Министров"], ["Senat", "Сенат"], ["Oliy sud", "Верховный суд"], ["Bosh prokuratura", "Генеральная прокуратура"]], 1],
+        ["Qonunni imzolab, e'lon qiladigan shaxs kim?", "Кто подписывает и обнародует закон?", [["Senat raisi", "Председатель Сената"], ["Qonunchilik palatasi Spikeri", "Спикер Законодательной палаты"], ["Prezident", "Президент"], ["Bosh vazir", "Премьер-министр"]], 2],
+        ["Qonunchilik palatasining raisi qanday ataladi?", "Как называется председатель Законодательной палаты?", [["Senator", "Сенатор"], ["Prezident", "Президент"], ["Hokim", "Хоким"], ["Spiker", "Спикер"]], 3],
+        ["Oliy Majlis qanday tuzilishga ega?", "Какова структура Олий Мажлиса?", [["Ikki palatali: Qonunchilik palatasi va Senat", "Двухпалатный: Законодательная палата и Сенат"], ["Bir palatali", "Однопалатный"], ["Uch palatali", "Трёхпалатный"], ["Faqat Senatdan iborat", "Состоит только из Сената"]], 0],
+        ["Senat a'zolari asosan qanday saylanadi?", "Как в основном избираются члены Сената?", [["Butun xalq tomonidan to'g'ridan-to'g'ri", "Прямым голосованием всего народа"], ["Mahalliy vakillik organlari deputatlarining qo'shma majlislarida", "На совместных заседаниях депутатов местных представительных органов"], ["Vazirlar Mahkamasi tomonidan", "Кабинетом Министров"], ["Oliy sud tomonidan", "Верховным судом"]], 1]
+      ]
+    },
+    {
+      "t": ["Ijro hokimiyati va mahalliy boshqaruv", "Исполнительная власть и местное управление"],
+      "q": [
+        ["Vazirlar Mahkamasi qanday hokimiyat organi?", "Каким органом власти является Кабинет Министров?", [["Qonun chiqaruvchi", "Законодательным"], ["Sud", "Судебным"], ["Ijro etuvchi", "Исполнительным"], ["Nazorat", "Контрольным"]], 2],
+        ["Vazirlar Mahkamasi qanday hujjatlar qabul qiladi?", "Какие акты принимает Кабинет Министров?", [["Qonunlar", "Законы"], ["Farmonlar", "Указы"], ["Sud hukmlari", "Судебные приговоры"], ["Qarorlar va farmoyishlar", "Постановления и распоряжения"]], 3],
+        ["Viloyatda ijro hokimiyatiga kim rahbarlik qiladi?", "Кто руководит исполнительной властью в области?", [["Hokim", "Хоким"], ["Prokuror", "Прокурор"], ["Sudya", "Судья"], ["Spiker", "Спикер"]], 0],
+        ["Viloyatdagi vakillik organi qaysi?", "Какой орган является представительным в области?", [["Hokimlik", "Хокимият"], ["Xalq deputatlari viloyat Kengashi", "Областной Кенгаш народных депутатов"], ["Viloyat sudi", "Областной суд"], ["Vazirlik", "Министерство"]], 1],
+        ["Fuqarolarning o'zini o'zi boshqarish organi qaysi?", "Какой орган является органом самоуправления граждан?", [["Hokimlik", "Хокимият"], ["Prokuratura", "Прокуратура"], ["Mahalla (fuqarolar yig'ini)", "Махалля (сход граждан)"], ["Vazirlik", "Министерство"]], 2],
+        ["Mahalla raisi qanday lavozimga keladi?", "Как назначается на должность председатель махалли?", [["Hokim tayinlaydi", "Назначается хокимом"], ["Prezident tayinlaydi", "Назначается Президентом"], ["Sud tayinlaydi", "Назначается судом"], ["Fuqarolar yig'ini tomonidan saylanadi", "Избирается сходом граждан"]], 3],
+        ["Xalq deputatlari mahalliy Kengashlarining vakolat muddati necha yil?", "Каков срок полномочий местных Кенгашей народных депутатов?", [["5 yil", "5 лет"], ["3 yil", "3 года"], ["7 yil", "7 лет"], ["10 yil", "10 лет"]], 0],
+        ["Qaysi biri vazirlik emas?", "Что из перечисленного не является министерством?", [["Adliya vazirligi", "Министерство юстиции"], ["Oliy sud", "Верховный суд"], ["Iqtisodiyot va moliya vazirligi", "Министерство экономики и финансов"], ["Sog'liqni saqlash vazirligi", "Министерство здравоохранения"]], 1],
+        ["Toshkent shahri ma'muriy jihatdan nimalarga bo'linadi?", "На что административно делится город Ташкент?", [["Viloyatlarga", "На области"], ["Qishloqlarga", "На сёла"], ["Tumanlarga", "На районы"], ["Shtatlarga", "На штаты"]], 2],
+        ["Hokim o'z faoliyati yuzasidan mahalliy darajada qaysi organga hisobot beradi?", "Какому органу на местном уровне отчитывается хоким о своей деятельности?", [["Faqat sudga", "Только суду"], ["Prokurorga", "Прокурору"], ["Mahalla raisiga", "Председателю махалли"], ["Tegishli xalq deputatlari Kengashiga", "Соответствующему Кенгашу народных депутатов"]], 3]
+      ]
+    }
+  ]
+}
