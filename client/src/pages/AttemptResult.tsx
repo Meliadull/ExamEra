@@ -190,8 +190,13 @@ export function AttemptResult() {
                   </Button>
                 )}
                 {r.can_retry && (
-                  <Link to="/app/my-tests" className="btn">
+                  <Link to={r.is_practice ? '/app/practice' : '/app/my-tests'} className="btn">
                     <RotateCcw size={17} /> {t('student.retry')}
+                  </Link>
+                )}
+                {r.is_practice && !r.can_retry && (
+                  <Link to="/app/practice" className="btn">
+                    {t('practice.backToList')}
                   </Link>
                 )}
                 <Link to="/app" className="btn">

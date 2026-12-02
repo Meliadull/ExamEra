@@ -28,7 +28,8 @@ assignmentsRouter.get('/', (req, res) => {
   const me = user(req);
   if (me.role === 'student') throw forbidden();
   const q = req.query as Record<string, string>;
-  const w = new Where();
+  // Personal practice assignments on the sample bank are not teacher assignments.
+  const w = new Where().add('t.is_sample = 0');
   if (!seesEverything(me)) w.add('t.teacher_id = ?', me.id);
   if (q.testId) w.add('asg.test_id = ?', int(q.testId));
   if (q.groupId) w.add('asg.group_id = ?', int(q.groupId));

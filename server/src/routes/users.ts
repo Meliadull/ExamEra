@@ -94,9 +94,9 @@ usersRouter.get('/', (req, res) => {
   const rows = all<any>(
     `SELECT ${PUBLIC_FIELDS},
        (SELECT ROUND(AVG(a.percentage), 1) FROM attempts a JOIN tests t ON t.id = a.test_id
-          WHERE a.user_id = u.id AND a.status = 'completed' AND ${statScope}) AS avg_percentage,
+          WHERE a.user_id = u.id AND a.status = 'completed' AND t.is_sample = 0 AND ${statScope}) AS avg_percentage,
        (SELECT COUNT(*) FROM attempts a JOIN tests t ON t.id = a.test_id
-          WHERE a.user_id = u.id AND a.status = 'completed' AND ${statScope}) AS attempts_count
+          WHERE a.user_id = u.id AND a.status = 'completed' AND t.is_sample = 0 AND ${statScope}) AS attempts_count
      FROM users u ${w.sql} ORDER BY ${USER_SORT[q.sort] ?? "(u.requested_role IS NOT NULL AND u.role = 'student') DESC, u.last_name, u.first_name"} LIMIT ? OFFSET ?`,
     tid,
     tid,

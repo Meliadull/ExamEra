@@ -142,6 +142,11 @@ export function syncSamples(files: SampleFile[] = readSampleFiles()): number {
         if (row?.sample_hash === hash) return;
         const ts = now();
         let id = row?.id;
+        // Students' practice answers reference the questions: once practised, a sample keeps its questions.
+        if (id && get('SELECT 1 FROM attempts WHERE test_id = ?', id)) {
+          console.warn(`Sample ${key} has practice attempts; content update skipped`);
+          return;
+        }
         if (id) {
           run(
             'UPDATE tests SET title = ?, title_ru = ?, topic = ?, topic_ru = ?, subject_id = ?, sample_hash = ?, updated_at = ? WHERE id = ?',

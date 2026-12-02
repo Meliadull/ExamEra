@@ -204,7 +204,8 @@ attemptsRouter.get('/:id/result', (req, res) => {
   const used = get<{ c: number }>('SELECT COUNT(*) AS c FROM attempts WHERE test_id = ? AND user_id = ?', a.test_id, a.user_id)!.c;
   const finishedForGood = used >= asg.attempts_limit || now() > asg.ends_at;
   const showResult = staff || !!asg.show_result;
-  const showAnswers = staff || (!!asg.show_answers && finishedForGood);
+  // Practice on the sample bank is for learning: the review is shown right after every attempt.
+  const showAnswers = staff || (!!asg.show_answers && (finishedForGood || !!test.is_sample));
 
   const base = {
     id: a.id,
@@ -221,7 +222,8 @@ attemptsRouter.get('/:id/result', (req, res) => {
     pass_score: asg.pass_score,
     can_retry: isOwner && used < asg.attempts_limit && now() <= asg.ends_at && test.status === 'published',
     assignment_id: asg.id,
-    can_open_test: me.role === 'admin' || me.role === 'auditor' || test.teacher_id === me.id,
+    can_open_test: !test.is_sample && (me.role === 'admin' || me.role === 'auditor' || test.teacher_id === me.id),
+    is_practice: !!test.is_sample,
   };
   if (!showResult) return res.json(base);
 
@@ -318,19 +320,19 @@ studentRouter.get('/dashboard', (req, res) => {
     `SELECT COUNT(*) AS completed, ROUND(AVG(at.percentage), 1) AS avg_percentage, MAX(at.percentage) AS best_percentage,
        ROUND(AVG(at.duration_sec)) AS avg_duration_sec
      FROM attempts at JOIN assignments asg ON asg.id = at.assignment_id
-     WHERE at.user_id = ? AND at.status = 'completed' AND asg.show_result = 1`,
+     WHERE at.user_id = ? AND at.status = 'completed' AND asg.show_result = 1 AND at.test_id NOT IN (SELECT id FROM tests WHERE is_sample = 1)`,
     me.id,
   );
   const recent = all(
     `SELECT at.id, at.percentage, at.score, at.max_score, at.completed_at, at.passed, t.title, t.title_ru, s.name AS subject_name, asg.show_result
      FROM attempts at JOIN tests t ON t.id = at.test_id JOIN subjects s ON s.id = t.subject_id JOIN assignments asg ON asg.id = at.assignment_id
-     WHERE at.user_id = ? AND at.status = 'completed' ORDER BY at.completed_at DESC LIMIT 5`,
+     WHERE at.user_id = ? AND at.status = 'completed' AND t.is_sample = 0 ORDER BY at.completed_at DESC LIMIT 5`,
     me.id,
   ).map((r: any) => (r.show_result ? r : { ...r, percentage: null, score: null, passed: null }));
   const dynamics = all(
     `SELECT substr(at.completed_at, 1, 10) AS date, ROUND(AVG(at.percentage), 1) AS value
      FROM attempts at JOIN assignments asg ON asg.id = at.assignment_id
-     WHERE at.user_id = ? AND at.status = 'completed' AND asg.show_result = 1 GROUP BY 1 ORDER BY 1 LIMIT 60`,
+     WHERE at.user_id = ? AND at.status = 'completed' AND asg.show_result = 1 AND at.test_id NOT IN (SELECT id FROM tests WHERE is_sample = 1) GROUP BY 1 ORDER BY 1 LIMIT 60`,
     me.id,
   );
   res.json({
@@ -349,7 +351,7 @@ studentRouter.get('/attempts', (req, res) => {
        at.correct_count, at.wrong_count, at.skipped_count, at.passed, at.finish_reason, at.assignment_id,
        t.title, t.title_ru, t.id AS test_id, s.name AS subject_name, asg.show_result
      FROM attempts at JOIN tests t ON t.id = at.test_id JOIN subjects s ON s.id = t.subject_id JOIN assignments asg ON asg.id = at.assignment_id
-     WHERE at.user_id = ? ORDER BY at.started_at DESC`,
+     WHERE at.user_id = ? AND t.is_sample = 0 ORDER BY at.started_at DESC`,
     me.id,
   );
   res.json(

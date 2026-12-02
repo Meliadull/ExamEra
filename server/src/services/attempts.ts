@@ -84,7 +84,7 @@ export const STUDENT_ASSIGNMENTS_SQL = `
   JOIN subjects s ON s.id = t.subject_id
   LEFT JOIN study_groups g ON g.id = asg.group_id
   WHERE (asg.user_id = :uid OR asg.group_id IN (SELECT group_id FROM group_students WHERE user_id = :uid))
-    AND t.status IN ('published', 'completed')
+    AND t.status IN ('published', 'completed') AND t.is_sample = 0
   ORDER BY asg.ends_at`;
 
 export type StudentTestStatus = 'available' | 'scheduled' | 'completed' | 'overdue';
@@ -113,8 +113,8 @@ export function finalizeAttempt(attemptId: number, reason: 'manual' | 'timeout' 
   const done = tx(() => {
     const at = get<AttemptRow>('SELECT * FROM attempts WHERE id = ?', attemptId);
     if (!at || at.status !== 'in_progress') return null;
-    const test = get<{ multiple_scoring: 'strict' | 'partial'; teacher_id: number; title: string }>(
-      'SELECT multiple_scoring, teacher_id, title FROM tests WHERE id = ?',
+    const test = get<{ multiple_scoring: 'strict' | 'partial'; teacher_id: number; title: string; is_sample: number }>(
+      'SELECT multiple_scoring, teacher_id, title, is_sample FROM tests WHERE id = ?',
       at.test_id,
     )!;
     const asg = get<AssignmentRow>('SELECT * FROM assignments WHERE id = ?', at.assignment_id)!;
@@ -187,6 +187,8 @@ export function finalizeAttempt(attemptId: number, reason: 'manual' | 'timeout' 
     entityId: at.id,
     metadata: { testId: at.test_id, reason, percentage: pct },
   });
+  // Practice on the sample bank is private to the student: no teacher notifications.
+  if (test.is_sample) return true;
   notify(test.teacher_id, 'attempt_completed', { student: studentName, test: test.title, percentage: pct }, `/app/tests/${at.test_id}`);
 
   if (asg.group_id) {

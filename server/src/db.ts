@@ -363,6 +363,24 @@ export function migrate() {
       PRAGMA user_version = 4;
     `);
   }
+  if (user_version < 5) {
+    // Students practise on the sample bank (5 attempts per test); when they run out they ask the
+    // subject teacher for more. Practice attempts never count towards statistics.
+    db.exec(`
+      CREATE TABLE practice_requests (
+        id INTEGER PRIMARY KEY AUTOINCREMENT,
+        user_id INTEGER NOT NULL REFERENCES users(id),
+        test_id INTEGER NOT NULL REFERENCES tests(id),
+        status TEXT NOT NULL DEFAULT 'pending' CHECK (status IN ('pending','approved','rejected')),
+        created_at TEXT NOT NULL,
+        decided_by INTEGER REFERENCES users(id),
+        decided_at TEXT
+      );
+      CREATE INDEX idx_practice_requests_test ON practice_requests(test_id, status);
+      CREATE INDEX idx_practice_requests_user ON practice_requests(user_id, test_id);
+      PRAGMA user_version = 5;
+    `);
+  }
   for (const [key, value] of Object.entries(DEFAULT_SETTINGS)) {
     run('INSERT OR IGNORE INTO settings (key, value) VALUES (?, ?)', key, value);
   }

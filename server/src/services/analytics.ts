@@ -45,7 +45,8 @@ export function readFilters(q: Record<string, unknown>): Filters {
 /** WHERE clause over ATTEMPT_FROM: completed attempts within the user's access scope plus filters. */
 /** `fullScope` lifts the teacher's own-tests restriction (class leader looking at their own class). */
 export function attemptWhere(me: AuthUser, f: Filters, opts: { skipPeriod?: boolean; fullScope?: boolean } = {}): Where {
-  const w = new Where().add("at.status = 'completed'");
+  // Practice attempts on sample tests never count towards statistics.
+  const w = new Where().add("at.status = 'completed'").add('t.is_sample = 0');
   if (!(opts.fullScope && me.role !== 'student')) {
     const scope = attemptScope(me);
     w.add(scope.sql, ...scope.params);

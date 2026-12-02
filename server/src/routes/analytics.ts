@@ -242,15 +242,15 @@ analyticsRouter.get('/class/:id', staffOnly, (req, res) => {
   const w = attemptWhere(me, { ...readFilters(req.query as Record<string, unknown>), groupId }, { fullScope: true });
 
   // Assignments that concern a student: to the whole class or to the student personally.
-  const MINE = `(asg.group_id = ? OR asg.user_id = u.id) AND tt.status IN ('published', 'completed')`;
+  const MINE = `(asg.group_id = ? OR asg.user_id = u.id) AND tt.status IN ('published', 'completed') AND tt.is_sample = 0`;
   const NOT_DONE = `NOT EXISTS (SELECT 1 FROM attempts a2 WHERE a2.assignment_id = asg.id AND a2.user_id = u.id AND a2.status = 'completed')`;
   const students = all<any>(
     `SELECT u.id, u.first_name, u.last_name, u.avatar_url, u.status,
-       (SELECT ROUND(AVG(a.percentage), 1) FROM attempts a WHERE a.user_id = u.id AND a.status = 'completed') AS avg_percentage,
-       (SELECT COUNT(*) FROM attempts a WHERE a.user_id = u.id AND a.status = 'completed') AS attempts,
-       (SELECT COALESCE(SUM(a.passed), 0) FROM attempts a WHERE a.user_id = u.id AND a.status = 'completed') AS passed,
-       (SELECT COUNT(*) - COALESCE(SUM(a.passed), 0) FROM attempts a WHERE a.user_id = u.id AND a.status = 'completed') AS failed,
-       (SELECT MAX(a.completed_at) FROM attempts a WHERE a.user_id = u.id AND a.status = 'completed') AS last_completed_at,
+       (SELECT ROUND(AVG(a.percentage), 1) FROM attempts a WHERE a.user_id = u.id AND a.status = 'completed' AND a.test_id NOT IN (SELECT id FROM tests WHERE is_sample = 1)) AS avg_percentage,
+       (SELECT COUNT(*) FROM attempts a WHERE a.user_id = u.id AND a.status = 'completed' AND a.test_id NOT IN (SELECT id FROM tests WHERE is_sample = 1)) AS attempts,
+       (SELECT COALESCE(SUM(a.passed), 0) FROM attempts a WHERE a.user_id = u.id AND a.status = 'completed' AND a.test_id NOT IN (SELECT id FROM tests WHERE is_sample = 1)) AS passed,
+       (SELECT COUNT(*) - COALESCE(SUM(a.passed), 0) FROM attempts a WHERE a.user_id = u.id AND a.status = 'completed' AND a.test_id NOT IN (SELECT id FROM tests WHERE is_sample = 1)) AS failed,
+       (SELECT MAX(a.completed_at) FROM attempts a WHERE a.user_id = u.id AND a.status = 'completed' AND a.test_id NOT IN (SELECT id FROM tests WHERE is_sample = 1)) AS last_completed_at,
        (SELECT COUNT(*) FROM assignments asg JOIN tests tt ON tt.id = asg.test_id
           WHERE ${MINE} AND asg.ends_at < ? AND ${NOT_DONE}) AS missed,
        (SELECT COUNT(*) FROM assignments asg JOIN tests tt ON tt.id = asg.test_id
@@ -314,7 +314,7 @@ analyticsRouter.get('/students/:id', (req, res) => {
      ${ATTEMPT_FROM} ${w.sql} ORDER BY at.completed_at DESC`,
     ...w.params,
   );
-  const attemptsTotal = get<{ c: number }>('SELECT COUNT(*) AS c FROM attempts WHERE user_id = ?', studentId)!.c;
+  const attemptsTotal = get<{ c: number }>('SELECT COUNT(*) AS c FROM attempts a WHERE a.user_id = ? AND a.test_id NOT IN (SELECT id FROM tests WHERE is_sample = 1)', studentId)!.c;
   const topics = byTopic(w) as any[];
   res.json({
     student,
@@ -340,7 +340,7 @@ analyticsRouter.get('/admin', requireRole('admin', 'auditor'), async (_req, res)
   );
   const attempts = get<any>(
     `SELECT COUNT(*) AS total, SUM(status = 'completed') AS completed, SUM(status = 'in_progress') AS in_progress,
-       ROUND(AVG(CASE WHEN status = 'completed' THEN percentage END), 1) AS avg_percentage FROM attempts`,
+       ROUND(AVG(CASE WHEN status = 'completed' THEN percentage END), 1) AS avg_percentage FROM attempts a WHERE a.test_id NOT IN (SELECT id FROM tests WHERE is_sample = 1)`,
   );
   const since = new Date(Date.now() - 30 * 86400_000).toISOString();
   const activity = all(

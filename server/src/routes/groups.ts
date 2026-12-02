@@ -32,7 +32,7 @@ groupsRouter.get('/', (req, res) => {
        (SELECT GROUP_CONCAT(u.first_name || ' ' || u.last_name, ', ') FROM group_teachers gt JOIN users u ON u.id = gt.user_id WHERE gt.group_id = g.id) AS teachers,
        (SELECT GROUP_CONCAT(s.name, ', ') FROM group_subjects gsu JOIN subjects s ON s.id = gsu.subject_id WHERE gsu.group_id = g.id) AS subjects,
        EXISTS (SELECT 1 FROM group_teachers gt WHERE gt.group_id = g.id AND gt.user_id = ?) AS is_leader,
-       (SELECT ROUND(AVG(a.percentage), 1) FROM attempts a JOIN tests t ON t.id = a.test_id WHERE a.status = 'completed'
+       (SELECT ROUND(AVG(a.percentage), 1) FROM attempts a JOIN tests t ON t.id = a.test_id WHERE a.status = 'completed' AND t.is_sample = 0
           AND a.user_id IN (SELECT user_id FROM group_students WHERE group_id = g.id)
           AND (? IS NULL OR t.teacher_id = ? OR EXISTS (SELECT 1 FROM group_teachers gt WHERE gt.group_id = g.id AND gt.user_id = ?))) AS avg_percentage
      FROM study_groups g ${w.sql} ORDER BY is_leader DESC, g.status, g.name`,
@@ -70,9 +70,9 @@ groupsRouter.get('/:id', (req, res) => {
   const students = all(
     `SELECT u.id, u.first_name, u.last_name, u.phone, u.email, u.status, u.avatar_url,
        (SELECT ROUND(AVG(a.percentage), 1) FROM attempts a JOIN tests t ON t.id = a.test_id
-          WHERE a.user_id = u.id AND a.status = 'completed' AND (? IS NULL OR t.teacher_id = ?)) AS avg_percentage,
+          WHERE a.user_id = u.id AND a.status = 'completed' AND t.is_sample = 0 AND (? IS NULL OR t.teacher_id = ?)) AS avg_percentage,
        (SELECT COUNT(*) FROM attempts a JOIN tests t ON t.id = a.test_id
-          WHERE a.user_id = u.id AND a.status = 'completed' AND (? IS NULL OR t.teacher_id = ?)) AS attempts_count
+          WHERE a.user_id = u.id AND a.status = 'completed' AND t.is_sample = 0 AND (? IS NULL OR t.teacher_id = ?)) AS attempts_count
      FROM group_students gs JOIN users u ON u.id = gs.user_id WHERE gs.group_id = ? ORDER BY u.last_name, u.first_name`,
     own,
     own,
@@ -169,7 +169,7 @@ subjectsRouter.get('/', (req, res) => {
        (SELECT COUNT(*) FROM tests t WHERE t.subject_id = s.id AND t.is_sample = 1) AS sample_count,
        (SELECT GROUP_CONCAT(u.first_name || ' ' || u.last_name, ', ') FROM subject_teachers st JOIN users u ON u.id = st.user_id WHERE st.subject_id = s.id) AS teachers,
        (SELECT GROUP_CONCAT(g.name, ', ') FROM group_subjects gs JOIN study_groups g ON g.id = gs.group_id WHERE gs.subject_id = s.id) AS groups,
-       (SELECT ROUND(AVG(a.percentage), 1) FROM attempts a JOIN tests t ON t.id = a.test_id WHERE t.subject_id = s.id AND a.status = 'completed') AS avg_percentage
+       (SELECT ROUND(AVG(a.percentage), 1) FROM attempts a JOIN tests t ON t.id = a.test_id WHERE t.subject_id = s.id AND a.status = 'completed' AND t.is_sample = 0) AS avg_percentage
      FROM subjects s ${mine ? 'WHERE s.id IN (SELECT subject_id FROM subject_teachers WHERE user_id = ?)' : ''} ORDER BY s.name`,
     ...(mine ? [me.id] : []),
   );

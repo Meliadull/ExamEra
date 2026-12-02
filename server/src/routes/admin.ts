@@ -211,7 +211,7 @@ searchRouter.get('/', (req, res) => {
       `SELECT DISTINCT t.id, t.title, s.name AS subject_name FROM assignments asg JOIN tests t ON t.id = asg.test_id
        JOIN subjects s ON s.id = t.subject_id
        WHERE (asg.user_id = ? OR asg.group_id IN (SELECT group_id FROM group_students WHERE user_id = ?))
-         AND t.status IN ('published','completed') AND LOWER(t.title) LIKE ? LIMIT 8`,
+         AND t.status IN ('published','completed') AND t.is_sample = 0 AND LOWER(t.title) LIKE ? LIMIT 8`,
       me.id,
       me.id,
       like,
