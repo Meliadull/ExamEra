@@ -1,0 +1,83 @@
+{
+  "key": "huquq",
+  "from": 16,
+  "name": ["Huquq", "Право"],
+  "aliases": ["право", "правоведение", "huquqshunoslik"],
+  "topics": [
+    {
+      "t": ["Oila huquqi", "Семейное право"],
+      "q": [
+        ["O'zbekistonda nikoh yoshi necha yosh etib belgilangan?", "Какой брачный возраст установлен в Узбекистане?", [["16 yosh", "16 лет"], ["17 yosh", "17 лет"], ["18 yosh", "18 лет"], ["21 yosh", "21 год"]], 2],
+        ["Nikoh qayerda davlat ro'yxatidan o'tkaziladi?", "Где проходит государственная регистрация брака?", [["Masjidda", "В мечети"], ["Mahalla idorasida", "В махаллинском комитете"], ["Sudda", "В суде"], ["FHDYo organlarida", "В органах ЗАГС"]], 3],
+        ["O'zbekiston Oila kodeksi qachon qabul qilingan?", "Когда был принят Семейный кодекс Узбекистана?", [["1998-yilda", "В 1998 г."], ["1992-yilda", "В 1992 г."], ["1995-yilda", "В 1995 г."], ["2005-yilda", "В 2005 г."]], 0],
+        ["Bitta voyaga yetmagan bola uchun aliment ota-onaning daromadidan qancha miqdorda undiriladi?", "В каком размере взыскиваются алименты на одного несовершеннолетнего ребёнка?", [["Yarmi", "Половина"], ["To'rtdan bir qismi", "Одна четверть"], ["Uchdan bir qismi", "Одна треть"], ["Oltidan bir qismi", "Одна шестая"]], 1],
+        ["Ikki bola uchun aliment daromadning qancha qismini tashkil etadi?", "Какую часть дохода составляют алименты на двух детей?", [["To'rtdan bir qismi", "Одну четверть"], ["Yarmi", "Половину"], ["Uchdan bir qismi", "Одну треть"], ["Beshdan bir qismi", "Одну пятую"]], 2],
+        ["Nikoh qayerda bekor qilinadi?", "Где расторгается брак?", [["Faqat masjidda", "Только в мечети"], ["Mahalla raisida", "У председателя махалли"], ["Hokimlikda", "В хокимияте"], ["FHDYo organlarida yoki sud tartibida", "В органах ЗАГС или в судебном порядке"]], 3],
+        ["Er-xotinning nikoh davomida orttirgan mol-mulki kimga tegishli?", "Кому принадлежит имущество, нажитое супругами во время брака?", [["Er-xotinning birgalikdagi umumiy mulki", "Общей совместной собственностью супругов"], ["Faqat erga", "Только мужу"], ["Faqat xotinga", "Только жене"], ["Davlatga", "Государству"]], 0],
+        ["Nikoh shartnomasi nimani tartibga soladi?", "Что регулирует брачный договор?", [["Bolalar tarbiyasi usullarini", "Методы воспитания детей"], ["Er-xotinning mulkiy huquq va majburiyatlarini", "Имущественные права и обязанности супругов"], ["Ish joyini tanlashni", "Выбор места работы"], ["Diniy marosimlarni", "Религиозные обряды"]], 1],
+        ["Qaysi holatda nikoh tuzishga yo'l qo'yilmaydi?", "В каком случае заключение брака не допускается?", [["Ikkalasi ham 18 yoshga to'lgan bo'lsa", "Если обоим исполнилось 18 лет"], ["Turli millat vakillari bo'lsa", "Если они разных национальностей"], ["Yaqin qarindoshlar o'rtasida", "Между близкими родственниками"], ["Turli shaharlarda yashasa", "Если живут в разных городах"]], 2],
+        ["Ota-onalar bolalariga nisbatan qanday majburiyatga ega?", "Какую обязанность имеют родители по отношению к детям?", [["Hech qanday majburiyat yo'q", "Никаких обязанностей нет"], ["Faqat moddiy yordam", "Только материальная помощь"], ["Faqat 7 yoshgacha qarash", "Заботиться только до 7 лет"], ["Voyaga yetmagan bolalarni boqish va tarbiyalash", "Содержать и воспитывать несовершеннолетних детей"]], 3]
+      ]
+    },
+    {
+      "t": ["Mehnat huquqi", "Трудовое право"],
+      "q": [
+        ["Yangi tahrirdagi Mehnat kodeksi qachon kuchga kirgan?", "Когда вступил в силу Трудовой кодекс в новой редакции?", [["2023-yil 30-aprelda", "30 апреля 2023 г."], ["1996-yilda", "В 1996 г."], ["2020-yilda", "В 2020 г."], ["2017-yilda", "В 2017 г."]], 0],
+        ["Ish vaqtining normal muddati haftasiga necha soatdan oshmasligi kerak?", "Сколько часов в неделю не должна превышать нормальная продолжительность рабочего времени?", [["36 soat", "36 часов"], ["40 soat", "40 часов"], ["42 soat", "42 часа"], ["48 soat", "48 часов"]], 1],
+        ["Mehnat shartnomasining taraflari kimlar?", "Кто является сторонами трудового договора?", [["Sotuvchi va xaridor", "Продавец и покупатель"], ["Ijarachi va ijaraga beruvchi", "Арендатор и арендодатель"], ["Xodim va ish beruvchi", "Работник и работодатель"], ["Davlat va sud", "Государство и суд"]], 2],
+        ["Yillik asosiy ta'tilning eng kam muddati qancha?", "Какова минимальная продолжительность ежегодного основного отпуска?", [["12 kalendar kun", "12 календарных дней"], ["15 kalendar kun", "15 календарных дней"], ["24 kalendar kun", "24 календарных дня"], ["21 kalendar kun", "21 календарный день"]], 3],
+        ["Muddatli mehnat shartnomasi ko'pi bilan qancha muddatga tuzilishi mumkin?", "На какой максимальный срок может быть заключён срочный трудовой договор?", [["5 yil", "5 лет"], ["1 yil", "1 год"], ["10 yil", "10 лет"], ["3 yil", "3 года"]], 0],
+        ["Ishga qabul qilishda sinov muddati umumiy qoidaga ko'ra ko'pi bilan qancha bo'ladi?", "Какой по общему правилу максимальный испытательный срок при приёме на работу?", [["1 oy", "1 месяц"], ["3 oy", "3 месяца"], ["6 oy", "6 месяцев"], ["1 yil", "1 год"]], 1],
+        ["Yakka mehnat nizolarini qaysi organlar ko'rib chiqadi?", "Какие органы рассматривают индивидуальные трудовые споры?", [["Notarius", "Нотариус"], ["FHDYo organlari", "Органы ЗАГС"], ["Mehnat nizolari komissiyasi va sud", "Комиссия по трудовым спорам и суд"], ["Mahalla yig'ini", "Сход махалли"]], 2],
+        ["Kasaba uyushmasining asosiy vazifasi nima?", "Какова основная задача профсоюза?", [["Soliq yig'ish", "Сбор налогов"], ["Jinoyatlarni tergov qilish", "Расследование преступлений"], ["Saylov o'tkazish", "Проведение выборов"], ["Xodimlarning mehnat huquqlarini himoya qilish", "Защита трудовых прав работников"]], 3],
+        ["O'zbekistonda majburiy mehnat qanday maqomga ega?", "Каков статус принудительного труда в Узбекистане?", [["Taqiqlanadi", "Запрещён"], ["Ruxsat etiladi", "Разрешён"], ["Faqat talabalar uchun ruxsat etiladi", "Разрешён только для студентов"], ["Faqat yoz oylarida ruxsat etiladi", "Разрешён только летом"]], 0],
+        ["Homiladorlik va tug'ish ta'tili kimga beriladi?", "Кому предоставляется отпуск по беременности и родам?", [["Faqat erkaklarga", "Только мужчинам"], ["Ayollarga", "Женщинам"], ["Faqat davlat xizmatchilariga", "Только госслужащим"], ["Faqat 30 yoshdan kattalarga", "Только старше 30 лет"]], 1]
+      ]
+    },
+    {
+      "t": ["Ma'muriy huquq", "Административное право"],
+      "q": [
+        ["Ma'muriy javobgarlik to'g'risidagi kodeks qachon qabul qilingan?", "Когда был принят Кодекс об административной ответственности?", [["1992-yilda", "В 1992 г."], ["2001-yilda", "В 2001 г."], ["1994-yilda", "В 1994 г."], ["2010-yilda", "В 2010 г."]], 2],
+        ["Qaysi biri ma'muriy jazo turi?", "Что является видом административного взыскания?", [["Ozodlikdan mahrum qilish", "Лишение свободы"], ["Umrbod ozodlikdan mahrum qilish", "Пожизненное лишение свободы"], ["Ishdan bo'shatish", "Увольнение с работы"], ["Jarima", "Штраф"]], 3],
+        ["Qaysi biri ma'muriy huquqbuzarlikka misol?", "Что является примером административного правонарушения?", [["Yo'l harakati qoidalarini buzish", "Нарушение правил дорожного движения"], ["Qasddan odam o'ldirish", "Умышленное убийство"], ["Bosqinchilik", "Разбой"], ["Davlatga xoinlik", "Государственная измена"]], 0],
+        ["Ma'muriy huquq qanday munosabatlarni tartibga soladi?", "Какие отношения регулирует административное право?", [["Oilaviy munosabatlarni", "Семейные отношения"], ["Davlat boshqaruvi sohasidagi munosabatlarni", "Отношения в сфере государственного управления"], ["Mehnat munosabatlarini", "Трудовые отношения"], ["Meros munosabatlarini", "Наследственные отношения"]], 1],
+        ["Ma'muriy qamoq kimlarga nisbatan qo'llanilmaydi?", "К кому не применяется административный арест?", [["18 yoshdan katta erkaklarga", "К мужчинам старше 18 лет"], ["Talabalarga", "К студентам"], ["Homilador ayollarga", "К беременным женщинам"], ["Haydovchilarga", "К водителям"]], 2],
+        ["Ma'muriy huquqbuzarlik sodir etilganda qanday hujjat tuziladi?", "Какой документ составляется при совершении административного правонарушения?", [["Hukm", "Приговор"], ["Da'vo arizasi", "Исковое заявление"], ["Vasiyatnoma", "Завещание"], ["Bayonnoma", "Протокол"]], 3],
+        ["Maxsus huquqdan mahrum qilish (ma'muriy jazo) ga misol qaysi?", "Что является примером лишения специального права (административное взыскание)?", [["Transport vositasini boshqarish huquqidan mahrum qilish", "Лишение права управления транспортным средством"], ["Saylov huquqidan mahrum qilish", "Лишение избирательного права"], ["Yashash huquqidan mahrum qilish", "Лишение права на жизнь"], ["Ta'lim olish huquqidan mahrum qilish", "Лишение права на образование"]], 0],
+        ["Ma'muriy jazo qo'llash to'g'risidagi qarordan qayerga shikoyat qilish mumkin?", "Куда можно обжаловать постановление о наложении административного взыскания?", [["Mahalla raisiga", "Председателю махалли"], ["Sudga yoki yuqori turuvchi organga", "В суд или вышестоящий орган"], ["Bankka", "В банк"], ["Do'konga", "В магазин"]], 1],
+        ["Ma'muriy huquqbuzarlik jinoyatdan nimasi bilan farq qiladi?", "Чем административное правонарушение отличается от преступления?", [["Hech qanday farqi yo'q", "Ничем не отличается"], ["Faqat sodir etilgan joyi bilan", "Только местом совершения"], ["Ijtimoiy xavflilik darajasi pastroq", "Меньшей степенью общественной опасности"], ["Faqat huquqbuzarning yoshi bilan", "Только возрастом нарушителя"]], 2],
+        ["Jarimalar miqdorini hisoblashda qo'llaniladigan BHM nimani anglatadi?", "Что означает БРВ, применяемая при исчислении штрафов?", [["Bank hisob raqami", "Банковский расчётный счёт"], ["Byudjet hisobot moddasi", "Бюджетная отчётная статья"], ["Bojxona hisob miqdori", "Таможенная расчётная величина"], ["Bazaviy hisoblash miqdori", "Базовая расчётная величина"]], 3]
+      ]
+    },
+    {
+      "t": ["Jinoyat huquqi", "Уголовное право"],
+      "q": [
+        ["O'zbekiston Jinoyat kodeksi qachon qabul qilingan?", "Когда был принят Уголовный кодекс Узбекистана?", [["1994-yilda", "В 1994 г."], ["1991-yilda", "В 1991 г."], ["1998-yilda", "В 1998 г."], ["2005-yilda", "В 2005 г."]], 0],
+        ["Umumiy qoidaga ko'ra jinoiy javobgarlik necha yoshdan boshlanadi?", "С какого возраста по общему правилу наступает уголовная ответственность?", [["14 yoshdan", "С 14 лет"], ["16 yoshdan", "С 16 лет"], ["18 yoshdan", "С 18 лет"], ["21 yoshdan", "С 21 года"]], 1],
+        ["Ayrim og'ir jinoyatlar uchun jinoiy javobgarlik necha yoshdan boshlanadi?", "С какого возраста наступает уголовная ответственность за отдельные тяжкие преступления?", [["12 yoshdan", "С 12 лет"], ["16 yoshdan", "С 16 лет"], ["14 yoshdan", "С 14 лет"], ["18 yoshdan", "С 18 лет"]], 2],
+        ["Jinoyatlar ijtimoiy xavflilik darajasiga ko'ra nechta toifaga bo'linadi?", "На сколько категорий делятся преступления по степени общественной опасности?", ["2", "3", "5", "4"], 3],
+        ["Jinoyat subyekti kim?", "Кто является субъектом преступления?", [["Jinoyat sodir etgan, aqli raso va javobgarlik yoshiga yetgan shaxs", "Вменяемое лицо, достигшее возраста ответственности и совершившее преступление"], ["Jabrlanuvchi", "Потерпевший"], ["Guvoh", "Свидетель"], ["Sudya", "Судья"]], 0],
+        ["O'zbekistonda o'lim jazosi qachondan bekor qilingan?", "С какого времени в Узбекистане отменена смертная казнь?", [["1994-yildan", "С 1994 г."], ["2008-yil 1-yanvardan", "С 1 января 2008 г."], ["2017-yildan", "С 2017 г."], ["2023-yildan", "С 2023 г."]], 1],
+        ["Zaruriy mudofaa nima?", "Что такое необходимая оборона?", [["Jinoyat sodir etish", "Совершение преступления"], ["Qasos olish", "Месть"], ["Ijtimoiy xavfli tajovuzdan o'zini yoki boshqalarni qonuniy himoya qilish", "Правомерная защита себя или других от общественно опасного посягательства"], ["O'zboshimchalik", "Самоуправство"]], 2],
+        ["O'zbekistonda eng og'ir jazo turi qaysi?", "Какой вид наказания является самым строгим в Узбекистане?", [["Jarima", "Штраф"], ["Axloq tuzatish ishlari", "Исправительные работы"], ["Ozodlikni cheklash", "Ограничение свободы"], ["Umrbod ozodlikdan mahrum qilish", "Пожизненное лишение свободы"]], 3],
+        ["Qasddan sodir etilgan jinoyat qanday tavsiflanadi?", "Как характеризуется умышленное преступление?", [["Shaxs qilmishining xavfliligini anglagan va oqibatini istagan yoki ongli ravishda yo'l qo'ygan", "Лицо осознавало опасность деяния и желало или сознательно допускало последствия"], ["Shaxs oqibatni oldindan ko'ra olmagan", "Лицо не могло предвидеть последствия"], ["Qilmish tasodifan sodir bo'lgan", "Деяние совершено случайно"], ["Shaxs majburlangan", "Лицо было принуждено"]], 0],
+        ["Jinoyatda ishtirokchilar turlari qaysilar?", "Каковы виды соучастников преступления?", [["Guvoh va jabrlanuvchi", "Свидетель и потерпевший"], ["Bajaruvchi, tashkilotchi, dalolatchi, yordamchi", "Исполнитель, организатор, подстрекатель, пособник"], ["Prokuror va advokat", "Прокурор и адвокат"], ["Tergovchi va sudya", "Следователь и судья"]], 1]
+      ]
+    },
+    {
+      "t": ["Jinoyat protsessi", "Уголовный процесс"],
+      "q": [
+        ["Jinoyat ishi bo'yicha dastlabki tergovni kim olib boradi?", "Кто проводит предварительное следствие по уголовному делу?", [["Sudya", "Судья"], ["Advokat", "Адвокат"], ["Tergovchi", "Следователь"], ["Notarius", "Нотариус"]], 2],
+        ["Jinoyat ishi bo'yicha aybdorlik yoki aybsizlik haqidagi sud qarori qanday ataladi?", "Как называется решение суда о виновности или невиновности по уголовному делу?", [["Da'vo", "Иск"], ["Bayonnoma", "Протокол"], ["Ariza", "Заявление"], ["Hukm", "Приговор"]], 3],
+        ["Ehtiyot chorasi sifatida qamoqqa olishga kim ruxsat beradi?", "Кто санкционирует заключение под стражу в качестве меры пресечения?", [["Sud", "Суд"], ["Prokuror", "Прокурор"], ["Tergovchi", "Следователь"], ["Hokim", "Хоким"]], 0],
+        ["Ayblanuvchi qanday huquqqa ega?", "Каким правом обладает обвиняемый?", [["Hech qanday huquqqa ega emas", "Не имеет никаких прав"], ["Himoyachiga ega bo'lish huquqiga", "Правом иметь защитника"], ["Tergovchini o'zi tayinlash huquqiga", "Правом самому назначать следователя"], ["Sudyani o'zi tanlash huquqiga", "Правом самому выбирать судью"]], 1],
+        ["Jinoyat protsessida dalil nima?", "Что является доказательством в уголовном процессе?", [["Faqat aybni bo'yniga olish", "Только признание вины"], ["Mish-mishlar", "Слухи"], ["Qonunda belgilangan tartibda olingan, ish uchun ahamiyatli ma'lumotlar", "Полученные в установленном законом порядке сведения, имеющие значение для дела"], ["Gazeta maqolasi", "Газетная статья"]], 2],
+        ["Qiynoq yoki zo'rlik bilan olingan ko'rsatma qanday ahamiyatga ega?", "Какое значение имеют показания, полученные под пыткой или насилием?", [["Asosiy dalil hisoblanadi", "Являются основным доказательством"], ["Ishonchli dalil hisoblanadi", "Являются надёжным доказательством"], ["Qo'shimcha dalil hisoblanadi", "Являются дополнительным доказательством"], ["Dalil sifatida foydalanilmaydi", "Не могут использоваться как доказательство"]], 3],
+        ["Jinoyatdan ma'naviy, jismoniy yoki mulkiy zarar ko'rgan shaxs qanday ataladi?", "Как называется лицо, которому преступлением причинён моральный, физический или имущественный вред?", [["Jabrlanuvchi", "Потерпевший"], ["Gumon qilinuvchi", "Подозреваемый"], ["Ayblanuvchi", "Обвиняемый"], ["Guvoh", "Свидетель"]], 0],
+        ["Ishga oid holatlarni biluvchi va ko'rsatma berishga chaqirilgan shaxs kim?", "Кто такое лицо, которому известны обстоятельства дела и которое вызвано для дачи показаний?", [["Jabrlanuvchi", "Потерпевший"], ["Guvoh", "Свидетель"], ["Ekspert", "Эксперт"], ["Tarjimon", "Переводчик"]], 1],
+        ["Maxsus bilim talab qilinadigan masalalarda kim xulosa beradi?", "Кто даёт заключение по вопросам, требующим специальных знаний?", [["Guvoh", "Свидетель"], ["Tergovchi", "Следователь"], ["Ekspert", "Эксперт"], ["Advokat", "Адвокат"]], 2],
+        ["Ijtimoiy xavfi katta bo'lmagan jinoyatlarda jabrlanuvchi bilan yarashish nimaga olib kelishi mumkin?", "К чему может привести примирение с потерпевшим по преступлениям, не представляющим большой общественной опасности?", [["Jazoning og'irlashuviga", "К ужесточению наказания"], ["Hech narsaga", "Ни к чему"], ["Ishning yuqori sudga o'tishiga", "К передаче дела в вышестоящий суд"], ["Jinoiy javobgarlikdan ozod qilinishga", "К освобождению от уголовной ответственности"]], 3]
+      ]
+    }
+  ]
+}
