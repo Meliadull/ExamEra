@@ -1,0 +1,83 @@
+{
+  "key": "jahon-tarixi",
+  "from": 6,
+  "name": ["Jahon tarixi", "Всемирная история"],
+  "aliases": ["всемирная история", "world history"],
+  "topics": [
+    {
+      "t": ["Vizantiya imperiyasi", "Византийская империя"],
+      "q": [
+        ["Vizantiya imperiyasining poytaxti qaysi shahar?", "Какой город был столицей Византийской империи?", [["Rim", "Рим"], ["Afina", "Афины"], ["Konstantinopol", "Константинополь"], ["Antioxiya", "Антиохия"]], 2],
+        ["Konstantinopol turklar tomonidan qachon egallangan?", "Когда Константинополь был захвачен турками?", [["1204-yilda", "В 1204 г."], ["476-yilda", "В 476 г."], ["1066-yilda", "В 1066 г."], ["1453-yilda", "В 1453 г."]], 3],
+        ["Konstantinopolni egallagan usmonli sulton kim?", "Какой османский султан взял Константинополь?", [["Mehmed II", "Мехмед II"], ["Boyazid I", "Баязид I"], ["Sulaymon Qonuniy", "Сулейман Великолепный"], ["Usmon I", "Осман I"]], 0],
+        ["Rim huquqini to'plam holiga keltirgan Vizantiya imperatori kim?", "Какой византийский император кодифицировал римское право?", [["Konstantin", "Константин"], ["Yustinian I", "Юстиниан I"], ["Neron", "Нерон"], ["Avgust", "Август"]], 1],
+        ["Yustinian davrida Konstantinopolda qurilgan mashhur ibodatxona qaysi?", "Какой знаменитый храм построен в Константинополе при Юстиниане?", [["Parfenon", "Парфенон"], ["Kolizey", "Колизей"], ["Avliyo Sofiya ibodatxonasi", "Храм Святой Софии"], ["Notr-Dam", "Нотр-Дам"]], 2],
+        ["1054-yilda xristian cherkovi qanday qismlarga bo'lingan?", "На какие части разделилась христианская церковь в 1054 г.?", [["Protestant va katolik", "Протестантскую и католическую"], ["Lyuteran va anglikan", "Лютеранскую и англиканскую"], ["Arian va nestorian", "Арианскую и несторианскую"], ["Katolik va pravoslav", "Католическую и православную"]], 3],
+        ["Vizantiya imperatorining yunoncha unvoni qanday bo'lgan?", "Какой титул по-гречески носил византийский император?", [["Basilevs", "Василевс"], ["Fir'avn", "Фараон"], ["Xalifa", "Халиф"], ["Sulton", "Султан"]], 0],
+        ["1204-yilda Konstantinopolni kim talagan?", "Кто разграбил Константинополь в 1204 г.?", [["Arablar", "Арабы"], ["To'rtinchi salib yurishi qatnashchilari", "Участники Четвёртого крестового похода"], ["Mo'g'ullar", "Монголы"], ["Usmonli turklar", "Турки-османы"]], 1],
+        ["Kirill va Mefodiy nimani yaratgan?", "Что создали Кирилл и Мефодий?", [["Lotin alifbosini", "Латинский алфавит"], ["Arab yozuvini", "Арабское письмо"], ["Slavyan alifbosini", "Славянскую азбуку"], ["Run yozuvini", "Руническое письмо"]], 2],
+        ["Vizantiya imperiyasi taxminan qancha vaqt mavjud bo'lgan?", "Сколько примерно просуществовала Византийская империя?", [["100 yil", "100 лет"], ["300 yil", "300 лет"], ["500 yil", "500 лет"], ["Ming yildan ortiq", "Более тысячи лет"]], 3]
+      ]
+    },
+    {
+      "t": ["Arab xalifaligi", "Арабский халифат"],
+      "q": [
+        ["Islom dini qayerda vujudga kelgan?", "Где возникла религия ислам?", [["Arabiston yarim orolida", "На Аравийском полуострове"], ["Misrda", "В Египте"], ["Forsda", "В Персии"], ["Hindistonda", "В Индии"]], 0],
+        ["Hijrat (Makkadan Madinaga ko'chish) qaysi yili bo'lgan?", "В каком году произошла хиджра (переселение из Мекки в Медину)?", [["570-yilda", "В 570 г."], ["622-yilda", "В 622 г."], ["632-yilda", "В 632 г."], ["661-yilda", "В 661 г."]], 1],
+        ["Payg'ambar Muhammad (s.a.v.) qaysi shaharda tug'ilgan?", "В каком городе родился пророк Мухаммад?", [["Madina", "Медина"], ["Quddus", "Иерусалим"], ["Makka", "Мекка"], ["Bag'dod", "Багдад"]], 2],
+        ["Umaviylar xalifaligining poytaxti qaysi shahar bo'lgan?", "Какой город был столицей халифата Омейядов?", [["Bag'dod", "Багдад"], ["Makka", "Мекка"], ["Qohira", "Каир"], ["Damashq", "Дамаск"]], 3],
+        ["Abbosiylar sulolasi qachon hokimiyatga kelgan?", "Когда к власти пришла династия Аббасидов?", [["750-yilda", "В 750 г."], ["622-yilda", "В 622 г."], ["661-yilda", "В 661 г."], ["1258-yilda", "В 1258 г."]], 0],
+        ["Bag'dod mo'g'ullar tomonidan qachon egallangan?", "Когда Багдад был захвачен монголами?", [["1219-yilda", "В 1219 г."], ["1258-yilda", "В 1258 г."], ["1453-yilda", "В 1453 г."], ["1099-yilda", "В 1099 г."]], 1],
+        ["Bag'doddagi mashhur ilmiy markaz qanday atalgan?", "Как назывался знаменитый научный центр в Багдаде?", [["Akademiya", "Академия"], ["Litsey", "Ликей"], ["Bayt ul-hikma", "Байт аль-хикма (Дом мудрости)"], ["Muzeyon", "Мусейон"]], 2],
+        ["Birinchi xalifa kim bo'lgan?", "Кто был первым халифом?", [["Umar", "Умар"], ["Usmon", "Усман"], ["Ali", "Али"], ["Abu Bakr", "Абу Бакр"]], 3],
+        ["Arablar Pireney yarim orolini qachon bosib ola boshlagan?", "Когда арабы начали завоевание Пиренейского полуострова?", [["711-yilda", "В 711 г."], ["622-yilda", "В 622 г."], ["1492-yilda", "В 1492 г."], ["900-yilda", "В 900 г."]], 0],
+        ["732-yilgi Puatye jangida arablarni to'xtatgan frank sarkardasi kim?", "Какой франкский полководец остановил арабов в битве при Пуатье в 732 г.?", [["Buyuk Karl", "Карл Великий"], ["Karl Martell", "Карл Мартелл"], ["Xlodvig", "Хлодвиг"], ["Pipin Qisqa", "Пипин Короткий"]], 1]
+      ]
+    },
+    {
+      "t": ["O'rta asrlar Yevropasi", "Средневековая Европа"],
+      "q": [
+        ["Franklar davlatining asoschisi kim?", "Кто основал Франкское государство?", [["Buyuk Karl", "Карл Великий"], ["Karl Martell", "Карл Мартелл"], ["Xlodvig", "Хлодвиг"], ["Pipin Qisqa", "Пипин Короткий"]], 2],
+        ["Buyuk Karl qachon imperator deb e'lon qilingan?", "Когда Карл Великий был провозглашён императором?", [["476-yilda", "В 476 г."], ["843-yilda", "В 843 г."], ["962-yilda", "В 962 г."], ["800-yilda", "В 800 г."]], 3],
+        ["843-yilgi Verden shartnomasi qanday natijaga olib kelgan?", "К чему привёл Верденский договор 843 г.?", [["Karl imperiyasi uch qismga bo'lingan", "Империя Карла разделилась на три части"], ["Angliya birlashgan", "Объединилась Англия"], ["Rim imperiyasi qulagan", "Пала Римская империя"], ["Salib yurishlari boshlangan", "Начались крестовые походы"]], 0],
+        ["Feodal ierarxiyada vassalga yer bergan yuqori turuvchi feodal qanday atalgan?", "Как назывался вышестоящий феодал, давший землю вассалу?", [["Krepostnoy", "Крепостной"], ["Senyor", "Сеньор"], ["Hunarmand", "Ремесленник"], ["Dehqon", "Крестьянин"]], 1],
+        ["1066-yilda Angliyani bosib olgan normand gersogi kim?", "Какой нормандский герцог завоевал Англию в 1066 г.?", [["Buyuk Alfred", "Альфред Великий"], ["Richard Sherdil", "Ричард Львиное Сердце"], ["Vilgelm Fotih", "Вильгельм Завоеватель"], ["Garold", "Гарольд"]], 2],
+        ["1215-yilda Angliyada qabul qilingan mashhur hujjat qaysi?", "Какой знаменитый документ был принят в Англии в 1215 г.?", [["Huquqlar to'g'risidagi bill", "Билль о правах"], ["Mustaqillik deklaratsiyasi", "Декларация независимости"], ["Nant edikti", "Нантский эдикт"], ["Buyuk erkinliklar xartiyasi", "Великая хартия вольностей"]], 3],
+        ["Angliya va Fransiya o'rtasidagi Yuz yillik urush qaysi yillarda bo'lgan?", "В какие годы шла Столетняя война между Англией и Францией?", [["1337–1453-yillar", "1337–1453 гг."], ["1618–1648-yillar", "1618–1648 гг."], ["1096–1270-yillar", "1096–1270 гг."], ["1789–1799-yillar", "1789–1799 гг."]], 0],
+        ["Yuz yillik urushda fransuzlarning milliy qahramoniga aylangan qiz kim?", "Какая девушка стала национальной героиней французов в Столетней войне?", [["Mariya Antuanetta", "Мария-Антуанетта"], ["Janna d'Ark", "Жанна д'Арк"], ["Yelizaveta I", "Елизавета I"], ["Ekaterina Medichi", "Екатерина Медичи"]], 1],
+        ["XIV asrda Yevropa aholisining katta qismini qirib yuborgan epidemiya qanday atalgan?", "Как называлась эпидемия XIV в., унёсшая жизни значительной части населения Европы?", [["Chechak", "Оспа"], ["Gripp", "Грипп"], ["«Qora o'lim» (o'lat)", "«Чёрная смерть» (чума)"], ["Bezgak", "Малярия"]], 2],
+        ["Muqaddas Rim imperiyasi qachon tashkil topgan?", "Когда была образована Священная Римская империя?", [["800-yilda", "В 800 г."], ["476-yilda", "В 476 г."], ["1066-yilda", "В 1066 г."], ["962-yilda", "В 962 г."]], 3]
+      ]
+    },
+    {
+      "t": ["Salib yurishlari", "Крестовые походы"],
+      "q": [
+        ["Birinchi salib yurishi qachon boshlangan?", "Когда начался Первый крестовый поход?", [["1096-yilda", "В 1096 г."], ["1204-yilda", "В 1204 г."], ["1453-yilda", "В 1453 г."], ["1066-yilda", "В 1066 г."]], 0],
+        ["Birinchi salib yurishini e'lon qilgan Rim papasi kim?", "Какой римский папа объявил Первый крестовый поход?", [["Grigoriy VII", "Григорий VII"], ["Urban II", "Урбан II"], ["Innokentiy III", "Иннокентий III"], ["Lev X", "Лев X"]], 1],
+        ["Salibchilarning e'lon qilingan asosiy maqsadi nima edi?", "Какова была провозглашённая главная цель крестоносцев?", [["Amerikani kashf etish", "Открыть Америку"], ["Rimni egallash", "Захватить Рим"], ["Quddusni «ozod qilish»", "«Освободить» Иерусалим"], ["Xitoy bilan savdo qilish", "Торговать с Китаем"]], 2],
+        ["1187-yilda Quddusni salibchilardan qaytarib olgan sulton kim?", "Какой султан отвоевал Иерусалим у крестоносцев в 1187 г.?", [["Mehmed II", "Мехмед II"], ["Boyazid I", "Баязид I"], ["Sulaymon Qonuniy", "Сулейман Великолепный"], ["Salohiddin Ayyubiy", "Салах ад-Дин"]], 3],
+        ["Salibchilar Quddusni qachon egallagan?", "Когда крестоносцы взяли Иерусалим?", [["1099-yilda", "В 1099 г."], ["1096-yilda", "В 1096 г."], ["1187-yilda", "В 1187 г."], ["1291-yilda", "В 1291 г."]], 0],
+        ["Uchinchi salib yurishida qatnashgan ingliz qiroli kim?", "Какой английский король участвовал в Третьем крестовом походе?", [["Vilgelm Fotih", "Вильгельм Завоеватель"], ["Richard Sherdil", "Ричард Львиное Сердце"], ["Genrix VIII", "Генрих VIII"], ["Ioann Yersiz", "Иоанн Безземельный"]], 1],
+        ["Qaysi biri ritsarlik (harbiy-diniy) ordeni?", "Что из перечисленного является рыцарским (духовно-рыцарским) орденом?", [["Iyezuitlar", "Иезуиты"], ["Fransiskanlar", "Францисканцы"], ["Tamplierlar", "Тамплиеры"], ["Benediktinlar", "Бенедиктинцы"]], 2],
+        ["To'rtinchi salib yurishi (1204) qaysi shaharni talash bilan yakunlangan?", "Разграблением какого города закончился Четвёртый крестовый поход (1204)?", [["Quddus", "Иерусалима"], ["Qohira", "Каира"], ["Rim", "Рима"], ["Konstantinopol", "Константинополя"]], 3],
+        ["Salibchilarning Sharqdagi so'nggi tayanchi Akka qachon qulagan?", "Когда пала Акра — последний оплот крестоносцев на Востоке?", [["1291-yilda", "В 1291 г."], ["1099-yilda", "В 1099 г."], ["1204-yilda", "В 1204 г."], ["1453-yilda", "В 1453 г."]], 0],
+        ["Salib yurishlarining oqibatlaridan biri qaysi?", "Каково одно из последствий крестовых походов?", [["Islomning Yaqin Sharqdan yo'qolishi", "Исчезновение ислама на Ближнем Востоке"], ["Sharq bilan savdo aloqalarining kuchayishi", "Усиление торговых связей с Востоком"], ["G'arbiy Rim imperiyasining tiklanishi", "Восстановление Западной Римской империи"], ["Amerikaning kashf etilishi", "Открытие Америки"]], 1]
+      ]
+    },
+    {
+      "t": ["Uyg'onish davri", "Эпоха Возрождения"],
+      "q": [
+        ["Uyg'onish (Renessans) davri qaysi mamlakatda boshlangan?", "В какой стране началась эпоха Возрождения?", [["Fransiyada", "Во Франции"], ["Angliyada", "В Англии"], ["Italiyada", "В Италии"], ["Germaniyada", "В Германии"]], 2],
+        ["«Mona Liza» kartinasining muallifi kim?", "Кто автор картины «Мона Лиза»?", [["Mikelanjelo", "Микеланджело"], ["Rafael", "Рафаэль"], ["Bottichelli", "Боттичелли"], ["Leonardo da Vinchi", "Леонардо да Винчи"]], 3],
+        ["«Dovud» haykali va Sikstin kapellasi shiftidagi suratlar muallifi kim?", "Кто автор статуи «Давид» и росписей потолка Сикстинской капеллы?", [["Mikelanjelo", "Микеланджело"], ["Leonardo da Vinchi", "Леонардо да Винчи"], ["Rafael", "Рафаэль"], ["Titsian", "Тициан"]], 0],
+        ["«Ilohiy komediya» asarining muallifi kim?", "Кто автор «Божественной комедии»?", [["Petrarka", "Петрарка"], ["Dante Aligyeri", "Данте Алигьери"], ["Bokkachcho", "Боккаччо"], ["Shekspir", "Шекспир"]], 1],
+        ["Yevropada kitob bosish dastgohini kim ixtiro qilgan?", "Кто изобрёл книгопечатный станок в Европе?", [["Galileo Galiley", "Галилео Галилей"], ["Nikolay Kopernik", "Николай Коперник"], ["Iogann Gutenberg", "Иоганн Гутенберг"], ["Xristofor Kolumb", "Христофор Колумб"]], 2],
+        ["Olamning geliotsentrik tizimi muallifi kim?", "Кто автор гелиоцентрической системы мира?", [["Ptolemey", "Птолемей"], ["Arastu", "Аристотель"], ["Galileo Galiley", "Галилео Галилей"], ["Nikolay Kopernik", "Николай Коперник"]], 3],
+        ["«Gamlet» tragediyasining muallifi kim?", "Кто автор трагедии «Гамлет»?", [["Uilyam Shekspir", "Уильям Шекспир"], ["Migel de Servantes", "Мигель де Сервантес"], ["Dante Aligyeri", "Данте Алигьери"], ["Fransua Rable", "Франсуа Рабле"]], 0],
+        ["«Don Kixot» romanining muallifi kim?", "Кто автор романа «Дон Кихот»?", [["Uilyam Shekspir", "Уильям Шекспир"], ["Migel de Servantes", "Мигель де Сервантес"], ["Petrarka", "Петрарка"], ["Bokkachcho", "Боккаччо"]], 1],
+        ["Uyg'onish davri madaniyatining markazida qaysi g'oya turgan?", "Какая идея стояла в центре культуры Возрождения?", [["Asketizm", "Аскетизм"], ["Feodalizm", "Феодализм"], ["Gumanizm", "Гуманизм"], ["Sxolastika", "Схоластика"]], 2],
+        ["Teleskop yordamida Yupiterning yo'ldoshlarini kashf etgan olim kim?", "Какой учёный открыл спутники Юпитера с помощью телескопа?", [["Nikolay Kopernik", "Николай Коперник"], ["Jordano Bruno", "Джордано Бруно"], ["Iogann Kepler", "Иоганн Кеплер"], ["Galileo Galiley", "Галилео Галилей"]], 3]
+      ]
+    }
+  ]
+}
