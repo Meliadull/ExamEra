@@ -1,0 +1,83 @@
+{
+  "key": "uzbekiston-tarixi",
+  "from": 6,
+  "name": ["O'zbekiston tarixi", "История Узбекистана"],
+  "aliases": ["история узбекистана", "uzbekistan tarixi"],
+  "topics": [
+    {
+      "t": ["Eftaliylar va Turk xoqonligi", "Эфталиты и Тюркский каганат"],
+      "q": [
+        ["Turk xoqonligi qachon tashkil topgan?", "Когда был образован Тюркский каганат?", [["329-yilda", "В 329 г."], ["712-yilda", "В 712 г."], ["552-yilda", "В 552 г."], ["999-yilda", "В 999 г."]], 2],
+        ["Turk xoqonligining asoschisi kim?", "Кто основал Тюркский каганат?", [["Istami", "Истеми"], ["Muqanna", "Муканна"], ["Kanishka", "Канишка"], ["Bumin", "Бумын"]], 3],
+        ["Turk xoqonligi qachon G'arbiy va Sharqiy xoqonliklarga bo'lingan?", "Когда Тюркский каганат распался на Западный и Восточный?", [["603-yilda", "В 603 г."], ["552-yilda", "В 552 г."], ["712-yilda", "В 712 г."], ["840-yilda", "В 840 г."]], 0],
+        ["Eftaliylar davlati qaysi asrlarda mavjud bo'lgan?", "В какие века существовало государство эфталитов?", [["I–III asrlarda", "В I–III вв."], ["V–VI asrlarda", "В V–VI вв."], ["IX–X asrlarda", "В IX–X вв."], ["XII–XIII asrlarda", "В XII–XIII вв."]], 1],
+        ["Turk xoqonligi eftaliylarni qaysi davlat bilan ittifoqda tor-mor etgan?", "В союзе с каким государством Тюркский каганат разгромил эфталитов?", [["Rim", "Рим"], ["Xitoy", "Китай"], ["Sosoniylar Eroni", "Сасанидский Иран"], ["Arab xalifaligi", "Арабский халифат"]], 2],
+        ["Varaxsha saroyi qaysi viloyatda joylashgan?", "В какой области находится дворец Варахша?", [["Samarqand", "Самаркандской"], ["Xorazm", "Хорезмской"], ["Farg'ona", "Ферганской"], ["Buxoro", "Бухарской"]], 3],
+        ["Qadimgi turk runik yozuvi qanday ataladi?", "Как называется древнетюркская руническая письменность?", [["O'rxun-Enasoy yozuvi", "Орхоно-енисейская письменность"], ["Mixxat", "Клинопись"], ["Ierogliflar", "Иероглифы"], ["Lotin yozuvi", "Латиница"]], 0],
+        ["Afrosiyob devoriy suratlari qaysi shaharda joylashgan?", "В каком городе находятся росписи Афрасиаба?", [["Buxoro", "Бухара"], ["Samarqand", "Самарканд"], ["Termiz", "Термез"], ["Xiva", "Хива"]], 1],
+        ["Turk xoqonligida oliy hukmdor qanday unvonga ega bo'lgan?", "Какой титул носил верховный правитель Тюркского каганата?", [["Shoh", "Шах"], ["Sulton", "Султан"], ["Xoqon", "Каган"], ["Amir", "Эмир"]], 2],
+        ["Qadimgi Panjikent shahri qaysi tarixiy viloyatga mansub?", "К какой исторической области относится древний Пенджикент?", [["Xorazm", "Хорезм"], ["Baqtriya", "Бактрия"], ["Farg'ona", "Фергана"], ["So'g'd", "Согд"]], 3]
+      ]
+    },
+    {
+      "t": ["Arab istilosi", "Арабское завоевание"],
+      "q": [
+        ["Movarounnahrni bosib olgan arab sarkardasi kim?", "Какой арабский полководец завоевал Мавераннахр?", [["Qutayba ibn Muslim", "Кутейба ибн Муслим"], ["Abu Muslim", "Абу Муслим"], ["Ismoil Somoniy", "Исмаил Самани"], ["Muqanna", "Муканна"]], 0],
+        ["Arablarning Movarounnahrni bosib olishi asosan qachon yakunlangan?", "Когда в основном завершилось арабское завоевание Мавераннахра?", [["VI asr boshida", "В начале VI в."], ["VIII asr boshida", "В начале VIII в."], ["IX asr oxirida", "В конце IX в."], ["X asrda", "В X в."]], 1],
+        ["«Movarounnahr» so'zining ma'nosi nima?", "Что означает слово «Мавераннахр»?", [["Tog'lar o'lkasi", "Страна гор"], ["Cho'llar mamlakati", "Страна пустынь"], ["Daryo ortidagi yerlar", "Земли за рекой"], ["Ikki dengiz orasi", "Между двух морей"]], 2],
+        ["«Oq kiyimlilar» qo'zg'olonining rahbari kim?", "Кто возглавил восстание «людей в белых одеждах»?", [["Spitamen", "Спитамен"], ["Abu Muslim", "Абу Муслим"], ["Rofe' ibn Lays", "Рафи ибн Лейс"], ["Muqanna", "Муканна"]], 3],
+        ["Muqanna qo'zg'oloni qaysi yillarda bo'lgan?", "В какие годы происходило восстание Муканны?", [["776–783-yillar", "776–783 гг."], ["552–603-yillar", "552–603 гг."], ["874–999-yillar", "874–999 гг."], ["1219–1221-yillar", "1219–1221 гг."]], 0],
+        ["Arablar va Xitoy qo'shinlari o'rtasidagi Talas jangi qachon bo'lgan?", "Когда произошла Таласская битва между арабами и китайцами?", [["712-yilda", "В 712 г."], ["751-yilda", "В 751 г."], ["874-yilda", "В 874 г."], ["1141-yilda", "В 1141 г."]], 1],
+        ["Arab istilosidan keyin Movarounnahrda qaysi din tarqaldi?", "Какая религия распространилась в Мавераннахре после арабского завоевания?", [["Buddaviylik", "Буддизм"], ["Xristianlik", "Христианство"], ["Islom", "Ислам"], ["Zardushtiylik", "Зороастризм"]], 2],
+        ["Abbosiylar xalifaligining poytaxti qaysi shahar?", "Какой город был столицей Аббасидского халифата?", [["Damashq", "Дамаск"], ["Makka", "Мекка"], ["Qohira", "Каир"], ["Bag'dod", "Багдад"]], 3],
+        ["Qutayba ibn Muslim qaysi sulola xalifaligi noibi bo'lgan?", "Наместником какой династии халифов был Кутейба ибн Муслим?", [["Umaviylar", "Омейядов"], ["Abbosiylar", "Аббасидов"], ["Fotimiylar", "Фатимидов"], ["Usmonlilar", "Османов"]], 0],
+        ["Bag'doddagi «Bayt ul-hikma»da ishlagan xorazmlik olim kim?", "Какой учёный из Хорезма работал в багдадском «Доме мудрости»?", [["Ibn Sino", "Ибн Сина"], ["Muhammad al-Xorazmiy", "Мухаммад аль-Хорезми"], ["Ulug'bek", "Улугбек"], ["Alisher Navoiy", "Алишер Навои"]], 1]
+      ]
+    },
+    {
+      "t": ["Somoniylar davlati", "Государство Саманидов"],
+      "q": [
+        ["Ismoil Somoniy davridan boshlab Somoniylar davlatining poytaxti qaysi shahar bo'lgan?", "Какой город был столицей Саманидов начиная с Исмаила Самани?", [["Samarqand", "Самарканд"], ["Xiva", "Хива"], ["Buxoro", "Бухара"], ["Termiz", "Термез"]], 2],
+        ["Somoniylar davlatining eng mashhur hukmdori kim?", "Кто был самым известным правителем государства Саманидов?", [["Nasr II", "Наср II"], ["Mahmud G'aznaviy", "Махмуд Газневи"], ["Qutayba ibn Muslim", "Кутейба ибн Муслим"], ["Ismoil Somoniy", "Исмаил Самани"]], 3],
+        ["Somoniylar davlati qachon tugatilgan?", "Когда пало государство Саманидов?", [["999-yilda", "В 999 г."], ["874-yilda", "В 874 г."], ["1219-yilda", "В 1219 г."], ["1370-yilda", "В 1370 г."]], 0],
+        ["Ismoil Somoniy maqbarasi qaysi shaharda joylashgan?", "В каком городе находится мавзолей Исмаила Самани?", [["Samarqand", "Самарканд"], ["Buxoro", "Бухара"], ["Termiz", "Термез"], ["Urganch", "Ургенч"]], 1],
+        ["Somoniylar davrida yashagan buyuk tabib va faylasuf kim?", "Какой великий врач и философ жил в эпоху Саманидов?", [["Mirzo Ulug'bek", "Мирзо Улугбек"], ["Zahiriddin Bobur", "Захириддин Бабур"], ["Abu Ali ibn Sino", "Абу Али ибн Сина"], ["Mahmud Koshg'ariy", "Махмуд Кашгари"]], 2],
+        ["«Fors-tojik she'riyatining otasi» deb ataluvchi Somoniylar davri shoiri kim?", "Какого поэта саманидской эпохи называют «отцом персидско-таджикской поэзии»?", [["Alisher Navoiy", "Алишер Навои"], ["Bobur", "Бабур"], ["Lutfiy", "Лутфи"], ["Rudakiy", "Рудаки"]], 3],
+        ["Ismoil Somoniy Safforiylar hukmdori Amr ibn Laysni qachon yengdi?", "Когда Исмаил Самани разбил саффаридского правителя Амра ибн Лейса?", [["900-yilda", "В 900 г."], ["751-yilda", "В 751 г."], ["1040-yilda", "В 1040 г."], ["1141-yilda", "В 1141 г."]], 0],
+        ["Somoniylar davrida davlat boshqaruvi qanday ikki qismga bo'lingan?", "На какие две части делилось управление государством при Саманидах?", [["Xon va beklar", "Хан и беки"], ["Dargoh va devonlar", "Даргах и диваны"], ["Qurultoy va xalq", "Курултай и народ"], ["Senat va parlament", "Сенат и парламент"]], 1],
+        ["Ibn Sinoning tibbiyotga oid mashhur asari qaysi?", "Какое знаменитое медицинское сочинение написал Ибн Сина?", [["«Qutadg'u bilig»", "«Кутадгу билиг»"], ["«Devonu lug'otit turk»", "«Диван лугат ат-тюрк»"], ["«Tib qonunlari»", "«Канон врачебной науки»"], ["«Boburnoma»", "«Бабур-наме»"]], 2],
+        ["Somoniylar sulolasi kimning nomi bilan atalgan?", "В честь кого названа династия Саманидов?", [["Ismoil", "Исмаила"], ["Nasr", "Насра"], ["Ahmad", "Ахмада"], ["Somonxudot", "Саман-худата"]], 3]
+      ]
+    },
+    {
+      "t": ["Qoraxoniylar va G'aznaviylar", "Караханиды и Газневиды"],
+      "q": [
+        ["Qoraxoniylar davlatining poytaxtlaridan biri qaysi?", "Какой город был одной из столиц Караханидов?", [["Bolasog'un", "Баласагун"], ["G'azna", "Газна"], ["Marv", "Мерв"], ["Urganch", "Ургенч"]], 0],
+        ["G'aznaviylar davlatining eng qudratli hukmdori kim?", "Кто был самым могущественным правителем Газневидов?", [["Ismoil Somoniy", "Исмаил Самани"], ["Mahmud G'aznaviy", "Махмуд Газневи"], ["Tug'rulbek", "Тогрул-бек"], ["Otsiz", "Атсыз"]], 1],
+        ["«Qutadg'u bilig» asarining muallifi kim?", "Кто автор произведения «Кутадгу билиг»?", [["Mahmud Koshg'ariy", "Махмуд Кашгари"], ["Ahmad Yugnakiy", "Ахмад Югнаки"], ["Yusuf Xos Hojib", "Юсуф Хас Хаджиб"], ["Abu Rayhon Beruniy", "Абу Райхан Бируни"]], 2],
+        ["«Devonu lug'otit turk» asarining muallifi kim?", "Кто автор «Диван лугат ат-тюрк»?", [["Yusuf Xos Hojib", "Юсуф Хас Хаджиб"], ["Ahmad Yassaviy", "Ахмад Ясави"], ["Abu Rayhon Beruniy", "Абу Райхан Бируни"], ["Mahmud Koshg'ariy", "Махмуд Кашгари"]], 3],
+        ["1040-yilgi Dandanakan jangida G'aznaviylarni kim yengdi?", "Кто разбил Газневидов в битве при Данданакане в 1040 г.?", [["Saljuqiylar", "Сельджуки"], ["Qoraxoniylar", "Караханиды"], ["Mo'g'ullar", "Монголы"], ["Arablar", "Арабы"]], 0],
+        ["Abu Rayhon Beruniy qayerda tug'ilgan?", "Где родился Абу Райхан Бируни?", [["Buxoroda", "В Бухаре"], ["Xorazmda (Kat)", "В Хорезме (Кят)"], ["Farg'onada", "В Фергане"], ["Termizda", "В Термезе"]], 1],
+        ["Beruniyning Hindiston haqidagi asari qanday nomlanadi?", "Как называется труд Бируни об Индии?", [["«Tib qonunlari»", "«Канон врачебной науки»"], ["«Qutadg'u bilig»", "«Кутадгу билиг»"], ["«Hindiston»", "«Индия»"], ["«Boburnoma»", "«Бабур-наме»"]], 2],
+        ["Qoraxoniylar davrida Buxoroda qurilgan mashhur minora qaysi?", "Какой знаменитый минарет построен в Бухаре при Караханидах?", [["Ko'k minor", "Кок-минор"], ["Islomxo'ja minorasi", "Минарет Ислам-Ходжа"], ["Kalta minor", "Кальта-минор"], ["Minorai Kalon", "Минарет Калян"]], 3],
+        ["Qoraxoniylar davlati qachon G'arbiy va Sharqiy qismlarga bo'lingan?", "Когда государство Караханидов разделилось на Западное и Восточное?", [["XI asr o'rtalarida", "В середине XI в."], ["IX asr boshida", "В начале IX в."], ["XIII asrda", "В XIII в."], ["VIII asrda", "В VIII в."]], 0],
+        ["Ahmad Yassaviyning mashhur asari qaysi?", "Какое произведение Ахмада Ясави наиболее известно?", [["«Hibat ul-haqoyiq»", "«Хибат ул-хакаик»"], ["«Devoni hikmat»", "«Диван-и хикмат»"], ["«Qutadg'u bilig»", "«Кутадгу билиг»"], ["«Shohnoma»", "«Шахнаме»"]], 1]
+      ]
+    },
+    {
+      "t": ["Xorazmshohlar davlati", "Государство Хорезмшахов"],
+      "q": [
+        ["Anushteginiylar sulolasidan bo'lgan Xorazmshohlarning poytaxti qaysi shahar?", "Какой город был столицей хорезмшахов-Ануштегинидов?", [["Buxoro", "Бухара"], ["Samarqand", "Самарканд"], ["Gurganj (Urganch)", "Гургандж (Ургенч)"], ["Termiz", "Термез"]], 2],
+        ["Xorazmshohlar davlati eng katta hududga kimning hukmronligi davrida ega bo'lgan?", "При ком государство Хорезмшахов достигло наибольшей территории?", [["Otsiz", "Атсыз"], ["Takash", "Текеш"], ["Jaloliddin Manguberdi", "Джелал ад-Дин Мангуберды"], ["Alouddin Muhammad", "Ала ад-Дин Мухаммед"]], 3],
+        ["Mo'g'ullarga qarshi qahramonona kurashgan Xorazmshoh kim?", "Какой хорезмшах героически сражался против монголов?", [["Jaloliddin Manguberdi", "Джелал ад-Дин Мангуберды"], ["Otsiz", "Атсыз"], ["Takash", "Текеш"], ["Mahmud G'aznaviy", "Махмуд Газневи"]], 0],
+        ["Takash 1194-yilda qaysi davlat qo'shinini yengdi?", "Войско какого государства разбил Текеш в 1194 г.?", [["G'aznaviylar", "Газневидов"], ["Saljuqiylar", "Сельджуков"], ["Somoniylar", "Саманидов"], ["Arablar", "Арабов"]], 1],
+        ["O'tror fojeasi (mo'g'ul savdo karvonining qirilishi) qachon sodir bo'lgan?", "Когда произошла Отрарская катастрофа (уничтожение монгольского каравана)?", [["1206-yilda", "В 1206 г."], ["1227-yilda", "В 1227 г."], ["1218-yilda", "В 1218 г."], ["1370-yilda", "В 1370 г."]], 2],
+        ["Jaloliddin Manguberdi 1221-yilda Chingizxon bilan qaysi daryo bo'yida jang qilgan?", "На берегу какой реки сражался Джелал ад-Дин с Чингисханом в 1221 г.?", [["Amudaryo", "Амударья"], ["Sirdaryo", "Сырдарья"], ["Volga", "Волга"], ["Hind (Sind)", "Инд"]], 3],
+        ["Najmiddin Kubro asos solgan tasavvuf tariqati qaysi?", "Какой суфийский орден основал Наджм ад-Дин Кубра?", [["Kubraviya", "Кубравия"], ["Yassaviya", "Ясавия"], ["Naqshbandiya", "Накшбандия"], ["Qodiriya", "Кадирия"]], 0],
+        ["Xorazmshohlar sulolasi qanday ataladi?", "Как называется династия хорезмшахов?", [["Somoniylar", "Саманиды"], ["Anushteginiylar", "Ануштегиниды"], ["Temuriylar", "Тимуриды"], ["Shayboniylar", "Шейбаниды"]], 1],
+        ["Ma'mun akademiyasi qaysi shaharda faoliyat ko'rsatgan?", "В каком городе действовала Академия Мамуна?", [["Bag'dod", "Багдад"], ["Buxoro", "Бухара"], ["Gurganj (Urganch)", "Гургандж (Ургенч)"], ["Samarqand", "Самарканд"]], 2],
+        ["Ma'mun akademiyasida ishlagan olimlardan biri kim?", "Кто из учёных работал в Академии Мамуна?", [["Mirzo Ulug'bek", "Мирзо Улугбек"], ["Alisher Navoiy", "Алишер Навои"], ["Zahiriddin Bobur", "Захириддин Бабур"], ["Abu Rayhon Beruniy", "Абу Райхан Бируни"]], 3]
+      ]
+    }
+  ]
+}
