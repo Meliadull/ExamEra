@@ -1,0 +1,83 @@
+{
+  "key": "jahon-tarixi",
+  "from": 21,
+  "name": ["Jahon tarixi", "Всемирная история"],
+  "aliases": ["всемирная история", "world history"],
+  "topics": [
+    {
+      "t": ["Rossiyadagi 1917-yil inqiloblari", "Революции 1917 года в России"],
+      "q": [
+        ["Rossiyada monarxiyani ag'dargan inqilob qaysi?", "Какая революция свергла монархию в России?", [["1917-yil Fevral inqilobi", "Февральская революция 1917 г."], ["1917-yil Oktyabr inqilobi", "Октябрьская революция 1917 г."], ["1905-yilgi inqilob", "Революция 1905 г."], ["Dekabristlar qo'zg'oloni", "Восстание декабристов"]], 0],
+        ["Rossiyaning so'nggi imperatori kim?", "Кто был последним российским императором?", [["Aleksandr III", "Александр III"], ["Nikolay II", "Николай II"], ["Pyotr I", "Пётр I"], ["Aleksandr II", "Александр II"]], 1],
+        ["1917-yil oktyabrida hokimiyatni qaysi partiya egallagan?", "Какая партия захватила власть в октябре 1917 г.?", [["Kadetlar", "Кадеты"], ["Eserlar", "Эсеры"], ["Bolsheviklar", "Большевики"], ["Mensheviklar", "Меньшевики"]], 2],
+        ["Bolsheviklar partiyasining rahbari kim bo'lgan?", "Кто был лидером партии большевиков?", [["A. F. Kerenskiy", "А. Ф. Керенский"], ["P. A. Stolipin", "П. А. Столыпин"], ["G. V. Plexanov", "Г. В. Плеханов"], ["V. I. Lenin", "В. И. Ленин"]], 3],
+        ["Muvaqqat hukumatning so'nggi rahbari kim?", "Кто был последним главой Временного правительства?", [["A. F. Kerenskiy", "А. Ф. Керенский"], ["V. I. Lenin", "В. И. Ленин"], ["Nikolay II", "Николай II"], ["I. V. Stalin", "И. В. Сталин"]], 0],
+        ["1918-yilda bolsheviklar Germaniya bilan qanday sulh imzolagan?", "Какой мир заключили большевики с Германией в 1918 г.?", [["Versal shartnomasi", "Версальский договор"], ["Brest sulhi", "Брестский мир"], ["Vena sulhi", "Венский мир"], ["Parij sulhi", "Парижский мир"]], 1],
+        ["SSSR qachon tuzilgan?", "Когда был образован СССР?", [["1917-yilda", "В 1917 г."], ["1918-yilda", "В 1918 г."], ["1922-yilda", "В 1922 г."], ["1924-yilda", "В 1924 г."]], 2],
+        ["Fuqarolar urushidan keyin Lenin joriy qilgan iqtisodiy siyosat qanday ataladi?", "Как называлась экономическая политика, введённая Лениным после Гражданской войны?", [["Harbiy kommunizm", "Военный коммунизм"], ["Kollektivlashtirish", "Коллективизация"], ["Qayta qurish", "Перестройка"], ["Yangi iqtisodiy siyosat (NEP)", "Новая экономическая политика (НЭП)"]], 3],
+        ["Oktyabr qurolli qo'zg'oloni qaysi shaharda bo'lgan?", "В каком городе произошло Октябрьское вооружённое восстание?", [["Petrograd", "Петроград"], ["Moskva", "Москва"], ["Kiyev", "Киев"], ["Minsk", "Минск"]], 0],
+        ["1905-yilgi «Qonli yakshanba» qaysi shaharda sodir bo'lgan?", "В каком городе произошло «Кровавое воскресенье» 1905 г.?", [["Moskva", "Москва"], ["Sankt-Peterburg", "Санкт-Петербург"], ["Odessa", "Одесса"], ["Kiyev", "Киев"]], 1]
+      ]
+    },
+    {
+      "t": ["Ikki jahon urushi oralig'idagi dunyo", "Мир между двумя мировыми войнами"],
+      "q": [
+        ["«Buyuk depressiya» qachon boshlangan?", "Когда началась «Великая депрессия»?", [["1914-yilda", "В 1914 г."], ["1945-yilda", "В 1945 г."], ["1929-yilda", "В 1929 г."], ["1918-yilda", "В 1918 г."]], 2],
+        ["AQShda «Yangi kurs» siyosatini o'tkazgan prezident kim?", "Какой президент США проводил политику «Нового курса»?", [["Avraam Linkoln", "Авраам Линкольн"], ["Vudro Vilson", "Вудро Вильсон"], ["Gerbert Guver", "Герберт Гувер"], ["Franklin Ruzvelt", "Франклин Рузвельт"]], 3],
+        ["Italiyadagi fashistlar rahbari kim?", "Кто был лидером итальянских фашистов?", [["Benito Mussolini", "Бенито Муссолини"], ["Adolf Gitler", "Адольф Гитлер"], ["Fransisko Franko", "Франсиско Франко"], ["Antoniu Salazar", "Антониу Салазар"]], 0],
+        ["Gitler Germaniyada qachon hokimiyatga kelgan?", "Когда Гитлер пришёл к власти в Германии?", [["1929-yilda", "В 1929 г."], ["1933-yilda", "В 1933 г."], ["1939-yilda", "В 1939 г."], ["1923-yilda", "В 1923 г."]], 1],
+        ["Ispaniyadagi fuqarolar urushidan so'ng hokimiyatga kelgan diktator kim?", "Какой диктатор пришёл к власти в Испании после гражданской войны?", [["Benito Mussolini", "Бенито Муссолини"], ["Adolf Gitler", "Адольф Гитлер"], ["Fransisko Franko", "Франсиско Франко"], ["Antoniu Salazar", "Антониу Салазар"]], 2],
+        ["1938-yilgi Myunxen kelishuvi bo'yicha Germaniyaga qaysi hudud berilgan?", "Какая территория была передана Германии по Мюнхенскому соглашению 1938 г.?", [["Elzas", "Эльзас"], ["Polsha koridori", "Польский коридор"], ["Avstriya", "Австрия"], ["Chexoslovakiyaning Sudet viloyati", "Судетская область Чехословакии"]], 3],
+        ["Germaniya Avstriyani qachon qo'shib olgan (anshlyus)?", "Когда Германия присоединила Австрию (аншлюс)?", [["1938-yilda", "В 1938 г."], ["1933-yilda", "В 1933 г."], ["1936-yilda", "В 1936 г."], ["1940-yilda", "В 1940 г."]], 0],
+        ["1939-yilda SSSR va Germaniya o'rtasida imzolangan hujum qilmaslik shartnomasi qanday ataladi?", "Как называется договор о ненападении между СССР и Германией 1939 г.?", [["Myunxen kelishuvi", "Мюнхенское соглашение"], ["Molotov–Ribbentrop pakti", "Пакт Молотова — Риббентропа"], ["Versal shartnomasi", "Версальский договор"], ["Lokarno kelishuvi", "Локарнские соглашения"]], 1],
+        ["Germaniya, Italiya va Yaponiya tuzgan harbiy-siyosiy ittifoq qanday atalgan?", "Как назывался военно-политический союз Германии, Италии и Японии?", [["Antanta", "Антанта"], ["NATO", "НАТО"], ["«Berlin–Rim–Tokio» o'qi", "Ось «Берлин — Рим — Токио»"], ["Varshava shartnomasi", "Варшавский договор"]], 2],
+        ["Germaniyadagi natsistlar partiyasi qanday qisqartma bilan atalgan?", "Какой аббревиатурой называлась нацистская партия Германии?", [["SDPG", "СДПГ"], ["KPG", "КПГ"], ["XDS", "ХДС"], ["NSDAP", "НСДАП"]], 3]
+      ]
+    },
+    {
+      "t": ["Ikkinchi jahon urushi", "Вторая мировая война"],
+      "q": [
+        ["Ikkinchi jahon urushi Germaniyaning qaysi davlatga hujumi bilan boshlangan?", "Нападением Германии на какую страну началась Вторая мировая война?", [["Polsha", "Польша"], ["Fransiya", "Франция"], ["SSSR", "СССР"], ["Angliya", "Англия"]], 0],
+        ["Stalingrad jangi qachon bo'lgan?", "Когда произошла Сталинградская битва?", [["1941–1942-yillarda", "В 1941–1942 гг."], ["1942–1943-yillarda", "В 1942–1943 гг."], ["1944-yilda", "В 1944 г."], ["1945-yilda", "В 1945 г."]], 1],
+        ["1941-yil 7-dekabrda Yaponiya AQShning qaysi harbiy bazasiga hujum qilgan?", "На какую военную базу США напала Япония 7 декабря 1941 г.?", [["San-Diyego", "Сан-Диего"], ["Norfolk", "Норфолк"], ["Pyorl-Xarbor", "Пёрл-Харбор"], ["Midvey", "Мидуэй"]], 2],
+        ["Ittifoqchilarning Normandiyaga desanti qachon bo'lgan?", "Когда произошла высадка союзников в Нормандии?", [["1942-yilda", "В 1942 г."], ["1943-yilda", "В 1943 г."], ["1945-yilda", "В 1945 г."], ["1944-yil 6-iyunda", "6 июня 1944 г."]], 3],
+        ["AQSh atom bombalarini qaysi shaharlarga tashlagan?", "На какие города США сбросили атомные бомбы?", [["Xirosima va Nagasaki", "Хиросиму и Нагасаки"], ["Tokio va Osaka", "Токио и Осаку"], ["Kioto va Kobe", "Киото и Кобе"], ["Berlin va Drezden", "Берлин и Дрезден"]], 0],
+        ["Germaniyaning so'zsiz taslim bo'lish akti qachon imzolangan?", "Когда был подписан акт о безоговорочной капитуляции Германии?", [["1945-yil 2-sentabrda", "2 сентября 1945 г."], ["1945-yil 8-mayga o'tar kechasi", "В ночь на 9 мая 1945 г."], ["1944-yilda", "В 1944 г."], ["1946-yilda", "В 1946 г."]], 1],
+        ["1945-yil fevralidagi «Katta uchlik» konferensiyasi qayerda bo'lgan?", "Где прошла конференция «Большой тройки» в феврале 1945 г.?", [["Tehronda", "В Тегеране"], ["Potsdamda", "В Потсдаме"], ["Yaltada", "В Ялте"], ["Myunxenda", "В Мюнхене"]], 2],
+        ["Natsist harbiy jinoyatchilari ustidan xalqaro sud qaysi shaharda bo'lgan?", "В каком городе проходил международный суд над нацистскими военными преступниками?", [["Parijda", "В Париже"], ["Venada", "В Вене"], ["Varshavada", "В Варшаве"], ["Nyurnbergda", "В Нюрнберге"]], 3],
+        ["Leningrad qamali taxminan qancha davom etgan?", "Сколько примерно длилась блокада Ленинграда?", [["Qariyb 900 kun", "Около 900 дней"], ["100 kun", "100 дней"], ["1 oy", "1 месяц"], ["4 yil", "4 года"]], 0],
+        ["1943-yilgi Kursk jangi nimasi bilan mashhur?", "Чем знаменита Курская битва 1943 г.?", [["Birinchi atom bombasi qo'llanilgani bilan", "Первым применением атомной бомбы"], ["Tarixdagi eng yirik tank janglaridan biri bo'lgani bilan", "Одним из крупнейших танковых сражений в истории"], ["Eng katta dengiz jangi bilan", "Крупнейшим морским сражением"], ["Havo desanti bilan", "Воздушным десантом"]], 1]
+      ]
+    },
+    {
+      "t": ["«Sovuq urush»", "«Холодная война»"],
+      "q": [
+        ["NATO qachon tuzilgan?", "Когда было создано НАТО?", [["1945-yilda", "В 1945 г."], ["1955-yilda", "В 1955 г."], ["1949-yilda", "В 1949 г."], ["1961-yilda", "В 1961 г."]], 2],
+        ["Varshava shartnomasi tashkiloti qachon tuzilgan?", "Когда была создана Организация Варшавского договора?", [["1949-yilda", "В 1949 г."], ["1945-yilda", "В 1945 г."], ["1961-yilda", "В 1961 г."], ["1955-yilda", "В 1955 г."]], 3],
+        ["Berlin devori qachon qurilgan?", "Когда была возведена Берлинская стена?", [["1961-yilda", "В 1961 г."], ["1949-yilda", "В 1949 г."], ["1953-yilda", "В 1953 г."], ["1989-yilda", "В 1989 г."]], 0],
+        ["Berlin devori qachon qulagan?", "Когда пала Берлинская стена?", [["1961-yilda", "В 1961 г."], ["1989-yilda", "В 1989 г."], ["1991-yilda", "В 1991 г."], ["1990-yilda", "В 1990 г."]], 1],
+        ["Karib (Kuba) inqirozi qachon bo'lgan?", "Когда произошёл Карибский (Кубинский) кризис?", [["1950-yilda", "В 1950 г."], ["1956-yilda", "В 1956 г."], ["1962-yilda", "В 1962 г."], ["1968-yilda", "В 1968 г."]], 2],
+        ["Koreya urushi qaysi yillarda bo'lgan?", "В какие годы шла Корейская война?", [["1945–1949-yillar", "1945–1949 гг."], ["1939–1945-yillar", "1939–1945 гг."], ["1964–1973-yillar", "1964–1973 гг."], ["1950–1953-yillar", "1950–1953 гг."]], 3],
+        ["Yerning birinchi sun'iy yo'ldoshi qachon uchirilgan?", "Когда был запущен первый искусственный спутник Земли?", [["1957-yilda", "В 1957 г."], ["1961-yilda", "В 1961 г."], ["1969-yilda", "В 1969 г."], ["1945-yilda", "В 1945 г."]], 0],
+        ["Kosmosga uchgan birinchi inson kim?", "Кто первым полетел в космос?", [["Neil Armstrong", "Нил Армстронг"], ["Yuriy Gagarin", "Юрий Гагарин"], ["German Titov", "Герман Титов"], ["Valentina Tereshkova", "Валентина Терешкова"]], 1],
+        ["1969-yilda Oyga birinchi qadam qo'ygan inson kim?", "Кто первым ступил на Луну в 1969 г.?", [["Yuriy Gagarin", "Юрий Гагарин"], ["Aleksey Leonov", "Алексей Леонов"], ["Neil Armstrong", "Нил Армстронг"], ["Jon Glenn", "Джон Гленн"]], 2],
+        ["Germaniya qachon qayta birlashgan?", "Когда произошло объединение Германии?", [["1989-yilda", "В 1989 г."], ["1991-yilda", "В 1991 г."], ["1949-yilda", "В 1949 г."], ["1990-yilda", "В 1990 г."]], 3]
+      ]
+    },
+    {
+      "t": ["Zamonaviy dunyo", "Современный мир"],
+      "q": [
+        ["Birlashgan Millatlar Tashkiloti (BMT) qachon tashkil topgan?", "Когда была создана Организация Объединённых Наций (ООН)?", [["1945-yilda", "В 1945 г."], ["1919-yilda", "В 1919 г."], ["1949-yilda", "В 1949 г."], ["1991-yilda", "В 1991 г."]], 0],
+        ["BMTning bosh qarorgohi qaysi shaharda joylashgan?", "В каком городе находится штаб-квартира ООН?", [["Jeneva", "Женева"], ["Nyu-York", "Нью-Йорк"], ["Parij", "Париж"], ["London", "Лондон"]], 1],
+        ["SSSR qachon tarqalgan?", "Когда распался СССР?", [["1989-yilda", "В 1989 г."], ["1990-yilda", "В 1990 г."], ["1991-yilda", "В 1991 г."], ["1993-yilda", "В 1993 г."]], 2],
+        ["Yevropa Ittifoqining yagona valyutasi qanday ataladi?", "Как называется единая валюта Европейского союза?", [["Dollar", "Доллар"], ["Funt sterling", "Фунт стерлингов"], ["Frank", "Франк"], ["Yevro", "Евро"]], 3],
+        ["1992-yilda Yevropa Ittifoqini tashkil etgan shartnoma qaysi?", "Какой договор 1992 г. учредил Европейский союз?", [["Maastrixt shartnomasi", "Маастрихтский договор"], ["Rim shartnomasi", "Римский договор"], ["Lissabon shartnomasi", "Лиссабонский договор"], ["Shengen kelishuvi", "Шенгенское соглашение"]], 0],
+        ["BMT Xavfsizlik Kengashida nechta doimiy a'zo bor?", "Сколько постоянных членов в Совете Безопасности ООН?", ["10", "5", "15", "7"], 1],
+        ["2001-yil 11-sentabrdagi yirik terakt qaysi mamlakatda sodir bo'lgan?", "В какой стране произошёл крупный теракт 11 сентября 2001 г.?", [["Angliyada", "В Англии"], ["Fransiyada", "Во Франции"], ["AQShda", "В США"], ["Rossiyada", "В России"]], 2],
+        ["Jahon savdo tashkilotining qisqartmasi qaysi?", "Какова аббревиатура Всемирной торговой организации?", [["YuNESKO", "ЮНЕСКО"], ["JSST", "ВОЗ"], ["NATO", "НАТО"], ["JST", "ВТО"]], 3],
+        ["Globallashuv nima?", "Что такое глобализация?", [["Dunyo mamlakatlarining iqtisodiy, siyosiy va madaniy jihatdan yaqinlashuvi", "Сближение стран мира в экономике, политике и культуре"], ["Mamlakatlarning bir-biridan ajralishi", "Изоляция стран друг от друга"], ["Mustamlakachilikning tiklanishi", "Восстановление колониализма"], ["Natural xo'jalikka qaytish", "Возврат к натуральному хозяйству"]], 0],
+        ["Nelson Mandela qaysi mamlakatning birinchi qora tanli prezidenti bo'lgan?", "Первым темнокожим президентом какой страны был Нельсон Мандела?", [["Keniya", "Кении"], ["Janubiy Afrika Respublikasi", "Южно-Африканской Республики"], ["Nigeriya", "Нигерии"], ["Misr", "Египта"]], 1]
+      ]
+    }
+  ]
+}
